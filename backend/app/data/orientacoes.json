@@ -454,6 +454,76 @@
     "trecho": "Orientação Interna DJ OI-TRAB-VERB v1 (fictícia). Verbas rescisórias: CTPS, termo de rescisão e holerites."
   },
   {
+    "id": "OI-CONS-NEG",
+    "versao": "v1",
+    "titulo": "Consumidor – Negativação indevida",
+    "area": "Consumidor",
+    "tipo_demanda": "consumidor_negativacao",
+    "polo": "autor",
+    "vigente_desde": "2025-03-01",
+    "revogada_em": null,
+    "status": "publicada",
+    "documentos_obrigatorios": [
+      "rg_cpf",
+      "comprovante_residencia",
+      "comprovante_renda",
+      "declaracao_hipossuficiencia",
+      "print_negativacao",
+      "protocolos_atendimento"
+    ],
+    "documentos_condicionais": [
+      {
+        "quando": {
+          "reconhece_divida": true
+        },
+        "documento": "faturas"
+      }
+    ],
+    "perguntas_obrigatorias": [
+      {
+        "campo": "reconhece_divida",
+        "pergunta": "O assistido reconhece a dívida, total ou parcialmente?"
+      }
+    ],
+    "proximos_passos": [
+      {
+        "id": "P1",
+        "quando": {},
+        "texto": "Confirmar elegibilidade ao atendimento do DJ e colher declaração de hipossuficiência."
+      },
+      {
+        "id": "P2",
+        "quando": {},
+        "texto": "Emitir certidão atualizada da negativação e reunir os protocolos de contato com a empresa."
+      },
+      {
+        "id": "P3",
+        "quando": {
+          "reconhece_divida": false
+        },
+        "texto": "Avaliar ação declaratória de inexistência de débito com pedido de dano moral no Juizado Especial."
+      },
+      {
+        "id": "P4",
+        "quando": {
+          "reconhece_divida": true
+        },
+        "texto": "Dívida reconhecida: avaliar negociação antes de qualquer ação; levar ao orientador."
+      }
+    ],
+    "gatilhos_revisao": [
+      {
+        "id": "G1",
+        "quando": {
+          "reconhece_divida": true
+        },
+        "nivel": "revisao",
+        "mensagem": "O assistido reconhece a dívida (total ou parcial): casos anteriores com dívida comprovada foram desfavoráveis. Revisão do orientador antes de ajuizar."
+      }
+    ],
+    "trecho": "Orientação Interna DJ OI-CONS-NEG v1 (fictícia). Negativação indevida: exigir certidão da negativação e protocolos de atendimento. Se o assistido reconhecer a dívida, priorizar negociação e submeter ao orientador."
+  },
+  {
     "id": "OI-GERAL",
     "versao": "v1",
     "titulo": "Regras gerais de triagem do DJ",
@@ -494,5 +564,77 @@
     ],
     "gatilhos_revisao": [],
     "trecho": "Orientação Interna DJ OI-GERAL v1 (fictícia). (1) O DJ não pode atender as duas partes de um mesmo conflito: se a parte contrária já é ou foi assistida, o caso vai à coordenação antes de qualquer orientação. (2) Se não for possível identificar quem é o assistido no conflito (polo), a triagem fica pendente de revisão. (3) Toda orientação é apoio à triagem e não substitui a análise do orientador."
+  },
+  {
+    "id": "OI-PETICAO",
+    "versao": "v1",
+    "titulo": "Conferência de minuta de petição inicial",
+    "area": "Geral",
+    "tipo_demanda": "peticao",
+    "polo": null,
+    "vigente_desde": "2025-01-15",
+    "revogada_em": null,
+    "status": "publicada",
+    "documentos_obrigatorios": [],
+    "perguntas_obrigatorias": [],
+    "proximos_passos": [],
+    "gatilhos_revisao": [],
+    "requisitos": [
+      {
+        "id": "R1",
+        "item": "Endereçamento ao juízo",
+        "regex": "excelent|ju[ií]zo|vara|juizado",
+        "base": "art. 319, I, CPC"
+      },
+      {
+        "id": "R2",
+        "item": "Qualificação das partes (nome, estado civil, profissão, CPF, endereço)",
+        "regex": "cpf|estado civil|profiss|residente|domicili",
+        "base": "art. 319, II, CPC"
+      },
+      {
+        "id": "R3",
+        "item": "Exposição dos fatos",
+        "regex": "dos fatos|fatos",
+        "base": "art. 319, III, CPC"
+      },
+      {
+        "id": "R4",
+        "item": "Fundamentos jurídicos",
+        "regex": "do direito|fundament|nos termos d|art\\.",
+        "base": "art. 319, III, CPC"
+      },
+      {
+        "id": "R5",
+        "item": "Pedidos com especificações",
+        "regex": "dos pedidos|requer|pede",
+        "base": "art. 319, IV, CPC"
+      },
+      {
+        "id": "R6",
+        "item": "Valor da causa",
+        "regex": "valor da causa|d[aá]-se à causa",
+        "base": "art. 319, V, CPC"
+      },
+      {
+        "id": "R7",
+        "item": "Provas com que pretende demonstrar os fatos",
+        "regex": "provas|provar|documentos anexos|prova documental",
+        "base": "art. 319, VI, CPC"
+      },
+      {
+        "id": "R8",
+        "item": "Opção pela audiência de conciliação ou mediação",
+        "regex": "concilia|media[çc]",
+        "base": "art. 319, VII, CPC"
+      },
+      {
+        "id": "R9",
+        "item": "Pedido de gratuidade da justiça (assistidos do DJ)",
+        "regex": "gratuidade|justi[çc]a gratuita|assist[êe]ncia judici",
+        "base": "regra interna DJ (fictícia) e art. 98, CPC"
+      }
+    ],
+    "trecho": "Orientação Interna DJ OI-PETICAO v1 (fictícia). Antes de enviar a minuta ao orientador, conferir os requisitos do art. 319 do CPC, os documentos indispensáveis (art. 320) e o pedido de gratuidade. A conferência é apoio à revisão: o orientador decide o protocolo."
   }
 ]

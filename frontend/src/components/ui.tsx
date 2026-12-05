@@ -29,5 +29,12 @@ export function Semaforo({ s, compact }: { s: string; compact?: boolean }) {
 }
 
 export function Simulado() {
-  return <span className="text-[10px] uppercase tracking-wide bg-amber-100 text-amber-800 rounded px-1.5 py-0.5 font-semibold">Dados fictícios + públicos (TJSP)</span>;
+  return <span className="text-[10px] uppercase tracking-wide bg-amber-100 text-amber-800 rounded px-1.5 py-0.5 font-semibold">Dados fictícios</span>;
+}
+
+const RES: Record<string, string> = { favoravel: "bg-emerald-50 text-emerald-700", parcialmente_favoravel: "bg-lime-50 text-lime-700",
+  desfavoravel: "bg-rose-50 text-rose-700", acordo: "bg-sky-50 text-sky-700", indeterminado: "bg-slate-100 text-slate-500" };
+export function SituacaoBadge({ situacao, resultado, rotulo }: { situacao: string; resultado?: string | null; rotulo?: string }) {
+  if (situacao !== "Concluído") return <span className="text-[11px] font-medium rounded-md px-2 py-0.5 bg-amber-50 text-amber-700 border border-amber-200">{situacao}</span>;
+  return <span className={`text-[11px] font-medium rounded-md px-2 py-0.5 ${RES[resultado || "indeterminado"]}`}>Concluído · {rotulo || resultado}</span>;
 }

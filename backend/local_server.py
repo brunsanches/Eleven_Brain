@@ -12,9 +12,11 @@ class H(BaseHTTPRequestHandler):
         n = int(self.headers.get("Content-Length") or 0)
         body = json.loads(self.rfile.read(n) or b"{}") if n else {}
         try:
-            status, out = route(method, u.path, body, {k: v[0] for k, v in parse_qs(u.query).items()}, self.headers.get("x-usuario"))
+            status, out = route(method, u.path, body, {k: v[0] for k, v in parse_qs(u.query).items()}, dict(self.headers))
         except PermissionError as e:
             status, out = 403, {"erro": str(e)}
+        except (ValueError, KeyError) as e:
+            status, out = 400, {"erro": str(e)}
         except Exception as e:
             status, out = 500, {"erro": str(e)}
         data = json.dumps(out, ensure_ascii=False, default=str).encode()

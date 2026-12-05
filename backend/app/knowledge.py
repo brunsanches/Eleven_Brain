@@ -13,11 +13,7 @@ def _load(name):
         return json.load(f)
 
 
-CASOS = [dict(c, origem="ficticio") for c in _load("casos.json")]
-try:
-    CASOS += _load("casos_publicos.json")
-except FileNotFoundError:
-    pass
+CASOS_SEED = _load("casos.json")
 ORIENTACOES_BASE = _load("orientacoes.json")
 PARTES = _load("partes.json")
 DOCUMENTOS = _load("documentos.json")
@@ -29,8 +25,27 @@ except FileNotFoundError:
 ESTADO_PK = "estado#orientacoes"
 
 
+def casos():
+    """Casos sintéticos de partida + casos cadastrados/alterados no Eleven Brain (DynamoDB)."""
+    salvos = {c["id"]: c for c in store.list_prefix("caso#")}
+    out = [salvos.pop(c["id"], c) for c in CASOS_SEED]
+    return out + sorted(salvos.values(), key=lambda c: c.get("data") or "", reverse=True)
+
+
+def get_caso(cid):
+    return store.get(f"caso#{cid}") or next((c for c in CASOS_SEED if c["id"] == cid), None)
+
+
+def salvar_caso(caso):
+    store.put(f"caso#{caso['id']}", caso)
+    return caso
+
+
+def embedding_caso(caso):
+    return caso.get("embedding") or EMBEDDINGS.get(caso["id"])
+
+
 def orientacoes():
-    """Orientações com o estado de publicação atual (versões publicadas durante a demo)."""
     estado = store.get(ESTADO_PK) or {}
     result = copy.deepcopy(ORIENTACOES_BASE)
     for o in result:
@@ -69,5 +84,22 @@ def get_orientacao(oid, versao):
     return next((o for o in orientacoes() if o["id"] == oid and o["versao"] == versao), None)
 
 
-def get_caso(cid):
-    return next((c for c in CASOS if c["id"] == cid), None)
+def relacoes(caso):
+    """Relações do modelo de conhecimento para um caso (formato sujeito–relação–objeto)."""
+    cid = f"caso:{caso['id']}"
+    r = [(cid, "pertence à área", caso["area"]), (cid, "é do tipo de demanda", caso["tipo_demanda"])]
+    r += [(f"documento:{d}", "pertence ao caso", cid) for d in caso.get("documentos_apresentados", [])]
+    r += [(f"documento:{d}", "está pendente no caso", cid) for d in caso.get("documentos_pendentes", [])]
+    if caso.get("orientacao_aplicada"):
+        o = caso["orientacao_aplicada"]
+        r.append((f"orientacao:{o['id']}@{o['versao']}", "se aplica à categoria", caso["tipo_demanda"]))
+    if caso.get("encaminhamento"):
+        r.append((cid, "teve o encaminhamento", caso["encaminhamento"]))
+    r.append((cid, "está na situação", caso["situacao"]))
+    if caso.get("resultado"):
+        r.append((cid, "resultado foi classificado como", caso["resultado"]))
+    for resp in caso.get("responsaveis", []):
+        r.append((f"usuario:{resp['usuario']}", f"é {resp['papel'].lower()} do", cid))
+    f = caso.get("fonte") or {}
+    r.append((cid, "foi registrado em", f"{f.get('sistema')} ({f.get('registro')}, {f.get('data_registro')})"))
+    return [{"de": a, "relacao": b, "para": c} for a, b, c in r]

@@ -1,5 +1,6 @@
 import { createContext, useContext, useState, type ReactNode } from "react";
 import { X, FileText, BookOpen, MessageSquare } from "lucide-react";
+import { useNavigate } from "react-router-dom";
 import { api, fonteLabel, fmtData } from "../api";
 
 const Ctx = createContext<(id: string, triagem?: string) => void>(() => {});
@@ -8,6 +9,7 @@ export const useFonte = () => useContext(Ctx);
 export function FonteProvider({ children }: { children: ReactNode }) {
   const [data, setData] = useState<any>(null);
   const [loading, setLoading] = useState(false);
+  const nav = useNavigate();
   const open = async (id: string, triagem?: string) => {
     setLoading(true);
     setData({ titulo: fonteLabel(id) });
@@ -42,6 +44,11 @@ export function FonteProvider({ children }: { children: ReactNode }) {
                     ))}
                   </dl>
                 )}
+                {data.relacoes && (
+                  <div className="mt-5"><div className="text-xs font-semibold text-slate-500 mb-2">Relações no modelo de conhecimento</div>
+                    <ul className="text-[11px] text-slate-600 space-y-1">{data.relacoes.map((r: any, i: number) => <li key={i}><code>{r.de}</code> <b>{r.relacao}</b> <code>{r.para}</code></li>)}</ul></div>
+                )}
+                {data.caso_id && <button onClick={() => { setData(null); nav(`/casos/${data.caso_id}`); }} className="btn mt-5 text-xs">Abrir registro do caso</button>}
                 {data.link && <a href={data.link} target="_blank" rel="noreferrer" className="btn mt-5 text-xs">Abrir no TJSP (consulta pública)</a>}
                 {data.anonimizado && <div className="mt-4 text-[11px] text-sky-800 bg-sky-50 rounded-md px-3 py-2">Sentença pública do TJSP em que o DJ XI de Agosto atuou. Resumo estruturado por IA com nomes das partes anonimizados.</div>}
                 {data.simulado && <div className="mt-6 text-[11px] text-amber-700 bg-amber-50 rounded-md px-3 py-2">Registro fictício criado para a demonstração (BLIS II).</div>}

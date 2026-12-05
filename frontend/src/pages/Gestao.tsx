@@ -1,20 +1,21 @@
 import { useEffect, useState } from "react";
 import { Users, ShieldCheck, Scale, Trash2, Plus, Lock } from "lucide-react";
 import { api } from "../api";
-import { useUsuario } from "../usuario";
+import { useAuth } from "../auth";
 
 export default function Gestao() {
-  const { pode, recarregar } = useUsuario();
+  const { pode } = useAuth();
   const [cfg, setCfg] = useState<any>(null);
   const [aba, setAba] = useState("colab");
   const [erro, setErro] = useState("");
-  const [novo, setNovo] = useState({ nome: "", email: "", perfil: "Estagiário" });
+  const VZ = { nome: "", login: "", senha: "", classificacao: "", perfil: "Estagiário" };
+  const [novo, setNovo] = useState({ ...VZ });
   const [novoPerfil, setNovoPerfil] = useState("");
   const admin = pode("gerir_usuarios");
   useEffect(() => { api.gestao().then(setCfg).catch((e) => setErro(e.message)); }, []);
   const post = async (rota: string, body: any) => {
     setErro("");
-    try { setCfg(await api.gestaoPost(rota, body)); recarregar(); } catch (e: any) { setErro(e.message); }
+    try { setCfg(await api.gestaoPost(rota, body)); } catch (e: any) { setErro(e.message); }
   };
   if (!cfg) return <div className="text-slate-500">{erro || "Carregando…"}</div>;
   const perms = Object.entries(cfg.catalogo_permissoes) as [string, string][];
@@ -32,11 +33,11 @@ export default function Gestao() {
       {aba === "colab" && (
         <div className="card mt-5 overflow-hidden">
           <table className="w-full text-sm">
-            <thead className="bg-slate-50 text-slate-500 text-xs"><tr><th className="text-left p-3">Nome</th><th className="text-left p-3">E-mail</th><th className="text-left p-3">Perfil</th><th className="p-3">Ativo</th><th></th></tr></thead>
+            <thead className="bg-slate-50 text-slate-500 text-xs"><tr><th className="text-left p-3">Nome</th><th className="text-left p-3">Login</th><th className="text-left p-3">Classificação</th><th className="text-left p-3">Perfil</th><th className="p-3">Ativo</th><th></th></tr></thead>
             <tbody className="divide-y">
               {cfg.usuarios.map((u: any) => (
                 <tr key={u.id}>
-                  <td className="p-3 font-medium">{u.nome}</td><td className="p-3 text-slate-600">{u.email}</td>
+                  <td className="p-3 font-medium">{u.nome}</td><td className="p-3 text-slate-600 font-mono text-xs">{u.login}</td><td className="p-3 text-xs text-slate-600">{u.classificacao}</td>
                   <td className="p-3"><select disabled={!admin} value={u.perfil} onChange={(e) => post("usuarios", { ...u, perfil: e.target.value })} className="border border-slate-200 rounded-md px-2 py-1 bg-white">
                     {Object.keys(cfg.perfis).map((p) => <option key={p}>{p}</option>)}</select></td>
                   <td className="p-3 text-center"><input type="checkbox" disabled={!admin} checked={u.ativo !== false} onChange={(e) => post("usuarios", { ...u, ativo: e.target.checked })} /></td>
@@ -46,11 +47,13 @@ export default function Gestao() {
             </tbody>
           </table>
           {admin && (
-            <div className="p-3 bg-slate-50 flex gap-2">
+            <div className="p-3 bg-slate-50 flex gap-2 flex-wrap">
               <input value={novo.nome} onChange={(e) => setNovo({ ...novo, nome: e.target.value })} placeholder="Nome" className="flex-1 border border-slate-200 rounded-md px-3 py-2 text-sm" />
-              <input value={novo.email} onChange={(e) => setNovo({ ...novo, email: e.target.value })} placeholder="E-mail" className="flex-1 border border-slate-200 rounded-md px-3 py-2 text-sm" />
+              <input value={novo.login} onChange={(e) => setNovo({ ...novo, login: e.target.value })} placeholder="Login" className="w-28 border border-slate-200 rounded-md px-3 py-2 text-sm" />
+              <input type="password" value={novo.senha} onChange={(e) => setNovo({ ...novo, senha: e.target.value })} placeholder="Senha inicial" className="w-28 border border-slate-200 rounded-md px-3 py-2 text-sm" />
+              <input value={novo.classificacao} onChange={(e) => setNovo({ ...novo, classificacao: e.target.value })} placeholder="Ano · área" className="w-28 border border-slate-200 rounded-md px-3 py-2 text-sm" />
               <select value={novo.perfil} onChange={(e) => setNovo({ ...novo, perfil: e.target.value })} className="border border-slate-200 rounded-md px-2 text-sm bg-white">{Object.keys(cfg.perfis).map((p) => <option key={p}>{p}</option>)}</select>
-              <button onClick={() => { post("usuarios", novo); setNovo({ nome: "", email: "", perfil: "Estagiário" }); }} className="btn"><Plus className="w-4 h-4" />Adicionar</button>
+              <button onClick={() => { post("usuarios", novo); setNovo({ ...VZ }); }} className="btn"><Plus className="w-4 h-4" />Adicionar</button>
             </div>
           )}
         </div>

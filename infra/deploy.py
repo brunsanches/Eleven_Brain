@@ -62,7 +62,13 @@ def package():
 
 def function(role_arn):
     code = package()
-    env = {"Variables": {"TABLE_NAME": NAME}}
+    try:
+        atual = lam.get_function_configuration(FunctionName=NAME).get("Environment", {}).get("Variables", {})
+    except lam.exceptions.ResourceNotFoundException:
+        atual = {}
+    import secrets
+    env = {"Variables": {"TABLE_NAME": NAME, "IA_PROVIDER": os.environ.get("IA_PROVIDER", "bedrock"),
+                         "AUTH_SECRET": atual.get("AUTH_SECRET") or secrets.token_hex(32)}}
     try:
         lam.get_function(FunctionName=NAME)
         lam.update_function_code(FunctionName=NAME, ZipFile=code)

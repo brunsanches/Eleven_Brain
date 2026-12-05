@@ -1,8 +1,9 @@
 import { useState } from "react";
 import { useNavigate, useParams } from "react-router-dom";
-import { CheckCircle2, Circle, Download, Info, AlertTriangle, ShieldAlert, Loader2, Plus, HelpCircle, Gavel, Lightbulb, BadgeCheck } from "lucide-react";
-import { useUsuario } from "../usuario";
-import { api, fmtData } from "../api";
+import { CheckCircle2, Circle, Download, Info, AlertTriangle, ShieldAlert, Loader2, Plus, HelpCircle, Gavel, Lightbulb, BadgeCheck, FileSearch, MessagesSquare } from "lucide-react";
+import { useAuth } from "../auth";
+import { Link } from "react-router-dom";
+import { api, citar, fmtData } from "../api";
 import { useTriagem } from "../useTriagem";
 import { FonteChip, useFonte } from "../components/Fonte";
 import { Semaforo, Simulado, Voltar } from "../components/ui";
@@ -14,8 +15,12 @@ export default function Orientacao() {
   const { t: t0, erro } = useTriagem(id);
   const [tAprov, setTAprov] = useState<any>(null);
   const t = tAprov || t0;
-  const { pode } = useUsuario();
+  const { pode } = useAuth();
   const [coment, setComent] = useState("");
+  const [minuta, setMinuta] = useState("");
+  const [apont, setApont] = useState<any>(null);
+  const [mLoad, setMLoad] = useState(false);
+  const [mErro, setMErro] = useState("");
   const open = useFonte();
   const nav = useNavigate();
   const [info, setInfo] = useState("");
@@ -33,6 +38,8 @@ export default function Orientacao() {
   const faltando = t.checklist.filter((c: any) => c.status === "faltando");
   const sugeridos = t.checklist.filter((c: any) => c.status === "sugerido");
   const aprovar = async () => setTAprov(await api.aprovar(t.id, coment));
+  const analisarMinuta = async () => { setMLoad(true); setMErro(""); try { setApont(await api.minuta(t.id, minuta)); } catch (e: any) { setMErro(e.message); } setMLoad(false); };
+  const ap = apont || t.minuta;
 
   return (
     <div>
@@ -50,7 +57,7 @@ export default function Orientacao() {
             <div key={g.id} className={`rounded-xl border p-4 flex gap-3 ${g.nivel === "revisao" || g.nivel === "aviso" ? "bg-amber-50 border-amber-200" : "bg-rose-50 border-rose-200"}`}>
               {g.nivel === "bloqueio" ? <ShieldAlert className="w-5 h-5 text-rose-600 shrink-0" /> : <AlertTriangle className={`w-5 h-5 shrink-0 ${g.nivel === "revisao" || g.nivel === "aviso" ? "text-amber-600" : "text-rose-600"}`} />}
               <div className="text-sm"><span className="font-semibold mr-1">{NIVEL[g.nivel]}:</span>{g.mensagem}
-                <div className="mt-2 flex gap-2 flex-wrap"><FonteChip id={g.fonte} />{(g.casos || []).map((c: string) => <FonteChip key={c} id={`caso:${c}`} />)}</div></div>
+                <div className="mt-2 flex gap-2 flex-wrap"><FonteChip id={g.fonte} triagem={t.id} />{(g.casos || []).map((c: string) => <FonteChip key={c} id={`caso:${c}`} />)}</div></div>
             </div>
           ))}
         </div>
@@ -67,7 +74,7 @@ export default function Orientacao() {
                 {c.status === "informado" ? <CheckCircle2 className="w-5 h-5 text-emerald-600 shrink-0" /> : c.status === "sugerido" ? <Lightbulb className="w-5 h-5 text-sky-600 shrink-0" /> : <Circle className="w-5 h-5 text-slate-400 shrink-0" />}
                 <span className={c.status === "informado" ? "text-slate-500 line-through decoration-slate-300" : ""}>{c.nome}</span>
                 {c.status === "informado" && <span className="text-[11px] text-emerald-700">já informado no relato</span>}
-                {c.status === "sugerido" && <span className="text-[11px] text-sky-700 flex items-center gap-1">pesou na decisão de <FonteChip id={c.fonte} /></span>}
+                
               </li>
             ))}
           </ul>
@@ -94,13 +101,14 @@ export default function Orientacao() {
 
       {t.casos_semelhantes.length > 0 && (
         <div className="mt-7 card p-5">
-          <h2 className="font-semibold flex items-center gap-2"><Gavel className="w-5 h-5 text-brand-600" /> Como os juízes decidiram casos semelhantes</h2>
-          {t.redacao.comparacao_decisoes && <p className="mt-2 text-[15px] leading-relaxed">{t.redacao.comparacao_decisoes.replace(/\[caso:([^\]]+)\]/g, (_: string, x: string) => (x.length > 10 ? `Proc. ${x}` : `Caso #${x}`))}</p>}
+          <h2 className="font-semibold flex items-center gap-2"><Gavel className="w-5 h-5 text-brand-600" /> Resultados e encaminhamentos de casos semelhantes</h2>
+          <div className="text-[11px] text-slate-500">Descrição de registros anteriores — não indica a chance de êxito deste caso.</div>
+          {t.redacao.comparacao_decisoes && <p className="mt-2 text-[15px] leading-relaxed">{citar(t.redacao.comparacao_decisoes)}</p>}
           <div className="mt-3 divide-y border rounded-lg">
             {t.casos_semelhantes.map((c: any) => (
               <div key={c.id} className="p-3 text-sm flex gap-3 items-start">
-                <span className="text-xs font-semibold w-44 shrink-0">{c.decisao.rotulo}</span>
-                <div className="flex-1 text-slate-700">{c.decisao.resumo}{c.pontos_de_atencao?.length > 0 && <div className="text-xs text-slate-500 mt-1">Atenção: {c.pontos_de_atencao.join("; ")}</div>}</div>
+                <span className="text-xs font-semibold w-36 shrink-0">{c.situacao === "Concluído" ? c.resultado_rotulo : "Em andamento"}</span>
+                <div className="flex-1 text-slate-700">{c.titulo}<div className="text-xs text-slate-500 mt-0.5">Encaminhamento: {c.encaminhamento || "—"}{c.desfecho && ` · ${c.desfecho}`}</div></div>
                 <FonteChip id={c.fonte} />
               </div>
             ))}
@@ -109,7 +117,7 @@ export default function Orientacao() {
       )}
 
       <div className="mt-7 card p-5">
-        <div className="text-xs font-semibold text-brand-600 uppercase tracking-wide">Análise do assistente (Claude via Amazon Bedrock)</div>
+        <div className="text-xs font-semibold text-brand-600 uppercase tracking-wide">Análise do assistente · {t.modo_ia}</div>
         <p className="mt-2 text-[15px] leading-relaxed">{t.redacao.recomendacao}</p>
         <ul className="mt-3 space-y-3">
           {t.redacao.justificativas.map((j: any, i: number) => (
@@ -138,6 +146,28 @@ export default function Orientacao() {
             className="flex-1 rounded-lg border border-slate-200 px-3 py-2 text-sm outline-none focus:border-brand-500" />
           <button disabled={!info.trim() || loading || !pode("criar_triagem")} onClick={atualizar} className="btn">{loading && <Loader2 className="w-4 h-4 animate-spin" />}Atualizar orientação</button>
         </div>
+      </div>
+
+      <div className="mt-5 no-print card p-5">
+        <div className="font-semibold text-sm flex items-center gap-2"><FileSearch className="w-4 h-4 text-brand-600" /> Conferir minuta de petição inicial (fictícia)</div>
+        <textarea rows={6} value={minuta} onChange={(e) => setMinuta(e.target.value)} placeholder="Cole aqui a minuta fictícia da petição inicial…" className="w-full mt-3 rounded-lg border border-slate-200 px-3 py-2 text-sm outline-none focus:border-brand-500" />
+        <div className="flex justify-end mt-2"><button disabled={minuta.trim().length < 80 || mLoad || !pode("criar_triagem")} onClick={analisarMinuta} className="btn">{mLoad && <Loader2 className="w-4 h-4 animate-spin" />}Analisar minuta</button></div>
+        {mErro && <div className="text-sm text-rose-700 mt-2">{mErro}</div>}
+        {ap && (
+          <div className="mt-3">
+            <div className="text-xs text-amber-800 bg-amber-50 rounded-md px-3 py-2">{ap.aviso} <span className="text-slate-500">({ap.origem})</span></div>
+            <ul className="mt-3 space-y-2">{ap.apontamentos.map((a: any, i: number) => (
+              <li key={i} className="text-sm border border-slate-200 rounded-lg p-3"><span className="text-[11px] font-semibold uppercase text-brand-700 mr-2">{a.categoria}</span>{a.descricao}
+                {a.trecho_minuta && <div className="text-xs text-slate-500 mt-1">Trecho: “{a.trecho_minuta}”</div>}
+                <div className="mt-1 flex gap-1.5 flex-wrap">{a.fontes.map((f: string) => <FonteChip key={f} id={f} triagem={t.id} />)}</div></li>))}</ul>
+          </div>
+        )}
+      </div>
+
+      <div className="mt-5 no-print card p-5 flex items-center gap-4">
+        <MessagesSquare className="w-6 h-6 text-brand-600" />
+        <div className="flex-1 text-sm"><div className="font-semibold">Treinar com o juiz simulado</div><div className="text-slate-500 text-xs">Um agente de IA faz o papel de um(a) juiz(a) fictício(a) e questiona você sobre este caso.</div></div>
+        <Link to={`/triagem/${t.id}/juiz`} className="btn">Iniciar simulação</Link>
       </div>
 
       <div className="mt-5 rounded-xl bg-brand-50 border border-brand-100 p-4 flex items-center gap-3 text-xs text-slate-700">

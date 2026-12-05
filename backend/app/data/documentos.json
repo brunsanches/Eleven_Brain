@@ -17,5 +17,15 @@
   "dados_alimentante": "Dados do alimentante (endereço e local de trabalho)",
   "carteira_trabalho": "Carteira de trabalho (CTPS digital)",
   "termo_rescisao": "Termo de rescisão do contrato de trabalho",
-  "holerites": "Holerites dos últimos meses"
+  "holerites": "Holerites dos últimos meses",
+  "print_negativacao": "Print ou certidão da negativação (Serasa/SPC)",
+  "protocolos_atendimento": "Protocolos de atendimento com a empresa",
+  "faturas": "Faturas ou extratos da cobrança",
+  "nota_fiscal": "Nota fiscal ou comprovante de compra",
+  "fotos_defeito": "Fotos ou vídeos do defeito do produto",
+  "certidao_casamento": "Certidão de casamento ou de união estável",
+  "comprovante_vinculo": "Provas do vínculo de trabalho (mensagens, testemunhas, recibos)",
+  "carta_indeferimento": "Carta de indeferimento do INSS",
+  "cnis": "Extrato CNIS",
+  "procuracao": "Procuração assinada para o DJ"
 }

@@ -2,11 +2,11 @@
 import json
 import os
 
-from backend.app import bedrock, knowledge
+from backend.app import bedrock, knowledge, pipeline
 
-textos = [f"{c['titulo']}. {c['fatos']}" for c in knowledge.CASOS]
+textos = [pipeline.texto_caso(c) for c in knowledge.CASOS_SEED]
 vecs = bedrock.embed(textos, "search_document")
-out = {c["id"]: [round(x, 5) for x in v] for c, v in zip(knowledge.CASOS, vecs)}
+out = {c["id"]: [round(x, 5) for x in v] for c, v in zip(knowledge.CASOS_SEED, vecs)}
 with open(os.path.join(knowledge.DATA, "embeddings.json"), "w") as f:
     json.dump(out, f)
 print(len(out), "embeddings")

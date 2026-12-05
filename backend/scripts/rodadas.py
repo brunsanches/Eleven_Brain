@@ -9,10 +9,19 @@ RELATO = ("Sou inquilina, estou com 3 meses de aluguel atrasado porque perdi o e
           "dizendo que se eu não pagar em 30 dias vão entrar com ação de despejo. Tenho o contrato escrito e a notificação aqui comigo.")
 
 
+TOKEN = None
+
+
 def call(path, body=None):
+    h = {"Content-Type": "application/json"}
+    if TOKEN:
+        h["Authorization"] = f"Bearer {TOKEN}"
     req = urllib.request.Request(BASE + path, data=json.dumps(body).encode() if body is not None else None,
-                                 headers={"Content-Type": "application/json", "x-usuario": "u-admin"}, method="POST" if body is not None else "GET")
+                                 headers=h, method="POST" if body is not None else "GET")
     return json.loads(urllib.request.urlopen(req, timeout=90).read())
+
+
+TOKEN = call("/login", {"usuario": "ADMIN", "senha": "DJXI"})["token"]
 
 
 def linha(n, entrada, esperado, r, ok):
@@ -23,8 +32,8 @@ def linha(n, entrada, esperado, r, ok):
 call("/orientacoes/resetar", {})
 print("| Rodada | Entrada | Esperado | Observado | Fontes | Resultado |\n|---|---|---|---|---|---|")
 r1 = call("/triagem", {"relato": RELATO, "area": "Cível"})
-linha(1, "Inquilina, notificação extrajudicial", "amarelo, OI-LOC-INQ v2, sem alertas", r1,
-      r1["semaforo"] == "amarelo" and r1["orientacao"]["versao"] == "v2" and not r1["gatilhos"])
+linha(1, "Inquilina, notificação extrajudicial", "amarelo, OI-LOC-INQ v2, sem alerta de revisão", r1,
+      r1["semaforo"] == "amarelo" and r1["orientacao"]["versao"] == "v2" and not [g for g in r1["gatilhos"] if g["nivel"] != "aviso"])
 r2 = call("/triagem", {"relato": RELATO, "area": "Cível", "anterior_id": r1["id"],
                        "informacao_adicional": "Ontem um oficial de justiça me entregou a citação de uma ação de despejo."})
 linha(2, "+ citação judicial", "vermelho, alerta G1, passo P4", r2,

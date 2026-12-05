@@ -1,12 +1,13 @@
 [
  {
   "id": "4821",
-  "data": "2025-12-03",
+  "sintetico": true,
   "area": "Cível",
   "tipo_demanda": "locacao_inadimplencia",
   "polo_assistido": "locatario",
   "titulo": "Inadimplência em contrato de locação residencial",
-  "fatos": "Assistida, locatária, com 3 meses de aluguel em atraso após perda de emprego. Recebeu notificação extrajudicial da imobiliária para pagar em 30 dias sob pena de ação de despejo. Contrato escrito com fiador. Ainda não havia processo.",
+  "resumo_fatos": "Assistida, locatária, com 3 meses de aluguel em atraso após perda de emprego. Recebeu notificação extrajudicial da imobiliária para pagar em 30 dias sob pena de ação de despejo. Contrato escrito com fiador. Ainda não havia processo.",
+  "questao_juridica": "Defesa do locatário inadimplente e possibilidade de acordo ou purgação da mora",
   "campos": {
    "citacao_judicial": false,
    "notificacao_extrajudicial": true,
@@ -19,30 +20,55 @@
    "rg_cpf",
    "comprovante_residencia",
    "contrato_locacao",
-   "notificacao_recebida"
+   "notificacao_recebida",
+   "comprovantes_pagamento",
+   "comprovante_renda",
+   "documentos_garantia"
   ],
+  "documentos_pendentes": [],
   "documentos_solicitados_depois": [
    "comprovantes_pagamento",
    "comprovante_renda",
    "documentos_garantia"
   ],
+  "encaminhamento": "Acordo extrajudicial de parcelamento",
+  "situacao": "Concluído",
+  "resultado": "acordo",
+  "desfecho": "Acordo extrajudicial de parcelamento em 6 vezes, com anuência do fiador.",
+  "retornos": 2,
   "orientacao_aplicada": {
    "id": "OI-LOC-INQ",
    "versao": "v2"
   },
-  "desfecho": "Acordo extrajudicial de parcelamento em 6 vezes, com anuência do fiador.",
-  "status": "Triado e encerrado",
-  "retornos": 2,
-  "parte_contraria": "Imobiliária Horizonte"
+  "parte_contraria": "Imobiliária Horizonte",
+  "responsaveis": [
+   {
+    "usuario": "u-est1",
+    "papel": "Responsável principal"
+   },
+   {
+    "usuario": "u-est2",
+    "papel": "Apoio"
+   }
+  ],
+  "supervisor": "u-sup1",
+  "fonte": {
+   "sistema": "Law Office (simulado)",
+   "registro": "LO-4821",
+   "data_registro": "2025-12-03",
+   "registrado_por": "u-est1"
+  },
+  "data": "2025-12-03"
  },
  {
   "id": "4678",
-  "data": "2025-11-28",
+  "sintetico": true,
   "area": "Cível",
   "tipo_demanda": "locacao_inadimplencia",
   "polo_assistido": "locatario",
   "titulo": "Ação de despejo por inadimplência já ajuizada",
-  "fatos": "Assistido locatário com 4 meses em atraso. Foi citado em ação de despejo por falta de pagamento movida pela locadora. Contrato escrito sem garantia. Chegou ao DJ com a carta de citação.",
+  "resumo_fatos": "Assistido locatário com 4 meses em atraso. Foi citado em ação de despejo por falta de pagamento movida pela locadora. Contrato escrito sem garantia. Chegou ao DJ com a carta de citação.",
+  "questao_juridica": "Defesa do locatário inadimplente e possibilidade de acordo ou purgação da mora",
   "campos": {
    "citacao_judicial": true,
    "notificacao_extrajudicial": false,
@@ -54,30 +80,55 @@
   "documentos_apresentados": [
    "rg_cpf",
    "contrato_locacao",
-   "mandado_citacao"
+   "mandado_citacao",
+   "comprovante_residencia",
+   "comprovantes_pagamento",
+   "declaracao_hipossuficiencia"
   ],
+  "documentos_pendentes": [],
   "documentos_solicitados_depois": [
    "comprovante_residencia",
    "comprovantes_pagamento",
    "declaracao_hipossuficiencia"
   ],
+  "encaminhamento": "Contestação com purgação da mora",
+  "situacao": "Concluído",
+  "resultado": "favoravel",
+  "desfecho": "Encaminhado ao orientador no mesmo dia; purgação da mora requerida dentro do prazo.",
+  "retornos": 1,
   "orientacao_aplicada": {
    "id": "OI-LOC-INQ",
    "versao": "v2"
   },
-  "desfecho": "Encaminhado ao orientador no mesmo dia; purgação da mora requerida dentro do prazo.",
-  "status": "Triado e encerrado",
-  "retornos": 1,
-  "parte_contraria": "Marta Ribeiro"
+  "parte_contraria": "Marta Ribeiro",
+  "responsaveis": [
+   {
+    "usuario": "u-est2",
+    "papel": "Responsável principal"
+   },
+   {
+    "usuario": "u-est3",
+    "papel": "Apoio"
+   }
+  ],
+  "supervisor": "u-sup1",
+  "fonte": {
+   "sistema": "Law Office (simulado)",
+   "registro": "LO-4678",
+   "data_registro": "2025-11-28",
+   "registrado_por": "u-est2"
+  },
+  "data": "2025-11-28"
  },
  {
   "id": "4390",
-  "data": "2025-10-15",
+  "sintetico": true,
   "area": "Cível",
   "tipo_demanda": "locacao_inadimplencia",
   "polo_assistido": "locatario",
   "titulo": "Rescisão contratual e despejo",
-  "fatos": "Locatária com 2 meses de atraso recebeu notificação para desocupar o imóvel. Contrato escrito com caução de 3 aluguéis. Dúvida se a caução pode ser usada para abater a dívida.",
+  "resumo_fatos": "Locatária com 2 meses de atraso recebeu notificação para desocupar o imóvel. Contrato escrito com caução de 3 aluguéis. Dúvida se a caução pode ser usada para abater a dívida.",
+  "questao_juridica": "Defesa do locatário inadimplente e possibilidade de acordo ou purgação da mora",
   "campos": {
    "citacao_judicial": false,
    "notificacao_extrajudicial": true,
@@ -91,28 +142,51 @@
    "comprovante_residencia",
    "contrato_locacao",
    "notificacao_recebida",
-   "comprovantes_pagamento"
+   "comprovantes_pagamento",
+   "documentos_garantia"
   ],
+  "documentos_pendentes": [],
   "documentos_solicitados_depois": [
    "documentos_garantia"
   ],
+  "encaminhamento": "Negociação com uso da caução",
+  "situacao": "Concluído",
+  "resultado": "acordo",
+  "desfecho": "Negociação: caução abatida da dívida e entrega das chaves em 60 dias.",
+  "retornos": 1,
   "orientacao_aplicada": {
    "id": "OI-LOC-INQ",
    "versao": "v2"
   },
-  "desfecho": "Negociação: caução abatida da dívida e entrega das chaves em 60 dias.",
-  "status": "Triado e encerrado",
-  "retornos": 1,
-  "parte_contraria": "Imobiliária Horizonte"
+  "parte_contraria": "Imobiliária Horizonte",
+  "responsaveis": [
+   {
+    "usuario": "u-est3",
+    "papel": "Responsável principal"
+   },
+   {
+    "usuario": "u-est1",
+    "papel": "Apoio"
+   }
+  ],
+  "supervisor": "u-sup1",
+  "fonte": {
+   "sistema": "Law Office (simulado)",
+   "registro": "LO-4390",
+   "data_registro": "2025-10-15",
+   "registrado_por": "u-est3"
+  },
+  "data": "2025-10-15"
  },
  {
   "id": "4211",
-  "data": "2025-06-10",
+  "sintetico": true,
   "area": "Cível",
   "tipo_demanda": "locacao_inadimplencia",
   "polo_assistido": "locatario",
   "titulo": "Atraso de aluguel com contrato verbal",
-  "fatos": "Assistido aluga cômodo nos fundos de casa por acordo verbal. Está 2 meses atrasado e o locador ameaçou trocar a fechadura. Paga por transferência via Pix.",
+  "resumo_fatos": "Assistido aluga cômodo nos fundos de casa por acordo verbal. Está 2 meses atrasado e o locador ameaçou trocar a fechadura. Paga por transferência via Pix.",
+  "questao_juridica": "Defesa do locatário inadimplente e possibilidade de acordo ou purgação da mora",
   "campos": {
    "citacao_judicial": false,
    "notificacao_extrajudicial": false,
@@ -123,29 +197,53 @@
   },
   "documentos_apresentados": [
    "rg_cpf",
-   "comprovante_residencia"
+   "comprovante_residencia",
+   "comprovantes_pagamento",
+   "conversas_acordo"
   ],
+  "documentos_pendentes": [],
   "documentos_solicitados_depois": [
    "comprovantes_pagamento",
    "conversas_acordo"
   ],
+  "encaminhamento": "Orientação e acordo verbal",
+  "situacao": "Concluído",
+  "resultado": "acordo",
+  "desfecho": "Orientação sobre ilegalidade da troca de fechadura; acordo verbal de pagamento.",
+  "retornos": 3,
   "orientacao_aplicada": {
    "id": "OI-LOC-INQ",
    "versao": "v1"
   },
-  "desfecho": "Orientação sobre ilegalidade da troca de fechadura; acordo verbal de pagamento.",
-  "status": "Triado e encerrado",
-  "retornos": 3,
-  "parte_contraria": null
+  "parte_contraria": null,
+  "responsaveis": [
+   {
+    "usuario": "u-est1",
+    "papel": "Responsável principal"
+   },
+   {
+    "usuario": "u-est2",
+    "papel": "Apoio"
+   }
+  ],
+  "supervisor": "u-sup1",
+  "fonte": {
+   "sistema": "Law Office (simulado)",
+   "registro": "LO-4211",
+   "data_registro": "2025-06-10",
+   "registrado_por": "u-est1"
+  },
+  "data": "2025-06-10"
  },
  {
   "id": "4733",
-  "data": "2025-09-02",
+  "sintetico": true,
   "area": "Cível",
   "tipo_demanda": "locacao_inadimplencia",
   "polo_assistido": "locatario",
   "titulo": "Despejo com purgação anterior",
-  "fatos": "Locatária citada pela segunda vez em ação de despejo por falta de pagamento. Já havia purgado a mora em processo anterior há cerca de um ano. Contrato escrito com seguro-fiança.",
+  "resumo_fatos": "Locatária citada pela segunda vez em ação de despejo por falta de pagamento. Já havia purgado a mora em processo anterior há cerca de um ano. Contrato escrito com seguro-fiança.",
+  "questao_juridica": "Defesa do locatário inadimplente e possibilidade de acordo ou purgação da mora",
   "campos": {
    "citacao_judicial": true,
    "notificacao_extrajudicial": false,
@@ -158,29 +256,53 @@
    "rg_cpf",
    "contrato_locacao",
    "mandado_citacao",
-   "comprovantes_pagamento"
+   "comprovantes_pagamento",
+   "documentos_garantia",
+   "comprovante_renda"
   ],
+  "documentos_pendentes": [],
   "documentos_solicitados_depois": [
    "documentos_garantia",
    "comprovante_renda"
   ],
+  "encaminhamento": "Acordo para desocupação após emenda da mora inadmitida",
+  "situacao": "Concluído",
+  "resultado": "desfavoravel",
+  "desfecho": "Orientador avaliou que a emenda da mora não seria admitida; foco em acordo para desocupação com prazo.",
+  "retornos": 2,
   "orientacao_aplicada": {
    "id": "OI-LOC-INQ",
    "versao": "v2"
   },
-  "desfecho": "Orientador avaliou que a emenda da mora não seria admitida; foco em acordo para desocupação com prazo.",
-  "status": "Triado e encerrado",
-  "retornos": 2,
-  "parte_contraria": "Roberto Lima"
+  "parte_contraria": "Roberto Lima",
+  "responsaveis": [
+   {
+    "usuario": "u-est2",
+    "papel": "Responsável principal"
+   },
+   {
+    "usuario": "u-est3",
+    "papel": "Apoio"
+   }
+  ],
+  "supervisor": "u-sup1",
+  "fonte": {
+   "sistema": "Law Office (simulado)",
+   "registro": "LO-4733",
+   "data_registro": "2025-09-02",
+   "registrado_por": "u-est2"
+  },
+  "data": "2025-09-02"
  },
  {
   "id": "4805",
-  "data": "2025-11-12",
+  "sintetico": true,
   "area": "Cível",
   "tipo_demanda": "locacao_inadimplencia",
   "polo_assistido": "locatario",
   "titulo": "Acordo informal de pagamento descumprido pelo locador",
-  "fatos": "Locatário combinou por WhatsApp pagar o atraso em parcelas, mas o locador enviou notificação de despejo mesmo assim. As conversas foram decisivas para a negociação.",
+  "resumo_fatos": "Locatário combinou por WhatsApp pagar o atraso em parcelas, mas o locador enviou notificação de despejo mesmo assim. As conversas foram decisivas para a negociação.",
+  "questao_juridica": "Defesa do locatário inadimplente e possibilidade de acordo ou purgação da mora",
   "campos": {
    "citacao_judicial": false,
    "notificacao_extrajudicial": true,
@@ -194,29 +316,53 @@
    "rg_cpf",
    "comprovante_residencia",
    "contrato_locacao",
-   "notificacao_recebida"
+   "notificacao_recebida",
+   "conversas_acordo",
+   "comprovantes_pagamento"
   ],
+  "documentos_pendentes": [],
   "documentos_solicitados_depois": [
    "conversas_acordo",
    "comprovantes_pagamento"
   ],
+  "encaminhamento": "Resposta à notificação com provas do acordo",
+  "situacao": "Concluído",
+  "resultado": "favoravel",
+  "desfecho": "Prints do WhatsApp comprovaram o acordo; locador retirou a notificação.",
+  "retornos": 2,
   "orientacao_aplicada": {
    "id": "OI-LOC-INQ",
    "versao": "v2"
   },
-  "desfecho": "Prints do WhatsApp comprovaram o acordo; locador retirou a notificação.",
-  "status": "Triado e encerrado",
-  "retornos": 2,
-  "parte_contraria": "Paulo Nogueira"
+  "parte_contraria": "Paulo Nogueira",
+  "responsaveis": [
+   {
+    "usuario": "u-est3",
+    "papel": "Responsável principal"
+   },
+   {
+    "usuario": "u-est1",
+    "papel": "Apoio"
+   }
+  ],
+  "supervisor": "u-sup1",
+  "fonte": {
+   "sistema": "Law Office (simulado)",
+   "registro": "LO-4805",
+   "data_registro": "2025-11-12",
+   "registrado_por": "u-est3"
+  },
+  "data": "2025-11-12"
  },
  {
   "id": "4550",
-  "data": "2025-07-21",
+  "sintetico": true,
   "area": "Cível",
   "tipo_demanda": "locacao_inadimplencia",
   "polo_assistido": "locatario",
   "titulo": "Aluguel atrasado durante tratamento de saúde",
-  "fatos": "Assistida idosa com 1 mês de atraso por despesas médicas. Recebeu notificação da imobiliária. Contrato escrito com fiador (filho).",
+  "resumo_fatos": "Assistida idosa com 1 mês de atraso por despesas médicas. Recebeu notificação da imobiliária. Contrato escrito com fiador (filho).",
+  "questao_juridica": "Defesa do locatário inadimplente e possibilidade de acordo ou purgação da mora",
   "campos": {
    "citacao_judicial": false,
    "notificacao_extrajudicial": true,
@@ -230,28 +376,51 @@
    "comprovante_residencia",
    "contrato_locacao",
    "notificacao_recebida",
-   "comprovantes_pagamento"
+   "comprovantes_pagamento",
+   "comprovante_renda"
   ],
+  "documentos_pendentes": [],
   "documentos_solicitados_depois": [
    "comprovante_renda"
   ],
+  "encaminhamento": "Acordo de pagamento",
+  "situacao": "Concluído",
+  "resultado": "acordo",
+  "desfecho": "Acordo de pagamento em 2 parcelas.",
+  "retornos": 1,
   "orientacao_aplicada": {
    "id": "OI-LOC-INQ",
    "versao": "v1"
   },
-  "desfecho": "Acordo de pagamento em 2 parcelas.",
-  "status": "Triado e encerrado",
-  "retornos": 1,
-  "parte_contraria": null
+  "parte_contraria": null,
+  "responsaveis": [
+   {
+    "usuario": "u-est1",
+    "papel": "Responsável principal"
+   },
+   {
+    "usuario": "u-est2",
+    "papel": "Apoio"
+   }
+  ],
+  "supervisor": "u-sup1",
+  "fonte": {
+   "sistema": "Law Office (simulado)",
+   "registro": "LO-4550",
+   "data_registro": "2025-07-21",
+   "registrado_por": "u-est1"
+  },
+  "data": "2025-07-21"
  },
  {
   "id": "4870",
-  "data": "2025-12-01",
+  "sintetico": true,
   "area": "Cível",
   "tipo_demanda": "locacao_inadimplencia",
   "polo_assistido": "locatario",
   "titulo": "Citação em despejo com contrato verbal",
-  "fatos": "Assistido citado em ação de despejo; alega que o aluguel era combinado verbalmente e que pagava em dinheiro sem recibo.",
+  "resumo_fatos": "Assistido citado em ação de despejo; alega que o aluguel era combinado verbalmente e que pagava em dinheiro sem recibo.",
+  "questao_juridica": "Defesa do locatário inadimplente e possibilidade de acordo ou purgação da mora",
   "campos": {
    "citacao_judicial": true,
    "notificacao_extrajudicial": false,
@@ -264,28 +433,54 @@
    "rg_cpf",
    "mandado_citacao"
   ],
+  "documentos_pendentes": [
+   "comprovante_residencia",
+   "comprovantes_pagamento",
+   "declaracao_hipossuficiencia"
+  ],
   "documentos_solicitados_depois": [
    "comprovante_residencia",
    "comprovantes_pagamento",
    "declaracao_hipossuficiencia"
   ],
+  "encaminhamento": "Encaminhado ao orientador",
+  "situacao": "Em andamento",
+  "resultado": null,
+  "desfecho": "Em análise pelo orientador; levantamento de testemunhas.",
+  "retornos": 1,
   "orientacao_aplicada": {
    "id": "OI-LOC-INQ",
    "versao": "v2"
   },
-  "desfecho": "Em análise pelo orientador; levantamento de testemunhas.",
-  "status": "Em revisão",
-  "retornos": 1,
-  "parte_contraria": null
+  "parte_contraria": null,
+  "responsaveis": [
+   {
+    "usuario": "u-est2",
+    "papel": "Responsável principal"
+   },
+   {
+    "usuario": "u-est3",
+    "papel": "Apoio"
+   }
+  ],
+  "supervisor": "u-sup1",
+  "fonte": {
+   "sistema": "Law Office (simulado)",
+   "registro": "LO-4870",
+   "data_registro": "2025-12-01",
+   "registrado_por": "u-est2"
+  },
+  "data": "2025-12-01"
  },
  {
   "id": "4512",
-  "data": "2025-05-08",
+  "sintetico": true,
   "area": "Cível",
   "tipo_demanda": "locacao_inadimplencia",
   "polo_assistido": "locador",
   "titulo": "Pequeno locador com inquilino inadimplente",
-  "fatos": "Assistido, aposentado, aluga a única casa dos fundos como complemento de renda. Inquilino não paga há 4 meses. Contrato escrito sem garantia.",
+  "resumo_fatos": "Assistido, aposentado, aluga a única casa dos fundos como complemento de renda. Inquilino não paga há 4 meses. Contrato escrito sem garantia.",
+  "questao_juridica": "Despejo por falta de pagamento e cobrança dos aluguéis",
   "campos": {
    "citacao_judicial": false,
    "notificacao_extrajudicial": true,
@@ -297,30 +492,55 @@
   "documentos_apresentados": [
    "rg_cpf",
    "contrato_locacao",
-   "comprovante_propriedade"
+   "comprovante_propriedade",
+   "demonstrativo_debito",
+   "dados_locatario",
+   "comprovante_renda"
   ],
+  "documentos_pendentes": [],
   "documentos_solicitados_depois": [
    "demonstrativo_debito",
    "dados_locatario",
    "comprovante_renda"
   ],
+  "encaminhamento": "Ação de despejo com liminar",
+  "situacao": "Concluído",
+  "resultado": "favoravel",
+  "desfecho": "Ação de despejo com pedido de liminar ajuizada; liminar deferida.",
+  "retornos": 2,
   "orientacao_aplicada": {
    "id": "OI-LOC-LOC",
    "versao": "v1"
   },
-  "desfecho": "Ação de despejo com pedido de liminar ajuizada; liminar deferida.",
-  "status": "Triado e encerrado",
-  "retornos": 2,
-  "parte_contraria": "José Antunes"
+  "parte_contraria": "José Antunes",
+  "responsaveis": [
+   {
+    "usuario": "u-est3",
+    "papel": "Responsável principal"
+   },
+   {
+    "usuario": "u-est1",
+    "papel": "Apoio"
+   }
+  ],
+  "supervisor": "u-sup1",
+  "fonte": {
+   "sistema": "Law Office (simulado)",
+   "registro": "LO-4512",
+   "data_registro": "2025-05-08",
+   "registrado_por": "u-est3"
+  },
+  "data": "2025-05-08"
  },
  {
   "id": "4601",
-  "data": "2025-08-19",
+  "sintetico": true,
   "area": "Cível",
   "tipo_demanda": "locacao_inadimplencia",
   "polo_assistido": "locador",
   "titulo": "Locadora com fiador e inquilino em atraso",
-  "fatos": "Assistida aluga apartamento herdado; inquilino com 3 meses de atraso; contrato com fiador.",
+  "resumo_fatos": "Assistida aluga apartamento herdado; inquilino com 3 meses de atraso; contrato com fiador.",
+  "questao_juridica": "Despejo por falta de pagamento e cobrança dos aluguéis",
   "campos": {
    "citacao_judicial": false,
    "notificacao_extrajudicial": true,
@@ -336,26 +556,50 @@
    "demonstrativo_debito",
    "documentos_garantia"
   ],
+  "documentos_pendentes": [
+   "dados_locatario"
+  ],
   "documentos_solicitados_depois": [
    "dados_locatario"
   ],
+  "encaminhamento": "Ação de despejo c/c cobrança ajuizada",
+  "situacao": "Em andamento",
+  "resultado": null,
+  "desfecho": "Ação de despejo cumulada com cobrança contra locatário e fiador.",
+  "retornos": 1,
   "orientacao_aplicada": {
    "id": "OI-LOC-LOC",
    "versao": "v1"
   },
-  "desfecho": "Ação de despejo cumulada com cobrança contra locatário e fiador.",
-  "status": "Triado e encerrado",
-  "retornos": 1,
-  "parte_contraria": null
+  "parte_contraria": null,
+  "responsaveis": [
+   {
+    "usuario": "u-est1",
+    "papel": "Responsável principal"
+   },
+   {
+    "usuario": "u-est2",
+    "papel": "Apoio"
+   }
+  ],
+  "supervisor": "u-sup1",
+  "fonte": {
+   "sistema": "Law Office (simulado)",
+   "registro": "LO-4601",
+   "data_registro": "2025-08-19",
+   "registrado_por": "u-est1"
+  },
+  "data": "2025-08-19"
  },
  {
   "id": "4702",
-  "data": "2025-10-01",
+  "sintetico": true,
   "area": "Cível",
   "tipo_demanda": "locacao_inadimplencia",
   "polo_assistido": "locador",
   "titulo": "Locador com contrato verbal",
-  "fatos": "Assistido aluga quarto por acordo verbal e o inquilino parou de pagar há 3 meses.",
+  "resumo_fatos": "Assistido aluga quarto por acordo verbal e o inquilino parou de pagar há 3 meses.",
+  "questao_juridica": "Despejo por falta de pagamento e cobrança dos aluguéis",
   "campos": {
    "citacao_judicial": false,
    "notificacao_extrajudicial": false,
@@ -368,120 +612,889 @@
    "rg_cpf",
    "comprovante_propriedade"
   ],
+  "documentos_pendentes": [
+   "demonstrativo_debito",
+   "dados_locatario"
+  ],
   "documentos_solicitados_depois": [
    "demonstrativo_debito",
    "dados_locatario"
   ],
+  "encaminhamento": "Coleta de provas da locação verbal",
+  "situacao": "Em andamento",
+  "resultado": null,
+  "desfecho": "Orientador definiu prova por recibos e testemunhas.",
+  "retornos": 2,
   "orientacao_aplicada": {
    "id": "OI-LOC-LOC",
    "versao": "v1"
   },
-  "desfecho": "Orientador definiu prova por recibos e testemunhas.",
-  "status": "Triado e encerrado",
-  "retornos": 2,
-  "parte_contraria": null
+  "parte_contraria": null,
+  "responsaveis": [
+   {
+    "usuario": "u-est2",
+    "papel": "Responsável principal"
+   },
+   {
+    "usuario": "u-est3",
+    "papel": "Apoio"
+   }
+  ],
+  "supervisor": "u-sup1",
+  "fonte": {
+   "sistema": "Law Office (simulado)",
+   "registro": "LO-4702",
+   "data_registro": "2025-10-01",
+   "registrado_por": "u-est2"
+  },
+  "data": "2025-10-01"
  },
  {
   "id": "4415",
-  "data": "2025-04-14",
+  "sintetico": true,
   "area": "Família",
   "tipo_demanda": "alimentos",
   "polo_assistido": "alimentando",
   "titulo": "Alimentos para dois filhos",
-  "fatos": "Mãe solicita pensão alimentícia para dois filhos; pai trabalha com carteira assinada.",
+  "resumo_fatos": "Mãe solicita pensão alimentícia para dois filhos; pai trabalha com carteira assinada.",
+  "questao_juridica": "Fixação ou revisão de alimentos",
   "campos": {},
   "documentos_apresentados": [
    "rg_cpf",
    "certidao_nascimento"
+  ],
+  "documentos_pendentes": [
+   "comprovante_despesas_filhos",
+   "dados_alimentante"
   ],
   "documentos_solicitados_depois": [
    "comprovante_despesas_filhos",
    "dados_alimentante"
   ],
+  "encaminhamento": "Ação de alimentos ajuizada",
+  "situacao": "Em andamento",
+  "resultado": null,
+  "desfecho": "Ação de alimentos ajuizada.",
+  "retornos": 2,
   "orientacao_aplicada": {
    "id": "OI-FAM-ALI",
    "versao": "v1"
   },
-  "desfecho": "Ação de alimentos ajuizada.",
-  "status": "Triado e encerrado",
-  "retornos": 2,
-  "parte_contraria": null
+  "parte_contraria": null,
+  "responsaveis": [
+   {
+    "usuario": "u-est3",
+    "papel": "Responsável principal"
+   },
+   {
+    "usuario": "u-est1",
+    "papel": "Apoio"
+   }
+  ],
+  "supervisor": "u-sup1",
+  "fonte": {
+   "sistema": "Law Office (simulado)",
+   "registro": "LO-4415",
+   "data_registro": "2025-04-14",
+   "registrado_por": "u-est3"
+  },
+  "data": "2025-04-14"
  },
  {
   "id": "4888",
-  "data": "2025-11-20",
+  "sintetico": true,
   "area": "Família",
   "tipo_demanda": "alimentos",
   "polo_assistido": "alimentando",
   "titulo": "Família – Guarda e alimentos",
-  "fatos": "Pai pede revisão da guarda e alimentos após mudança de cidade da mãe.",
+  "resumo_fatos": "Pai pede revisão da guarda e alimentos após mudança de cidade da mãe.",
+  "questao_juridica": "Fixação ou revisão de alimentos",
   "campos": {},
   "documentos_apresentados": [
    "rg_cpf",
    "certidao_nascimento"
   ],
+  "documentos_pendentes": [
+   "comprovante_renda"
+  ],
   "documentos_solicitados_depois": [
    "comprovante_renda"
   ],
+  "encaminhamento": "Em análise pelo orientador",
+  "situacao": "Em andamento",
+  "resultado": null,
+  "desfecho": "Em análise.",
+  "retornos": 1,
   "orientacao_aplicada": {
    "id": "OI-FAM-ALI",
    "versao": "v1"
   },
-  "desfecho": "Em análise.",
-  "status": "Em revisão",
-  "retornos": 1,
-  "parte_contraria": null
+  "parte_contraria": null,
+  "responsaveis": [
+   {
+    "usuario": "u-est1",
+    "papel": "Responsável principal"
+   },
+   {
+    "usuario": "u-est2",
+    "papel": "Apoio"
+   }
+  ],
+  "supervisor": "u-sup1",
+  "fonte": {
+   "sistema": "Law Office (simulado)",
+   "registro": "LO-4888",
+   "data_registro": "2025-11-20",
+   "registrado_por": "u-est1"
+  },
+  "data": "2025-11-20"
  },
  {
   "id": "4799",
-  "data": "2025-11-28",
+  "sintetico": true,
   "area": "Trabalhista",
   "tipo_demanda": "verbas_rescisorias",
   "polo_assistido": "trabalhador",
   "titulo": "Contrato de trabalho – verbas rescisórias",
-  "fatos": "Trabalhadora demitida sem receber verbas rescisórias; empresa alega dificuldade financeira.",
+  "resumo_fatos": "Trabalhadora demitida sem receber verbas rescisórias; empresa alega dificuldade financeira.",
+  "questao_juridica": "Cobrança de verbas rescisórias",
   "campos": {},
   "documentos_apresentados": [
    "rg_cpf",
    "carteira_trabalho"
   ],
+  "documentos_pendentes": [
+   "termo_rescisao",
+   "holerites"
+  ],
   "documentos_solicitados_depois": [
    "termo_rescisao",
    "holerites"
   ],
+  "encaminhamento": "Encaminhada à área trabalhista",
+  "situacao": "Em andamento",
+  "resultado": null,
+  "desfecho": "Encaminhada à área trabalhista.",
+  "retornos": 1,
   "orientacao_aplicada": {
    "id": "OI-TRAB-VERB",
    "versao": "v1"
   },
-  "desfecho": "Encaminhada à área trabalhista.",
-  "status": "Triado e encerrado",
-  "retornos": 1,
-  "parte_contraria": null
+  "parte_contraria": null,
+  "responsaveis": [
+   {
+    "usuario": "u-est2",
+    "papel": "Responsável principal"
+   },
+   {
+    "usuario": "u-est3",
+    "papel": "Apoio"
+   }
+  ],
+  "supervisor": "u-sup1",
+  "fonte": {
+   "sistema": "Law Office (simulado)",
+   "registro": "LO-4799",
+   "data_registro": "2025-11-28",
+   "registrado_por": "u-est2"
+  },
+  "data": "2025-11-28"
  },
  {
   "id": "4300",
-  "data": "2025-03-30",
+  "sintetico": true,
   "area": "Trabalhista",
   "tipo_demanda": "verbas_rescisorias",
   "polo_assistido": "trabalhador",
   "titulo": "Horas extras e verbas rescisórias",
-  "fatos": "Trabalhador de restaurante dispensado, com horas extras não pagas.",
+  "resumo_fatos": "Trabalhador de restaurante dispensado, com horas extras não pagas.",
+  "questao_juridica": "Cobrança de verbas rescisórias",
   "campos": {},
   "documentos_apresentados": [
    "rg_cpf",
    "carteira_trabalho",
-   "holerites"
+   "holerites",
+   "termo_rescisao"
   ],
+  "documentos_pendentes": [],
   "documentos_solicitados_depois": [
    "termo_rescisao"
   ],
+  "encaminhamento": "Reclamação ajuizada; resultado não registrado no Law Office",
+  "situacao": "Concluído",
+  "resultado": "indeterminado",
+  "desfecho": "Reclamação trabalhista ajuizada.",
+  "retornos": 1,
   "orientacao_aplicada": {
    "id": "OI-TRAB-VERB",
    "versao": "v1"
   },
-  "desfecho": "Reclamação trabalhista ajuizada.",
-  "status": "Triado e encerrado",
+  "parte_contraria": null,
+  "responsaveis": [
+   {
+    "usuario": "u-est3",
+    "papel": "Responsável principal"
+   },
+   {
+    "usuario": "u-est1",
+    "papel": "Apoio"
+   }
+  ],
+  "supervisor": "u-sup1",
+  "fonte": {
+   "sistema": "Law Office (simulado)",
+   "registro": "LO-4300",
+   "data_registro": "2025-03-30",
+   "registrado_por": "u-est3"
+  },
+  "data": "2025-03-30"
+ },
+ {
+  "id": "5101",
+  "sintetico": true,
+  "area": "Consumidor",
+  "tipo_demanda": "consumidor_negativacao",
+  "polo_assistido": "autor",
+  "titulo": "Negativação indevida por dívida de cartão não reconhecida",
+  "resumo_fatos": "Assistida teve o nome negativado por dívida de cartão de crédito que afirma nunca ter contratado. Tentou resolver com o banco por telefone e guardou os protocolos.",
+  "questao_juridica": "Inexistência de débito e dano moral por negativação indevida",
+  "campos": {
+   "reconhece_divida": false
+  },
+  "documentos_apresentados": [
+   "rg_cpf",
+   "comprovante_residencia",
+   "comprovante_renda",
+   "declaracao_hipossuficiencia",
+   "print_negativacao",
+   "protocolos_atendimento"
+  ],
+  "documentos_pendentes": [],
+  "documentos_solicitados_depois": [],
+  "encaminhamento": "Ação declaratória de inexistência de débito c/c danos morais",
+  "situacao": "Concluído",
+  "resultado": "favoravel",
+  "desfecho": "Débito declarado inexistente e indenização fixada.",
   "retornos": 1,
-  "parte_contraria": null
+  "orientacao_aplicada": {
+   "id": "OI-CONS-NEG",
+   "versao": "v1"
+  },
+  "parte_contraria": null,
+  "responsaveis": [
+   {
+    "usuario": "u-est1",
+    "papel": "Responsável principal"
+   },
+   {
+    "usuario": "u-est3",
+    "papel": "Apoio"
+   }
+  ],
+  "supervisor": "u-sup1",
+  "fonte": {
+   "sistema": "Law Office (simulado)",
+   "registro": "LO-5101",
+   "data_registro": "2025-09-10",
+   "registrado_por": "u-est1"
+  },
+  "data": "2025-09-10"
+ },
+ {
+  "id": "5102",
+  "sintetico": true,
+  "area": "Consumidor",
+  "tipo_demanda": "consumidor_negativacao",
+  "polo_assistido": "autor",
+  "titulo": "Negativação por dívida parcialmente reconhecida",
+  "resumo_fatos": "Assistido negativado por parcela de empréstimo. No atendimento disse que não devia nada, mas depois admitiu que deixou de pagar duas parcelas. Não guardou protocolos.",
+  "questao_juridica": "Inexistência de débito e dano moral por negativação",
+  "campos": {
+   "reconhece_divida": true
+  },
+  "documentos_apresentados": [
+   "rg_cpf",
+   "comprovante_residencia",
+   "comprovante_renda",
+   "declaracao_hipossuficiencia",
+   "print_negativacao"
+  ],
+  "documentos_pendentes": [],
+  "documentos_solicitados_depois": [],
+  "encaminhamento": "Ação declaratória ajuizada",
+  "situacao": "Concluído",
+  "resultado": "desfavoravel",
+  "desfecho": "Pedido improcedente: dívida comprovada pelo banco.",
+  "retornos": 2,
+  "orientacao_aplicada": {
+   "id": "OI-CONS-NEG",
+   "versao": "v1"
+  },
+  "parte_contraria": null,
+  "responsaveis": [
+   {
+    "usuario": "u-est2",
+    "papel": "Responsável principal"
+   },
+   {
+    "usuario": "u-est1",
+    "papel": "Apoio"
+   }
+  ],
+  "supervisor": "u-sup1",
+  "fonte": {
+   "sistema": "Law Office (simulado)",
+   "registro": "LO-5102",
+   "data_registro": "2025-08-02",
+   "registrado_por": "u-est2"
+  },
+  "data": "2025-08-02"
+ },
+ {
+  "id": "5103",
+  "sintetico": true,
+  "area": "Consumidor",
+  "tipo_demanda": "consumidor_negativacao",
+  "polo_assistido": "autor",
+  "titulo": "Negativação após portabilidade de linha telefônica",
+  "resumo_fatos": "Assistida cancelou o plano de celular, mas a operadora continuou cobrando e negativou o nome. Possui protocolo do cancelamento e faturas posteriores.",
+  "questao_juridica": "Cobrança após cancelamento e negativação indevida",
+  "campos": {
+   "reconhece_divida": false
+  },
+  "documentos_apresentados": [
+   "rg_cpf",
+   "comprovante_residencia",
+   "comprovante_renda",
+   "declaracao_hipossuficiencia",
+   "print_negativacao",
+   "protocolos_atendimento",
+   "faturas"
+  ],
+  "documentos_pendentes": [],
+  "documentos_solicitados_depois": [],
+  "encaminhamento": "Reclamação no Procon e ação no Juizado",
+  "situacao": "Concluído",
+  "resultado": "acordo",
+  "desfecho": "Acordo: baixa da negativação e cancelamento da dívida.",
+  "retornos": 1,
+  "orientacao_aplicada": {
+   "id": "OI-CONS-NEG",
+   "versao": "v1"
+  },
+  "parte_contraria": null,
+  "responsaveis": [
+   {
+    "usuario": "u-est3",
+    "papel": "Responsável principal"
+   },
+   {
+    "usuario": "u-est2",
+    "papel": "Apoio"
+   }
+  ],
+  "supervisor": "u-sup1",
+  "fonte": {
+   "sistema": "Law Office (simulado)",
+   "registro": "LO-5103",
+   "data_registro": "2025-10-21",
+   "registrado_por": "u-est3"
+  },
+  "data": "2025-10-21"
+ },
+ {
+  "id": "5104",
+  "sintetico": true,
+  "area": "Consumidor",
+  "tipo_demanda": "consumidor_produto_defeito",
+  "polo_assistido": "autor",
+  "titulo": "Geladeira com defeito e loja recusa troca",
+  "resumo_fatos": "Assistido comprou geladeira que parou de funcionar em 20 dias. A loja recusou a troca e a assistência técnica não resolveu em 30 dias.",
+  "questao_juridica": "Vício do produto e restituição do valor",
+  "campos": {},
+  "documentos_apresentados": [
+   "rg_cpf",
+   "comprovante_residencia",
+   "comprovante_renda",
+   "declaracao_hipossuficiencia",
+   "nota_fiscal",
+   "fotos_defeito"
+  ],
+  "documentos_pendentes": [],
+  "documentos_solicitados_depois": [],
+  "encaminhamento": "Ação no Juizado Especial Cível",
+  "situacao": "Concluído",
+  "resultado": "parcialmente_favoravel",
+  "desfecho": "Restituição do valor deferida; dano moral negado.",
+  "retornos": 1,
+  "orientacao_aplicada": {
+   "id": "OI-GERAL",
+   "versao": "v1"
+  },
+  "parte_contraria": null,
+  "responsaveis": [
+   {
+    "usuario": "u-est1",
+    "papel": "Responsável principal"
+   },
+   {
+    "usuario": "u-est3",
+    "papel": "Apoio"
+   }
+  ],
+  "supervisor": "u-sup1",
+  "fonte": {
+   "sistema": "Law Office (simulado)",
+   "registro": "LO-5104",
+   "data_registro": "2025-07-15",
+   "registrado_por": "u-est1"
+  },
+  "data": "2025-07-15"
+ },
+ {
+  "id": "5105",
+  "sintetico": true,
+  "area": "Consumidor",
+  "tipo_demanda": "consumidor_negativacao",
+  "polo_assistido": "autor",
+  "titulo": "Negativação indevida por conta de luz de imóvel anterior",
+  "resumo_fatos": "Assistida foi negativada por conta de energia de imóvel onde não mora há 3 anos. Ainda não reuniu comprovante de mudança.",
+  "questao_juridica": "Inexistência de débito e negativação indevida",
+  "campos": {
+   "reconhece_divida": false
+  },
+  "documentos_apresentados": [
+   "rg_cpf",
+   "comprovante_residencia",
+   "print_negativacao"
+  ],
+  "documentos_pendentes": [
+   "protocolos_atendimento",
+   "comprovante_residencia"
+  ],
+  "documentos_solicitados_depois": [
+   "protocolos_atendimento",
+   "comprovante_residencia"
+  ],
+  "encaminhamento": "Aguardando documentos",
+  "situacao": "Em andamento",
+  "resultado": null,
+  "desfecho": "",
+  "retornos": 2,
+  "orientacao_aplicada": {
+   "id": "OI-CONS-NEG",
+   "versao": "v1"
+  },
+  "parte_contraria": null,
+  "responsaveis": [
+   {
+    "usuario": "u-est2",
+    "papel": "Responsável principal"
+   },
+   {
+    "usuario": "u-est1",
+    "papel": "Apoio"
+   }
+  ],
+  "supervisor": "u-sup1",
+  "fonte": {
+   "sistema": "Law Office (simulado)",
+   "registro": "LO-5105",
+   "data_registro": "2025-11-25",
+   "registrado_por": "u-est2"
+  },
+  "data": "2025-11-25"
+ },
+ {
+  "id": "5106",
+  "sintetico": true,
+  "area": "Consumidor",
+  "tipo_demanda": "consumidor_bancario",
+  "polo_assistido": "autor",
+  "titulo": "Cobrança de tarifa bancária não contratada",
+  "resumo_fatos": "Assistido aposentado identificou descontos mensais de pacote de tarifas não contratado na conta onde recebe o benefício.",
+  "questao_juridica": "Restituição de tarifas não contratadas",
+  "campos": {},
+  "documentos_apresentados": [
+   "rg_cpf",
+   "comprovante_residencia",
+   "comprovante_renda",
+   "declaracao_hipossuficiencia",
+   "faturas"
+  ],
+  "documentos_pendentes": [],
+  "documentos_solicitados_depois": [],
+  "encaminhamento": "Ação de repetição de indébito",
+  "situacao": "Concluído",
+  "resultado": "favoravel",
+  "desfecho": "Restituição em dobro dos valores descontados.",
+  "retornos": 1,
+  "orientacao_aplicada": {
+   "id": "OI-GERAL",
+   "versao": "v1"
+  },
+  "parte_contraria": null,
+  "responsaveis": [
+   {
+    "usuario": "u-est3",
+    "papel": "Responsável principal"
+   },
+   {
+    "usuario": "u-est2",
+    "papel": "Apoio"
+   }
+  ],
+  "supervisor": "u-sup1",
+  "fonte": {
+   "sistema": "Law Office (simulado)",
+   "registro": "LO-5106",
+   "data_registro": "2025-06-30",
+   "registrado_por": "u-est3"
+  },
+  "data": "2025-06-30"
+ },
+ {
+  "id": "5201",
+  "sintetico": true,
+  "area": "Família",
+  "tipo_demanda": "alimentos",
+  "polo_assistido": "alimentando",
+  "titulo": "Alimentos para filha de 4 anos",
+  "resumo_fatos": "Mãe pede alimentos para a filha; o pai trabalha com carteira assinada e não contribui há 6 meses.",
+  "questao_juridica": "Fixação de alimentos",
+  "campos": {},
+  "documentos_apresentados": [
+   "rg_cpf",
+   "comprovante_residencia",
+   "comprovante_renda",
+   "declaracao_hipossuficiencia",
+   "certidao_nascimento",
+   "comprovante_despesas_filhos",
+   "dados_alimentante"
+  ],
+  "documentos_pendentes": [],
+  "documentos_solicitados_depois": [],
+  "encaminhamento": "Ação de alimentos",
+  "situacao": "Concluído",
+  "resultado": "favoravel",
+  "desfecho": "Alimentos fixados em 30% do salário mínimo e desconto em folha.",
+  "retornos": 1,
+  "orientacao_aplicada": {
+   "id": "OI-FAM-ALI",
+   "versao": "v1"
+  },
+  "parte_contraria": null,
+  "responsaveis": [
+   {
+    "usuario": "u-est1",
+    "papel": "Responsável principal"
+   },
+   {
+    "usuario": "u-est3",
+    "papel": "Apoio"
+   }
+  ],
+  "supervisor": "u-sup1",
+  "fonte": {
+   "sistema": "Law Office (simulado)",
+   "registro": "LO-5201",
+   "data_registro": "2025-05-12",
+   "registrado_por": "u-est1"
+  },
+  "data": "2025-05-12"
+ },
+ {
+  "id": "5202",
+  "sintetico": true,
+  "area": "Família",
+  "tipo_demanda": "alimentos",
+  "polo_assistido": "alimentando",
+  "titulo": "Alimentos com pai autônomo",
+  "resumo_fatos": "Mãe pede alimentos para dois filhos; o pai é autônomo e a renda dele é incerta.",
+  "questao_juridica": "Fixação de alimentos com renda incerta do alimentante",
+  "campos": {},
+  "documentos_apresentados": [
+   "rg_cpf",
+   "comprovante_residencia",
+   "comprovante_renda",
+   "declaracao_hipossuficiencia",
+   "certidao_nascimento",
+   "dados_alimentante"
+  ],
+  "documentos_pendentes": [
+   "comprovante_despesas_filhos"
+  ],
+  "documentos_solicitados_depois": [
+   "comprovante_despesas_filhos"
+  ],
+  "encaminhamento": "Audiência de conciliação",
+  "situacao": "Concluído",
+  "resultado": "acordo",
+  "desfecho": "Acordo homologado em audiência.",
+  "retornos": 2,
+  "orientacao_aplicada": {
+   "id": "OI-FAM-ALI",
+   "versao": "v1"
+  },
+  "parte_contraria": null,
+  "responsaveis": [
+   {
+    "usuario": "u-est2",
+    "papel": "Responsável principal"
+   },
+   {
+    "usuario": "u-est1",
+    "papel": "Apoio"
+   }
+  ],
+  "supervisor": "u-sup1",
+  "fonte": {
+   "sistema": "Law Office (simulado)",
+   "registro": "LO-5202",
+   "data_registro": "2025-09-03",
+   "registrado_por": "u-est2"
+  },
+  "data": "2025-09-03"
+ },
+ {
+  "id": "5203",
+  "sintetico": true,
+  "area": "Família",
+  "tipo_demanda": "guarda",
+  "polo_assistido": "autor",
+  "titulo": "Guarda unilateral após mudança de cidade",
+  "resumo_fatos": "Pai pede guarda unilateral do filho após a mãe mudar de cidade sem aviso.",
+  "questao_juridica": "Modificação de guarda",
+  "campos": {},
+  "documentos_apresentados": [
+   "rg_cpf",
+   "comprovante_residencia",
+   "comprovante_renda",
+   "declaracao_hipossuficiencia",
+   "certidao_nascimento"
+  ],
+  "documentos_pendentes": [],
+  "documentos_solicitados_depois": [],
+  "encaminhamento": "Ação de modificação de guarda",
+  "situacao": "Concluído",
+  "resultado": "parcialmente_favoravel",
+  "desfecho": "Guarda compartilhada com residência paterna.",
+  "retornos": 1,
+  "orientacao_aplicada": {
+   "id": "OI-GERAL",
+   "versao": "v1"
+  },
+  "parte_contraria": null,
+  "responsaveis": [
+   {
+    "usuario": "u-est3",
+    "papel": "Responsável principal"
+   },
+   {
+    "usuario": "u-est2",
+    "papel": "Apoio"
+   }
+  ],
+  "supervisor": "u-sup1",
+  "fonte": {
+   "sistema": "Law Office (simulado)",
+   "registro": "LO-5203",
+   "data_registro": "2025-10-08",
+   "registrado_por": "u-est3"
+  },
+  "data": "2025-10-08"
+ },
+ {
+  "id": "5301",
+  "sintetico": true,
+  "area": "Trabalhista",
+  "tipo_demanda": "verbas_rescisorias",
+  "polo_assistido": "trabalhador",
+  "titulo": "Verbas rescisórias de auxiliar de limpeza",
+  "resumo_fatos": "Trabalhadora dispensada sem receber aviso prévio e multa do FGTS.",
+  "questao_juridica": "Cobrança de verbas rescisórias",
+  "campos": {},
+  "documentos_apresentados": [
+   "rg_cpf",
+   "comprovante_residencia",
+   "carteira_trabalho",
+   "termo_rescisao",
+   "holerites"
+  ],
+  "documentos_pendentes": [],
+  "documentos_solicitados_depois": [],
+  "encaminhamento": "Reclamação trabalhista",
+  "situacao": "Concluído",
+  "resultado": "acordo",
+  "desfecho": "Acordo em audiência inicial.",
+  "retornos": 1,
+  "orientacao_aplicada": {
+   "id": "OI-TRAB-VERB",
+   "versao": "v1"
+  },
+  "parte_contraria": null,
+  "responsaveis": [
+   {
+    "usuario": "u-est1",
+    "papel": "Responsável principal"
+   },
+   {
+    "usuario": "u-est3",
+    "papel": "Apoio"
+   }
+  ],
+  "supervisor": "u-sup1",
+  "fonte": {
+   "sistema": "Law Office (simulado)",
+   "registro": "LO-5301",
+   "data_registro": "2025-04-22",
+   "registrado_por": "u-est1"
+  },
+  "data": "2025-04-22"
+ },
+ {
+  "id": "5302",
+  "sintetico": true,
+  "area": "Trabalhista",
+  "tipo_demanda": "verbas_rescisorias",
+  "polo_assistido": "trabalhador",
+  "titulo": "Verbas rescisórias e horas extras de vendedor",
+  "resumo_fatos": "Vendedor dispensado sem pagamento das férias proporcionais e com horas extras habituais.",
+  "questao_juridica": "Verbas rescisórias e horas extras",
+  "campos": {},
+  "documentos_apresentados": [
+   "rg_cpf",
+   "comprovante_residencia",
+   "carteira_trabalho",
+   "termo_rescisao",
+   "holerites"
+  ],
+  "documentos_pendentes": [],
+  "documentos_solicitados_depois": [],
+  "encaminhamento": "Reclamação trabalhista",
+  "situacao": "Concluído",
+  "resultado": "favoravel",
+  "desfecho": "Condenação ao pagamento das verbas e horas extras.",
+  "retornos": 1,
+  "orientacao_aplicada": {
+   "id": "OI-TRAB-VERB",
+   "versao": "v1"
+  },
+  "parte_contraria": null,
+  "responsaveis": [
+   {
+    "usuario": "u-est2",
+    "papel": "Responsável principal"
+   },
+   {
+    "usuario": "u-est1",
+    "papel": "Apoio"
+   }
+  ],
+  "supervisor": "u-sup1",
+  "fonte": {
+   "sistema": "Law Office (simulado)",
+   "registro": "LO-5302",
+   "data_registro": "2025-08-18",
+   "registrado_por": "u-est2"
+  },
+  "data": "2025-08-18"
+ },
+ {
+  "id": "5303",
+  "sintetico": true,
+  "area": "Trabalhista",
+  "tipo_demanda": "vinculo_empregaticio",
+  "polo_assistido": "trabalhador",
+  "titulo": "Reconhecimento de vínculo sem registro",
+  "resumo_fatos": "Trabalhador diz que trabalhou 2 anos sem carteira em uma oficina, mas não tem testemunhas nem mensagens que comprovem.",
+  "questao_juridica": "Reconhecimento de vínculo empregatício",
+  "campos": {},
+  "documentos_apresentados": [
+   "rg_cpf"
+  ],
+  "documentos_pendentes": [
+   "comprovante_vinculo"
+  ],
+  "documentos_solicitados_depois": [
+   "comprovante_vinculo"
+  ],
+  "encaminhamento": "Reclamação trabalhista",
+  "situacao": "Concluído",
+  "resultado": "desfavoravel",
+  "desfecho": "Vínculo não reconhecido por falta de provas.",
+  "retornos": 3,
+  "orientacao_aplicada": {
+   "id": "OI-GERAL",
+   "versao": "v1"
+  },
+  "parte_contraria": null,
+  "responsaveis": [
+   {
+    "usuario": "u-est3",
+    "papel": "Responsável principal"
+   },
+   {
+    "usuario": "u-est2",
+    "papel": "Apoio"
+   }
+  ],
+  "supervisor": "u-sup1",
+  "fonte": {
+   "sistema": "Law Office (simulado)",
+   "registro": "LO-5303",
+   "data_registro": "2025-09-29",
+   "registrado_por": "u-est3"
+  },
+  "data": "2025-09-29"
+ },
+ {
+  "id": "5401",
+  "sintetico": true,
+  "area": "Previdenciário",
+  "tipo_demanda": "previdenciario",
+  "polo_assistido": "autor",
+  "titulo": "Benefício por incapacidade negado",
+  "resumo_fatos": "Assistida teve auxílio por incapacidade negado pelo INSS.",
+  "questao_juridica": "Concessão de benefício por incapacidade",
+  "campos": {},
+  "documentos_apresentados": [
+   "rg_cpf",
+   "carta_indeferimento"
+  ],
+  "documentos_pendentes": [
+   "cnis"
+  ],
+  "documentos_solicitados_depois": [
+   "cnis"
+  ],
+  "encaminhamento": "Encaminhado à Defensoria (fora do escopo do DJ)",
+  "situacao": "Concluído",
+  "resultado": "indeterminado",
+  "desfecho": "Encaminhamento externo; resultado desconhecido.",
+  "retornos": 1,
+  "orientacao_aplicada": {
+   "id": "OI-GERAL",
+   "versao": "v1"
+  },
+  "parte_contraria": null,
+  "responsaveis": [
+   {
+    "usuario": "u-est1",
+    "papel": "Responsável principal"
+   },
+   {
+    "usuario": "u-est3",
+    "papel": "Apoio"
+   }
+  ],
+  "supervisor": "u-sup1",
+  "fonte": {
+   "sistema": "Law Office (simulado)",
+   "registro": "LO-5401",
+   "data_registro": "2025-11-05",
+   "registrado_por": "u-est1"
+  },
+  "data": "2025-11-05"
  }
 ]

@@ -2,7 +2,7 @@ import base64
 import json
 import traceback
 
-from . import gestao, knowledge, pipeline
+from . import casos, gestao, ia, indicadores, juiz, knowledge, minuta, pipeline, store
 
 
 def _resp(status, body):
@@ -10,56 +10,81 @@ def _resp(status, body):
             "body": json.dumps(body, ensure_ascii=False, default=str)}
 
 
-def route(method, path, body, query, usuario=None):
+PERM_POST = {"/triagem": "criar_triagem", "/contexto": "criar_triagem", "/casos": "criar_triagem", "/minuta": "criar_triagem",
+             "/juiz": "criar_triagem", "/orientacoes/publicar": "publicar_orientacao", "/orientacoes/resetar": "publicar_orientacao"}
+
+
+def route(method, path, body, query, headers=None):
+    headers = {k.lower(): v for k, v in (headers or {}).items()}
     path = "/" + path.strip("/")
     if path.startswith("/api"):
         path = path[4:] or "/"
-    usuario = usuario or "u-lucas"
     if path == "/health":
-        return 200, {"ok": True}
-    if path == "/gestao/eu":
-        return 200, {"usuario": gestao.usuario(usuario), "permissoes": sorted(gestao.permissoes_de(usuario)),
-                     "usuarios": [{"id": u["id"], "nome": u["nome"], "perfil": u["perfil"]} for u in gestao.config()["usuarios"] if u.get("ativo", True)]}
+        return 200, {"ok": True, "modo_ia": ia.rotulo()}
+    if path == "/login" and method == "POST":
+        return 200, gestao.login(body.get("usuario"), body.get("senha"))
+    uid = gestao.validar_token((headers.get("authorization") or "").replace("Bearer ", ""))
+    if not uid:
+        return 401, {"erro": "Sessão expirada ou inválida. Faça login novamente."}
+    if path == "/eu":
+        u = gestao.usuario(uid)
+        return 200, {"usuario": {k: u[k] for k in ("id", "login", "nome", "perfil", "classificacao")}, "permissoes": sorted(gestao.permissoes_de(uid)),
+                     "estagiarios": [{"id": x["id"], "nome": x["nome"], "classificacao": x.get("classificacao"), "perfil": x["perfil"]}
+                                     for x in gestao.config()["usuarios"] if x.get("ativo", True)], "modo_ia": ia.rotulo()}
     if path.startswith("/gestao"):
         if method == "GET":
-            gestao.exigir(usuario, "visualizar")
-            return 200, dict(gestao.config(), catalogo_permissoes=gestao.PERMISSOES)
-        gestao.exigir(usuario, "gerir_usuarios")
-        acoes = {"/gestao/usuarios": lambda: gestao.salvar_usuario(body),
-                 "/gestao/usuarios/remover": lambda: gestao.remover_usuario(body["id"]),
-                 "/gestao/perfis": lambda: gestao.salvar_perfil(body),
-                 "/gestao/perfis/remover": lambda: gestao.remover_perfil(body["nome"]),
+            gestao.exigir(uid, "visualizar")
+            return 200, gestao.publico(gestao.config())
+        gestao.exigir(uid, "gerir_usuarios")
+        acoes = {"/gestao/usuarios": lambda: gestao.salvar_usuario(body), "/gestao/usuarios/remover": lambda: gestao.remover_usuario(body["id"]),
+                 "/gestao/perfis": lambda: gestao.salvar_perfil(body), "/gestao/perfis/remover": lambda: gestao.remover_perfil(body["nome"]),
                  "/gestao/elegibilidade": lambda: gestao.salvar_elegibilidade(body)}
         if path not in acoes:
             return 404, {"erro": "rota não encontrada"}
-        return 200, dict(acoes[path](), catalogo_permissoes=gestao.PERMISSOES)
-    if method == "POST":
-        perm = {"/triagem": "criar_triagem", "/orientacoes/publicar": "publicar_orientacao",
-                "/orientacoes/resetar": "publicar_orientacao"}.get(path, "aprovar_revisao" if path.endswith("/aprovar") else "visualizar")
-    else:
-        perm = "visualizar"
-    gestao.exigir(usuario, perm)
+        return 200, acoes[path]()
+    perm = (PERM_POST.get(path) or ("aprovar_revisao" if path.endswith("/aprovar") else "visualizar")) if method == "POST" else "visualizar"
+    gestao.exigir(uid, perm)
+    if path == "/painel":
+        return 200, casos.painel()
+    if path == "/casos" and method == "GET":
+        return 200, casos.listar(query)
+    if path == "/casos" and method == "POST":
+        return 200, casos.detalhe(casos.salvar(body, uid)["id"])
+    if path.startswith("/casos/"):
+        d = casos.detalhe(path.split("/")[2])
+        return (200, d) if d else (404, {"erro": "caso não encontrado"})
+    if path == "/contexto" and method == "POST":
+        ctx = pipeline.contexto(body)
+        ctx["fontes"] = sorted(ctx["fontes"])
+        return 200, ctx
     if path == "/triagem" and method == "POST":
-        return 200, pipeline.triagem(body, usuario)
+        return 200, pipeline.triagem(body, uid)
+    if path == "/minuta" and method == "POST":
+        return 200, minuta.analisar(body)
+    if path == "/juiz" and method == "POST":
+        return 200, juiz.conversar(body)
+    if path == "/indicadores":
+        return 200, indicadores.calcular(query)
     if path.startswith("/triagens/") and path.endswith("/aprovar") and method == "POST":
-        t = pipeline.aprovar(path.split("/")[2], usuario, body.get("comentario", ""))
+        t = pipeline.aprovar(path.split("/")[2], uid, body.get("comentario", ""))
         return (200, t) if t else (404, {"erro": "não encontrada"})
     if path == "/triagens":
         return 200, pipeline.historico()
     if path.startswith("/triagens/"):
-        t = pipeline.store.get(f"triagem#{path.split('/')[-1]}")
+        t = store.get(f"triagem#{path.split('/')[2]}")
         return (200, t) if t else (404, {"erro": "não encontrada"})
     if path == "/fonte":
         f = pipeline.fonte(query.get("id", ""), query.get("triagem"))
         return (200, f) if f else (404, {"erro": "fonte não encontrada"})
     if path == "/orientacoes":
-        return 200, knowledge.orientacoes()
+        return 200, [o for o in knowledge.orientacoes()]
     if path == "/orientacoes/publicar" and method == "POST":
         return 200, knowledge.publicar(body["id"], body["versao"], body.get("data"))
     if path == "/orientacoes/resetar" and method == "POST":
         return 200, knowledge.resetar()
-    if path == "/casos":
-        return 200, knowledge.CASOS
+    if path == "/catalogo":
+        return 200, {"documentos": knowledge.DOCUMENTOS, "tipos": pipeline.TIPO_ROTULO, "areas": pipeline.AREAS,
+                     "situacoes": casos.SITUACOES, "resultados": {k: pipeline.RESULTADO_ROTULO[k] for k in casos.RESULTADOS}}
     return 404, {"erro": f"rota não encontrada: {method} {path}"}
 
 
@@ -73,12 +98,11 @@ def lambda_handler(event, context):
         raw = base64.b64decode(raw).decode()
     try:
         body = json.loads(raw) if raw else {}
-        headers = {k.lower(): v for k, v in (event.get("headers") or {}).items()}
-        status, out = route(method, event.get("rawPath", "/"), body, event.get("queryStringParameters") or {}, headers.get("x-usuario"))
+        status, out = route(method, event.get("rawPath", "/"), body, event.get("queryStringParameters") or {}, event.get("headers") or {})
         return _resp(status, out)
     except PermissionError as e:
         return _resp(403, {"erro": str(e)})
-    except ValueError as e:
+    except (ValueError, KeyError) as e:
         return _resp(400, {"erro": str(e)})
     except Exception as e:
         traceback.print_exc()
