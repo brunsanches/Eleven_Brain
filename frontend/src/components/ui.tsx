@@ -29,5 +29,5 @@ export function Semaforo({ s, compact }: { s: string; compact?: boolean }) {
 }
 
 export function Simulado() {
-  return <span className="text-[10px] uppercase tracking-wide bg-amber-100 text-amber-800 rounded px-1.5 py-0.5 font-semibold">Dados fictícios</span>;
+  return <span className="text-[10px] uppercase tracking-wide bg-amber-100 text-amber-800 rounded px-1.5 py-0.5 font-semibold">Dados fictícios + públicos (TJSP)</span>;
 }

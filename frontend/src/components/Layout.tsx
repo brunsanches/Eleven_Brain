@@ -31,7 +31,7 @@ export default function Layout() {
           ))}
         </nav>
         <div className="mt-auto p-4">
-          <div className="text-[10px] text-white/40 mb-3 leading-snug">Dados fictícios. Apoio à triagem — não substitui a análise do orientador.</div>
+          <div className="text-[10px] text-white/40 mb-3 leading-snug">Casos fictícios e sentenças públicas do TJSP (anonimizadas). Apoio à triagem — não substitui a análise do orientador.</div>
           <div className="flex items-center gap-2 text-xs text-white/80">
             <span className="w-7 h-7 rounded-full bg-white/15 grid place-items-center text-[10px] font-semibold shrink-0">{ini(eu?.nome)}</span>
             <div className="min-w-0 flex-1">

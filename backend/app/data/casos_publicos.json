@@ -1605,52 +1605,6 @@
   "parte_contraria": null
  },
  {
-  "id": "1006960-96.2018.8.26.0624",
-  "origem": "publico",
-  "fonte_publica": "TJSP – Consulta de Julgados de 1º Grau",
-  "link": "https://esaj.tjsp.jus.br/cjpg/pesquisar.do?dadosConsulta.nuProcesso=1006960-96.2018.8.26.0624",
-  "data": "2025-03-11",
-  "area": "Cível",
-  "tema": "Reivindicação de imóvel com usucapião",
-  "tipo_demanda": "usucapiao",
-  "polo_assistido": "autor",
-  "titulo": "Reivindicação de lotes com defesa de usucapião",
-  "fatos": "Os autores, proprietários registrados de dois lotes em loteamento, constataram que os réus haviam edificado residências sobre seus terrenos. Os réus alegam ter adquirido e possuído os lotes desde meados de 1987, com aprovação municipal, exercendo posse mansa, pacífica e ininterrupta por mais de 32 anos. Os autores sustentam que a posse seria injusta, clandestina e precária.",
-  "pedido": null,
-  "classe": "Procedimento Comum Cível",
-  "assunto": "Reivindicação",
-  "magistrado": "Danielle Oliveira de Menezes Pinto Rafful Kanawaty",
-  "vara": "1ª Vara Cível, Foro de Tatuí",
-  "decisao": {
-   "resultado": "outro",
-   "resumo": "<UNKNOWN>",
-   "fundamentos": [
-    "Exceção de usucapião ordinária (posse de mais de 32 anos com boa-fé e justo título)",
-    "Documentos de aprovação e numeração predial da Prefeitura Municipal de Tatuí (27.10.1987)",
-    "Registros no Cartório de Registro de Imóveis (matrículas e desmembramento de 2011)"
-   ]
-  },
-  "documentos_relevantes": [
-   "Laudo técnico sobre localização dos imóveis",
-   "Certidão de numeração predial da Prefeitura Municipal",
-   "Escritura pública de aquisição do lote (07.07.1986)",
-   "Parecer do Cartório de Registro de Imóveis"
-  ],
-  "pontos_de_atencao": [
-   "Verificar se a posse foi realmente mansa, pacífica e ininterrupta, considerando a alegação de vizinhança com pai de um dos autores",
-   "Analisar se a aprovação municipal e numeração predial constituem elementos de boa-fé e justo título para usucapião",
-   "Avaliar se houve invasão clandestina ou se a posse foi exercida de forma ostensiva e contínua"
-  ],
-  "campos": {},
-  "documentos_apresentados": [],
-  "documentos_solicitados_depois": [],
-  "status": "Sentença publicada",
-  "desfecho": "<UNKNOWN>",
-  "orientacao_aplicada": null,
-  "retornos": null,
-  "parte_contraria": null
- },
- {
   "id": "1149395-06.2024.8.26.0100",
   "origem": "publico",
   "fonte_publica": "TJSP – Consulta de Julgados de 1º Grau",
