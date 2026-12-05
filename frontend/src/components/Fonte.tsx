@@ -42,6 +42,8 @@ export function FonteProvider({ children }: { children: ReactNode }) {
                     ))}
                   </dl>
                 )}
+                {data.link && <a href={data.link} target="_blank" rel="noreferrer" className="btn mt-5 text-xs">Abrir no TJSP (consulta pública)</a>}
+                {data.anonimizado && <div className="mt-4 text-[11px] text-sky-800 bg-sky-50 rounded-md px-3 py-2">Sentença pública do TJSP em que o DJ XI de Agosto atuou. Resumo estruturado por IA com nomes das partes anonimizados.</div>}
                 {data.simulado && <div className="mt-6 text-[11px] text-amber-700 bg-amber-50 rounded-md px-3 py-2">Registro fictício criado para a demonstração (BLIS II).</div>}
               </>
             )}

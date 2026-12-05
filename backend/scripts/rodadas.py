@@ -11,7 +11,7 @@ RELATO = ("Sou inquilina, estou com 3 meses de aluguel atrasado porque perdi o e
 
 def call(path, body=None):
     req = urllib.request.Request(BASE + path, data=json.dumps(body).encode() if body is not None else None,
-                                 headers={"Content-Type": "application/json"}, method="POST" if body is not None else "GET")
+                                 headers={"Content-Type": "application/json", "x-usuario": "u-admin"}, method="POST" if body is not None else "GET")
     return json.loads(urllib.request.urlopen(req, timeout=90).read())
 
 

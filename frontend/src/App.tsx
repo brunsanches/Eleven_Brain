@@ -8,6 +8,7 @@ import Orientacao from "./pages/Orientacao";
 import Atualizada from "./pages/Atualizada";
 import Historico from "./pages/Historico";
 import Base from "./pages/Base";
+import Gestao from "./pages/Gestao";
 
 export default function App() {
   return (
@@ -21,6 +22,7 @@ export default function App() {
           <Route path="triagem/:id/atualizada" element={<Atualizada />} />
           <Route path="historico" element={<Historico />} />
           <Route path="base" element={<Base />} />
+          <Route path="gestao" element={<Gestao />} />
         </Route>
       </Routes>
     </FonteProvider>

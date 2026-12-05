@@ -1,0 +1,2712 @@
+[
+ {
+  "id": "0007092-34.2025.8.26.0008",
+  "origem": "publico",
+  "fonte_publica": "TJSP – Consulta de Julgados de 1º Grau",
+  "link": "https://esaj.tjsp.jus.br/cjpg/pesquisar.do?dadosConsulta.nuProcesso=0007092-34.2025.8.26.0008",
+  "data": "2026-10-11",
+  "area": "Fazenda Pública",
+  "tema": "Honorários sucumbenciais e gratuidade de justiça",
+  "tipo_demanda": "cumprimento_sentenca_honorarios",
+  "polo_assistido": "reu",
+  "titulo": "Suspensão de exigibilidade de honorários sucumbenciais por permanência de gratuidade de justiça",
+  "fatos": "O assistido foi beneficiário de gratuidade de justiça em ação principal e restou vencido, gerando obrigação de pagar honorários sucumbenciais. O exequente ajuizou cumprimento de sentença para cobrar os honorários no valor de R$ 2.500,00, argumentando que o assistido teria cessado o estado de pobreza por exercer atividade como corretor de imóveis e estar representado por entidade de assistência jurídica. O assistido permanecia representado pelo Departamento Jurídico XI de Agosto.",
+  "pedido": null,
+  "classe": "Cumprimento de sentença",
+  "assunto": "Indenização por Dano Moral",
+  "magistrado": "RAFAEL VIOTTI SCHLOBACH",
+  "vara": "3ª Vara Cível, Foro Regional VIII - Tatuapé",
+  "decisao": {
+   "resultado": "improcedente",
+   "resumo": "O juiz acolheu a impugnação do assistido e extinguiu o cumprimento de sentença, mantendo a suspensão da exigibilidade dos honorários sucumbenciais por falta de comprovação, pelo exequente, da cessação do estado de pobreza. A decisão foi favorável ao assistido.",
+   "fundamentos": [
+    "Art. 98, §3º do Código de Processo Civil: a exigibilidade das obrigações decorrentes de sucumbência do beneficiário de gratuidade fica suspensa e só pode ser executada se comprovada a cessação da insuficiência de recursos",
+    "Art. 373, I do CPC: o ônus probatório de demonstrar a alteração da situação econômica incumbe ao credor, não ao beneficiário",
+    "Jurisprudência do TJSP (Agravo de Instrumento 2016412-64.2026.8.26.0000): a mera alegação genérica de atividade profissional, sem prova de rendimentos contemporâneos incompatíveis com a gratuidade, é insuficiente"
+   ]
+  },
+  "documentos_relevantes": [
+   "Documentos comprobatórios da situação econômica apresentados pelos executados (fls. 34/86, 87/88)",
+   "Decisão original que deferiu a gratuidade (fl. 107 dos autos principais), reconhecendo a triagem socioeconômica realizada pelo Departamento Jurídico XI de Agosto",
+   "Manifestação do exequente (fls. 26/29) com alegação genérica sobre atividade profissional do executado, desacompanhada de prova"
+  ],
+  "pontos_de_atencao": [
+   "A representação contínua pelo Departamento Jurídico XI de Agosto reforça a presunção de permanência da hipossuficiência, dispensando nova comprovação documental",
+   "O ônus probatório é do credor (exequente) para demonstrar cessação da pobreza, não do beneficiário para comprovar sua permanência",
+   "Alegações genéricas sobre atividade profissional, sem prova de rendimentos contemporâneos e incompatibilidade com o padrão de vida anterior, são insuficientes para afastar a gratuidade"
+  ],
+  "campos": {},
+  "documentos_apresentados": [],
+  "documentos_solicitados_depois": [],
+  "status": "Sentença publicada",
+  "desfecho": "O juiz acolheu a impugnação do assistido e extinguiu o cumprimento de sentença, mantendo a suspensão da exigibilidade dos honorários sucumbenciais por falta de comprovação, pelo exequente, da cessação do estado de pobreza. A decisão foi favorável ao assistido.",
+  "orientacao_aplicada": null,
+  "retornos": null,
+  "parte_contraria": null
+ },
+ {
+  "id": "0001576-14.2026.8.26.0003",
+  "origem": "publico",
+  "fonte_publica": "TJSP – Consulta de Julgados de 1º Grau",
+  "link": "https://esaj.tjsp.jus.br/cjpg/pesquisar.do?dadosConsulta.nuProcesso=0001576-14.2026.8.26.0003",
+  "data": "2026-07-27",
+  "area": "Cível",
+  "tema": "Cumprimento de sentença - locação",
+  "tipo_demanda": "locacao_inadimplencia",
+  "polo_assistido": "autor",
+  "titulo": "Extinção de execução por cumprimento de sentença em locação de móvel",
+  "fatos": "O Departamento Jurídico XI de Agosto ajuizou cumprimento de sentença contra empresa de aluguel de veículos. A execução foi promovida para cobrar valores decorrentes de contrato de locação de móvel.",
+  "pedido": null,
+  "classe": "Cumprimento de sentença",
+  "assunto": "Locação de Móvel",
+  "magistrado": "JU HYEON LEE",
+  "vara": "1ª Vara Cível, Foro Regional III - Jabaquara",
+  "decisao": {
+   "resultado": "extinto_sem_merito",
+   "resumo": "O juiz extinguiu a execução com fundamento no artigo 924, inciso II, do CPC, determinando o levantamento dos valores depositados em favor do assistido.",
+   "fundamentos": [
+    "Artigo 924, inciso II, do Código de Processo Civil - extinção da execução",
+    "Depósito de valores pela parte executada",
+    "Cumprimento da obrigação durante o processo executivo"
+   ]
+  },
+  "documentos_relevantes": [
+   "Manifestação da parte executada",
+   "Formulário com valores depositados",
+   "Comprovante de depósito"
+  ],
+  "pontos_de_atencao": [
+   "Verificar se houve depósito integral do débito para extinção da execução",
+   "Atentar para a necessidade de guia de levantamento após trânsito em julgado",
+   "Cobrar custas finais do executado conforme Lei Estadual nº 11.608/3"
+  ],
+  "campos": {},
+  "documentos_apresentados": [],
+  "documentos_solicitados_depois": [],
+  "status": "Sentença publicada",
+  "desfecho": "O juiz extinguiu a execução com fundamento no artigo 924, inciso II, do CPC, determinando o levantamento dos valores depositados em favor do assistido.",
+  "orientacao_aplicada": null,
+  "retornos": null,
+  "parte_contraria": null
+ },
+ {
+  "id": "0003726-58.2023.8.26.0007",
+  "origem": "publico",
+  "fonte_publica": "TJSP – Consulta de Julgados de 1º Grau",
+  "link": "https://esaj.tjsp.jus.br/cjpg/pesquisar.do?dadosConsulta.nuProcesso=0003726-58.2023.8.26.0007",
+  "data": "2026-07-06",
+  "area": "Cível",
+  "tema": "Nulidade de citação postal",
+  "tipo_demanda": "cumprimento_sentenca_honorarios",
+  "polo_assistido": "reu",
+  "titulo": "Nulidade de citação em cumprimento de sentença por entrega a terceiro",
+  "fatos": "Em cumprimento de sentença, a exequente (instituição de educação infantil) buscava executar condenação contra o executado. A carta de citação foi enviada por correio para endereço onde o executado não mais residia há 11 anos, sendo recebida por terceiro (marido de sua filha) em razão de conflito familiar. O executado alegou nulidade da citação por vício no ato citatório.",
+  "pedido": null,
+  "classe": "Cumprimento de sentença",
+  "assunto": "Prestação de Serviços",
+  "magistrado": "Ricardo Tseng Kuei Hsu",
+  "vara": "Vara do Juizado Especial Cível, Foro Regional VII - Itaquera",
+  "decisao": {
+   "resultado": "improcedente",
+   "resumo": "O juiz acolheu a exceção de pré-executividade e reconheceu a nulidade da citação, tornando sem efeito a sentença anterior em relação ao executado. Concedeu-lhe prazo de 15 dias para apresentar contestação nos autos principais, com benefícios de justiça gratuita e contagem de prazos em dobro.",
+   "fundamentos": [
+    "Art. 248, § 1º do CPC: citação pelo correio deve ser entregue ao destinatário com sua assinatura no aviso de recebimento",
+    "Art. 18, I da Lei nº 9.099/1995: citação deve ser feita por correspondência com aviso de recebimento em mão própria",
+    "Jurisprudência do STJ (REsp 1.840.466/SP e AgInt no AREsp nº 2.023.670/SP): invalidade da citação de pessoa física quando recebida por terceiro estranho à lide"
+   ]
+  },
+  "documentos_relevantes": [
+   "Carta de citação recebida por terceiro em 18/04/2022",
+   "Aviso de recebimento assinado por Adriano Carvalho",
+   "Endereço informado pela parte autora (Rua João Pires Monteiro, 265, Jardim Sapopemba)",
+   "Evidências de mudança de endereço do executado anterior ao ajuizamento"
+  ],
+  "pontos_de_atencao": [
+   "Citação postal de pessoa física exige entrega direta ao destinatário; recebimento por terceiro, ainda que no endereço informado pela parte autora, é nulo",
+   "Comparecimento espontâneo do executado na fase de cumprimento de sentença não supre vício de citação; o executado pode suscitar a nulidade em impugnação",
+   "Inaplicável a teoria da aparência ou o Enunciado nº 5 do FONAJE quando a correspondência não foi encaminhada ao endereço atual da parte"
+  ],
+  "campos": {},
+  "documentos_apresentados": [],
+  "documentos_solicitados_depois": [],
+  "status": "Sentença publicada",
+  "desfecho": "O juiz acolheu a exceção de pré-executividade e reconheceu a nulidade da citação, tornando sem efeito a sentença anterior em relação ao executado. Concedeu-lhe prazo de 15 dias para apresentar contestação nos autos principais, com benefícios de justiça gratuita e contagem de prazos em dobro.",
+  "orientacao_aplicada": null,
+  "retornos": null,
+  "parte_contraria": null
+ },
+ {
+  "id": "1181526-68.2023.8.26.0100",
+  "origem": "publico",
+  "fonte_publica": "TJSP – Consulta de Julgados de 1º Grau",
+  "link": "https://esaj.tjsp.jus.br/cjpg/pesquisar.do?dadosConsulta.nuProcesso=1181526-68.2023.8.26.0100",
+  "data": "2026-04-24",
+  "area": "Cível",
+  "tema": "Usucapião Extraordinária Urbana",
+  "tipo_demanda": "usucapiao",
+  "polo_assistido": "autor",
+  "titulo": "Usucapião especial urbana - aquisição de domínio",
+  "fatos": "O assistido ingressou na posse de imóvel urbano em 2007 mediante contrato de compra e venda, estabelecendo nele sua moradia habitual. Exerceu posse contínua, ininterrupta e pacífica sobre o bem, comprovada por guias de tributos e consumo de janeiro de 2016 a agosto de 2025. O imóvel possui área de 140,44m², não excedendo o limite de 250m² previsto constitucionalmente.",
+  "pedido": null,
+  "classe": "Usucapião",
+  "assunto": "Usucapião Extraordinária",
+  "magistrado": "PEDRO ARTHUR LIVINGSTONE VINNICOMBE OTERO",
+  "vara": "2ª Vara de Registros Públicos, Foro Central Cível",
+  "decisao": {
+   "resultado": "procedente",
+   "resumo": "O juiz declarou a aquisição originária do domínio pelo assistido por usucapião especial urbana, reconhecendo o preenchimento de todos os requisitos legais (posse contínua por mais de 5 anos, imóvel urbano de até 250m², destinado à moradia, e assistido não proprietário de outro imóvel). A sentença foi favorável ao assistido.",
+   "fundamentos": [
+    "Art. 183 da Constituição Federal - usucapião especial urbana",
+    "Art. 1.240 do Código Civil - requisitos da usucapião especial urbana",
+    "Art. 9º da Lei n. 10.257/2001 (Estatuto da Cidade) - regulamentação da usucapião urbana",
+    "Guias e faturas de tributos e consumo (fls. 11/80 e 389/421) - comprovação da posse contínua",
+    "Contrato de Compra e Venda de 12 de maio de 2007 - origem da posse",
+    "Declaração de próprio punho do assistido - comprovação de moradia habitual e ausência de outro imóvel"
+   ]
+  },
+  "documentos_relevantes": [
+   "Guias e faturas de tributos e consumo de janeiro de 2016 a agosto de 2025",
+   "Contrato de Compra e Venda de 12 de maio de 2007",
+   "Declaração de próprio punho do assistido",
+   "Certidão cartorária atestando área de 140,44m² do imóvel"
+  ],
+  "pontos_de_atencao": [
+   "Documentação de pagamento de tributos e consumo é essencial para comprovar posse contínua e ininterrupta",
+   "A contestação por negativa geral do curador especial não é suficiente para derruir requisitos bem documentados",
+   "Fato negativo (não ser proprietário de outro imóvel) pode ser comprovado por declaração do próprio postulante quando não há prova em contrário nos autos"
+  ],
+  "campos": {},
+  "documentos_apresentados": [],
+  "documentos_solicitados_depois": [],
+  "status": "Sentença publicada",
+  "desfecho": "O juiz declarou a aquisição originária do domínio pelo assistido por usucapião especial urbana, reconhecendo o preenchimento de todos os requisitos legais (posse contínua por mais de 5 anos, imóvel urbano de até 250m², destinado à moradia, e assistido não proprietário de outro imóvel). A sentença foi favorável ao assistido.",
+  "orientacao_aplicada": null,
+  "retornos": null,
+  "parte_contraria": null
+ },
+ {
+  "id": "0006258-31.2025.8.26.0008",
+  "origem": "publico",
+  "fonte_publica": "TJSP – Consulta de Julgados de 1º Grau",
+  "link": "https://esaj.tjsp.jus.br/cjpg/pesquisar.do?dadosConsulta.nuProcesso=0006258-31.2025.8.26.0008",
+  "data": "2026-03-13",
+  "area": "Bancário",
+  "tema": "Cumprimento de sentença bancária",
+  "tipo_demanda": "cumprimento_sentenca_honorarios",
+  "polo_assistido": "autor",
+  "titulo": "Cumprimento de sentença com levantamento de depósito e honorários",
+  "fatos": "O assistido obteve sentença condenatória contra instituição financeira. Na fase de cumprimento de sentença, foi realizada constrição de valores em conta bancária. A parte executada realizou o pagamento do débito, e o assistido concordou com a extinção do incidente.",
+  "pedido": null,
+  "classe": "Cumprimento de sentença",
+  "assunto": "Bancários",
+  "magistrado": "RENAN AUGUSTO JACÓ MOTA",
+  "vara": "5ª Vara Cível, Foro Regional VIII - Tatuapé",
+  "decisao": {
+   "resultado": "extinto_sem_merito",
+   "resumo": "O juiz extinguiu o incidente de cumprimento de sentença ante o pagamento realizado pela parte executada e concordância do assistido, determinando o levantamento dos valores depositados em favor do assistido e do Departamento Jurídico XI de Agosto a título de honorários de sucumbência.",
+   "fundamentos": [
+    "Artigo 924, inciso II, do Código de Processo Civil (extinção do incidente por pagamento)",
+    "Constrição realizada às fls. 24/25 no valor de R$ 23.653,83",
+    "Honorários de sucumbência fixados em R$ 4.083,10 em favor do Departamento Jurídico XI de Agosto"
+   ]
+  },
+  "documentos_relevantes": [
+   "Depósito de fl. 33/34 (R$ 23.653,83)",
+   "Depósito de fl. 35/36 (R$ 19.697,88 - processo principal)",
+   "Formulários de MLE - Mandado de Levantamento Eletrônico (fls. 48 e 49)",
+   "Notificação de pagamento (fls. 29/32, 41/43 e 47/49)"
+  ],
+  "pontos_de_atencao": [
+   "Verificar se houve concordância expressa do assistido antes de extinguir o incidente",
+   "Atentar para a correta distribuição dos valores entre assistido e honorários de sucumbência",
+   "Confirmar o recolhimento das taxas judiciárias pela parte executada no prazo de 15 dias úteis"
+  ],
+  "campos": {},
+  "documentos_apresentados": [],
+  "documentos_solicitados_depois": [],
+  "status": "Sentença publicada",
+  "desfecho": "O juiz extinguiu o incidente de cumprimento de sentença ante o pagamento realizado pela parte executada e concordância do assistido, determinando o levantamento dos valores depositados em favor do assistido e do Departamento Jurídico XI de Agosto a título de honorários de sucumbência.",
+  "orientacao_aplicada": null,
+  "retornos": null,
+  "parte_contraria": null
+ },
+ {
+  "id": "1017235-90.2026.8.26.0053",
+  "origem": "publico",
+  "fonte_publica": "TJSP – Consulta de Julgados de 1º Grau",
+  "link": "https://esaj.tjsp.jus.br/cjpg/pesquisar.do?dadosConsulta.nuProcesso=1017235-90.2026.8.26.0053",
+  "data": "2026-03-12",
+  "area": "Fazenda Pública",
+  "tema": "Mandado de Segurança - Concurso Público",
+  "tipo_demanda": "fazenda_publica",
+  "polo_assistido": "autor",
+  "titulo": "Mandado de Segurança - Inscrição em Concurso Público para Vagas de Cotas Raciais",
+  "fatos": "O assistido inscreveu-se em concurso público para o cargo de Escrevente Técnico Judiciário, optando por concorrer às vagas reservadas a pessoas negras. Na inscrição, anexou equivocadamente o documento de identificação na aba destinada ao pedido de isenção de taxa e deixou de anexar a autodeclaração. Seu pedido foi indeferido por não atendimento aos requisitos editalícios. Ao interpor recurso administrativo, o assistido esclareceu o equívoco, mas o recurso foi indeferido sob novo fundamento (ausência da autodeclaração), configurando inovação de motivação em sede recursal.",
+  "pedido": null,
+  "classe": "Mandado de Segurança Cível",
+  "assunto": "Concurso Público / Edital",
+  "magistrado": "Randolfo Ferraz de Campos",
+  "vara": "14ª Vara de Fazenda Pública, Foro Central - Fazenda Pública/Acidentes",
+  "decisao": {
+   "resultado": "favoravel_ao_assistido",
+   "resumo": "O juiz concedeu a medida liminar para permitir que o assistido prosseguisse no concurso na qualidade de cotista (pessoa negra), reconhecendo excesso de formalismo da Administração e perigo da demora. A decisão foi favorável ao assistido, permitindo sua participação nas próximas etapas do certame.",
+   "fundamentos": [
+    "Princípio da proporcionalidade e razoabilidade na aplicação de normas editalícias",
+    "Direito fundamental às ações afirmativas e políticas de cotas raciais",
+    "Violação ao contraditório e direito de defesa pela inovação de motivação em sede recursal"
+   ]
+  },
+  "documentos_relevantes": [
+   "Fotografias coloridas para heteroidentificação (frente e lado)",
+   "Documento de identificação com foto (anexado em campo incorreto)",
+   "Ficha de inscrição com indicação expressa de concorrência às vagas de negros",
+   "Recurso administrativo demonstrando boa-fé e intenção de regularizar a situação"
+  ],
+  "pontos_de_atencao": [
+   "Formalismo exacerbado em concursos públicos pode configurar violação ao princípio da proporcionalidade, especialmente em políticas de ações afirmativas",
+   "A inovação de motivação em sede recursal (mudança do fundamento do indeferimento) pode caracterizar cerceamento do direito de defesa e contraditório",
+   "Erros materiais na anexação de documentos em sistemas informatizados podem ser considerados vícios formais sáveis quando há demonstração clara de boa-fé e intenção de cumprir os requisitos"
+  ],
+  "campos": {},
+  "documentos_apresentados": [],
+  "documentos_solicitados_depois": [],
+  "status": "Sentença publicada",
+  "desfecho": "O juiz concedeu a medida liminar para permitir que o assistido prosseguisse no concurso na qualidade de cotista (pessoa negra), reconhecendo excesso de formalismo da Administração e perigo da demora. A decisão foi favorável ao assistido, permitindo sua participação nas próximas etapas do certame.",
+  "orientacao_aplicada": null,
+  "retornos": null,
+  "parte_contraria": null
+ },
+ {
+  "id": "1190086-62.2024.8.26.0100",
+  "origem": "publico",
+  "fonte_publica": "TJSP – Consulta de Julgados de 1º Grau",
+  "link": "https://esaj.tjsp.jus.br/cjpg/pesquisar.do?dadosConsulta.nuProcesso=1190086-62.2024.8.26.0100",
+  "data": "2026-01-28",
+  "area": "Cível",
+  "tema": "Inexigibilidade de débito condominial",
+  "tipo_demanda": "obrigacao_contratual",
+  "polo_assistido": "reu",
+  "titulo": "Ação de inexigibilidade de multa e danos condominiais",
+  "fatos": "O assistido é locatário de unidade em condomínio residencial e realiza sublocação temporária por plataformas de hospedagem. Uma hóspede causou danos em áreas comuns do edifício e foi presa em flagrante. O assistido pagou R$ 5.000,00 para ressarcir os danos, mas está sendo cobrado por multa condominial (R$ 2.239,56) e reparos no elevador (R$ 11.364,64). O assistido contesta a multa por falta de aprovação em Assembleia Geral conforme regulamento interno e questiona a comprovação dos danos ao elevador.",
+  "pedido": null,
+  "classe": "Procedimento Comum Cível",
+  "assunto": "Indenização por Dano Material",
+  "magistrado": "Juliana Koga Guimarães",
+  "vara": "39ª Vara Cível, Foro Central Cível",
+  "decisao": {
+   "resultado": "improcedente",
+   "resumo": "O juiz julgou improcedentes os pedidos do assistido, mantendo a exigibilidade da multa condominial e dos valores de reparo do elevador, por entender que a convenção condominial autoriza a aplicação de penalidades sem necessidade de Assembleia Geral e que os danos foram devidamente comprovados.",
+   "fundamentos": [
+    "Convenção condominial autoriza aplicação de multa sem deliberação em Assembleia Geral",
+    "Documentação apresentada comprova os danos causados em áreas comuns",
+    "Responsabilidade do locatário por danos causados por seus hóspedes conforme contrato de locação"
+   ]
+  },
+  "documentos_relevantes": [
+   "Contrato de locação com cláusula de responsabilidade por danos de hóspedes",
+   "Recibos de pagamento dos R$ 5.000,00 pelos danos iniciais",
+   "Convenção condominial e regulamento interno do condomínio",
+   "Documentação dos danos ao elevador e áreas comuns"
+  ],
+  "pontos_de_atencao": [
+   "Verificar se a convenção condominial realmente dispensa Assembleia Geral para aplicação de multas - pode haver violação de direitos do condômino",
+   "Analisar se houve comprovação adequada dos danos específicos ao elevador antes de cobrar reparos",
+   "Avaliar se a responsabilidade do locatário por atos de terceiros (hóspedes) está adequadamente delimitada no contrato de locação"
+  ],
+  "campos": {},
+  "documentos_apresentados": [],
+  "documentos_solicitados_depois": [],
+  "status": "Sentença publicada",
+  "desfecho": "O juiz julgou improcedentes os pedidos do assistido, mantendo a exigibilidade da multa condominial e dos valores de reparo do elevador, por entender que a convenção condominial autoriza a aplicação de penalidades sem necessidade de Assembleia Geral e que os danos foram devidamente comprovados.",
+  "orientacao_aplicada": null,
+  "retornos": null,
+  "parte_contraria": null
+ },
+ {
+  "id": "1001289-93.2024.8.26.0006",
+  "origem": "publico",
+  "fonte_publica": "TJSP – Consulta de Julgados de 1º Grau",
+  "link": "https://esaj.tjsp.jus.br/cjpg/pesquisar.do?dadosConsulta.nuProcesso=1001289-93.2024.8.26.0006",
+  "data": "2025-11-27",
+  "area": "Consumidor",
+  "tema": "Atraso na entrega de produto e dano moral",
+  "tipo_demanda": "consumidor_dano_moral",
+  "polo_assistido": "autor",
+  "titulo": "Indenização por dano moral decorrente de atraso na entrega de notebook",
+  "fatos": "O assistido adquiriu um notebook com acessórios em 13 de outubro de 2023, com entrega prometida para 25 de outubro, destinado ao desempenho de suas atividades profissionais como Analista e Desenvolvedor de Sistemas em projeto contratado pela empresa empregadora. O equipamento foi entregue apenas em 16 de novembro de 2023, com atraso de vinte e dois dias. O atraso inviabilizou o início do projeto, causando perda de oportunidade econômica de aproximadamente R$ 40.000,00 para a empresa empregadora, dano à reputação profissional do assistido e posterior desligamento do vínculo empregatício.",
+  "pedido": "Condenação ao pagamento de R$ 5.000,00 a título de danos morais, honorários sucumbenciais, benefícios da gratuidade da justiça e prazo em dobro",
+  "classe": "Procedimento Comum Cível",
+  "assunto": "Indenização por Dano Moral",
+  "magistrado": "Vanessa Carolina Fernandes Ferrari",
+  "vara": "1ª Vara Cível, Foro Regional V - São Miguel Paulista",
+  "decisao": {
+   "resultado": "procedente",
+   "resumo": "O juiz reconheceu que o atraso de vinte e dois dias na entrega do notebook, essencial ao exercício profissional do assistido, configurou dano moral indenizável por ter ultrapassado o mero inadimplemento contratual e atingido direitos da personalidade, notadamente a honra e a imagem profissional. Condenou a ré ao pagamento de R$ 5.000,00 a título de indenização por danos morais, favorável ao assistido.",
+   "fundamentos": [
+    "Art. 2º e 3º do Código de Defesa do Consumidor - caracterização da relação de consumo",
+    "Art. 6º, VIII, do CDC - inversão do ônus da prova pela hipossuficiência informacional do consumidor",
+    "Jurisprudência do Superior Tribunal de Justiça - inadimplemento contratual gera dano moral quando ultrapassa o mero dissabor e invade a esfera dos direitos da personalidade, especialmente honra e imagem profissional"
+   ]
+  },
+  "documentos_relevantes": [
+   "Nota fiscal e comprovante de prazo de entrega (fls. 22 e 24)",
+   "Reclamação registrada na plataforma 'Reclame Aqui' em 8 de novembro de 2023 (fl. 27)",
+   "Declaração manuscrita e assinada pela empresa empregadora ratificando prejuízo profissional e perda de projeto",
+   "Depoimento em audiência do proprietário da empresa empregadora confirmando perda de projeto de R$ 40.000,00 e dano à reputação profissional"
+  ],
+  "pontos_de_atencao": [
+   "Atraso na entrega de produto essencial ao exercício profissional pode configurar dano moral quando comprovado prejuízo concreto à atividade laboral e reputação profissional, não se limitando a mero aborrecimento",
+   "A declaração unilateral da empresa empregadora ganhou força probatória quando ratificada, detalhada e firmada de próprio punho após impugnação da ré, além de confirmada por depoimento em audiência",
+   "Fornecedor que alega bonificação ou acordo deve comprovar aceite bilateral e efetiva restituição; documento interno unilateral sem comprovação externa não afasta responsabilidade"
+  ],
+  "campos": {},
+  "documentos_apresentados": [],
+  "documentos_solicitados_depois": [],
+  "status": "Sentença publicada",
+  "desfecho": "O juiz reconheceu que o atraso de vinte e dois dias na entrega do notebook, essencial ao exercício profissional do assistido, configurou dano moral indenizável por ter ultrapassado o mero inadimplemento contratual e atingido direitos da personalidade, notadamente a honra e a imagem profissional. Condenou a ré ao pagamento de R$ 5.000,00 a título de indenização por danos morais, favorável ao assistido.",
+  "orientacao_aplicada": null,
+  "retornos": null,
+  "parte_contraria": null
+ },
+ {
+  "id": "1028188-85.2020.8.26.0001",
+  "origem": "publico",
+  "fonte_publica": "TJSP – Consulta de Julgados de 1º Grau",
+  "link": "https://esaj.tjsp.jus.br/cjpg/pesquisar.do?dadosConsulta.nuProcesso=1028188-85.2020.8.26.0001",
+  "data": "2025-11-02",
+  "area": "Cível",
+  "tema": "Cobrança de cotas condominiais",
+  "tipo_demanda": "obrigacao_contratual",
+  "polo_assistido": "reu",
+  "titulo": "Cobrança de cotas condominiais - Unidade 37 D",
+  "fatos": "Condomínio ajuizou ação de cobrança contra os proprietários de unidade condominial por débito de cotas condominiais, fundo de reserva e fundo de obras desde fevereiro de 2020. O imóvel passou por sucessivas transferências: venda em 1997, falecimento do possuidor, inventário extrajudicial em 2018 com cessão de frações ideais entre herdeiros. O débito cobrado é posterior à última cessão de direitos.",
+  "pedido": null,
+  "classe": "Procedimento Comum Cível",
+  "assunto": "Direitos / Deveres do Condômino",
+  "magistrado": "JOSE FABIANO CAMBOIM DE LIMA",
+  "vara": "8ª Vara Cível, Foro Regional I - Santana",
+  "decisao": {
+   "resultado": "procedente",
+   "resumo": "O juiz condenou os atuais proprietários ao pagamento solidário da dívida condominial de R$ 6.685,93, acrescida de juros e multa moratória. Rejeitou as defesas de acordo verbal entre herdeiros e falta de usufruto, aplicando o princípio da obrigação propter rem, que vincula a dívida ao imóvel e não à pessoa.",
+   "fundamentos": [
+    "Artigos 1.315 e 1.336, I, do Código Civil - Princípio da obrigação propter rem e responsabilidade condominial",
+    "Artigo 1.345 do Código Civil - Direito do condomínio de exigir pagamento integral das despesas de todos os titulares",
+    "Lei nº 4.591/64 - Regime jurídico das obrigações condominiais"
+   ]
+  },
+  "documentos_relevantes": [
+   "Planilha de débito de fls. 28/29 com valores de fevereiro a novembro de 2020",
+   "Instrumento Particular de Cessão de Direitos e Obrigações de 1997",
+   "Inventário extrajudicial de 2018 comprovando cessão de frações ideais entre herdeiros",
+   "Confissão de dívida pelos requeridos Márcio e Simonny"
+  ],
+  "pontos_de_atencao": [
+   "Obrigação propter rem vincula-se ao imóvel, não à pessoa, independentemente de acordos verbais entre coproprietários",
+   "Sucessivas transferências de propriedade não eximem os atuais titulares da responsabilidade solidária perante o condomínio",
+   "Defesas pessoais (não usufruto, falta de renda, acordo entre herdeiros) não são oponíveis ao condomínio - direito de regresso deve ser exercido em ação autônoma"
+  ],
+  "campos": {},
+  "documentos_apresentados": [],
+  "documentos_solicitados_depois": [],
+  "status": "Sentença publicada",
+  "desfecho": "O juiz condenou os atuais proprietários ao pagamento solidário da dívida condominial de R$ 6.685,93, acrescida de juros e multa moratória. Rejeitou as defesas de acordo verbal entre herdeiros e falta de usufruto, aplicando o princípio da obrigação propter rem, que vincula a dívida ao imóvel e não à pessoa.",
+  "orientacao_aplicada": null,
+  "retornos": null,
+  "parte_contraria": null
+ },
+ {
+  "id": "1139093-15.2024.8.26.0100",
+  "origem": "publico",
+  "fonte_publica": "TJSP – Consulta de Julgados de 1º Grau",
+  "link": "https://esaj.tjsp.jus.br/cjpg/pesquisar.do?dadosConsulta.nuProcesso=1139093-15.2024.8.26.0100",
+  "data": "2025-10-31",
+  "area": "Família",
+  "tema": "Retificação de Registro Civil - Casamento",
+  "tipo_demanda": "outro",
+  "polo_assistido": "autor",
+  "titulo": "Retificação de dados do cônjuge em certidão de casamento",
+  "fatos": "A assistida contraiu matrimônio em 21 de janeiro de 2021 com estrangeiro. A certidão de casamento foi lavrada com dados incorretos do cônjuge devido a erro material nos documentos migratórios à época. O cônjuge obteve retificação de seus dados no Registro Nacional Migratório (RNM) por meio de Habeas Data, com nova Carteira de Registro Nacional Migratório expedida em 28 de março de 2022. A assistida pleiteou a retificação da certidão de casamento para constar os dados corretos do cônjuge.",
+  "pedido": null,
+  "classe": "Retificação ou Suprimento ou Restauração de Registro Civil",
+  "assunto": "Retificação de Nome",
+  "magistrado": "Roberto Luiz Corcioli Filho",
+  "vara": "2ª Vara Cível, Foro Regional II - Santo Amaro",
+  "decisao": {
+   "resultado": "extinto_sem_merito",
+   "resumo": "O juiz extinguiu o processo sem resolução do mérito por abandono da causa pela autora, que permaneceu inerte após intimações pessoais para se manifestar sobre questões cruciais levantadas pelo Ministério Público, especialmente sobre o cancelamento do RNM do cônjuge por fraude. A decisão foi desfavorável ao assistido.",
+   "fundamentos": [
+    "Artigo 485, inciso III, do Código de Processo Civil (abandono processual)",
+    "Inércia da parte autora após intimação pessoal sob pena de extinção",
+    "Cancelamento do RNM do cônjuge por fraude conforme informação da Polícia Federal (fl. 344)"
+   ]
+  },
+  "documentos_relevantes": [
+   "Decisão do Tribunal Regional Federal da 3ª Região que reformou o Habeas Data e denegou a ordem de retificação",
+   "Ofício da Polícia Federal informando cancelamento do RNM por fraude em 29/12/2023",
+   "Carteira de Registro Nacional Migratório (CRNM) expedida em 28 de março de 2022",
+   "Parecer do Ministério Público levantando dúvidas sobre a identidade do cônjuge"
+  ],
+  "pontos_de_atencao": [
+   "Verificar se há questões de fraude ou falsidade documental envolvendo estrangeiros antes de prosseguir com retificação de registro civil",
+   "Exigir manifestação adequada da parte sobre questões essenciais levantadas pelo MP, especialmente quando envolvem cancelamento de documentos por fraude",
+   "Considerar a necessidade de investigação junto à Polícia Federal sobre identidade de estrangeiros antes de autorizar retificação de registros civis"
+  ],
+  "campos": {},
+  "documentos_apresentados": [],
+  "documentos_solicitados_depois": [],
+  "status": "Sentença publicada",
+  "desfecho": "O juiz extinguiu o processo sem resolução do mérito por abandono da causa pela autora, que permaneceu inerte após intimações pessoais para se manifestar sobre questões cruciais levantadas pelo Ministério Público, especialmente sobre o cancelamento do RNM do cônjuge por fraude. A decisão foi desfavorável ao assistido.",
+  "orientacao_aplicada": null,
+  "retornos": null,
+  "parte_contraria": null
+ },
+ {
+  "id": "1061815-35.2024.8.26.0100",
+  "origem": "publico",
+  "fonte_publica": "TJSP – Consulta de Julgados de 1º Grau",
+  "link": "https://esaj.tjsp.jus.br/cjpg/pesquisar.do?dadosConsulta.nuProcesso=1061815-35.2024.8.26.0100",
+  "data": "2025-10-28",
+  "area": "Cível",
+  "tema": "Extinção de condomínio e fixação de aluguel",
+  "tipo_demanda": "obrigacao_contratual",
+  "polo_assistido": "autor",
+  "titulo": "Extinção de condomínio com fixação de aluguel após divórcio",
+  "fatos": "A assistida foi casada com o réu por mais de 24 anos e divorciaram-se em 19.10.20, tendo constado da sentença de divórcio que possui quinhão de 50% sobre um apartamento na Praia Grande e 50% sobre um prédio de 03 andares em São Paulo. Após o divórcio, o réu permaneceu morando no terceiro andar do prédio de forma gratuita, sem permitir a entrada da assistida, e alugava os dois primeiros andares (onde funcionavam empresas das partes) sem repassar os valores à assistida. A assistida, por sua vez, alugou o apartamento da Praia Grande desde 10.11.23 por R$ 2.200,00 mensais.",
+  "pedido": null,
+  "classe": "Procedimento Comum Cível",
+  "assunto": "Condomínio",
+  "magistrado": "Gustavo Henrique Bretas Marzagão",
+  "vara": "35ª Vara Cível, Foro Central Cível",
+  "decisao": {
+   "resultado": "parcialmente_procedente",
+   "resumo": "O juiz acolheu parcialmente o pedido de extinção do condomínio do imóvel de São Paulo, determinando sua alienação judicial por hasta pública, e fixou aluguel provisório de R$ 1.250,00 mensais em favor da assistida desde a citação, a ser apurado definitivamente em perícia. Rejeitou a reconvenção do réu por inadequação da via eleita.",
+   "fundamentos": [
+    "Arts. 1.320 e 1.322 do CC: direito potestativo do condômino de postular a extinção do condomínio por alienação quando indivisível",
+    "Boa-fé objetiva e vedação ao enriquecimento sem causa: uso de propriedade alheia sem contraprestação afrontaria direito de posse e propriedade",
+    "Art. 343 do CPC: reconvenção deve guardar conexão com a ação principal, não se admitindo verdadeira partilha de bens por via reconvencional"
+   ]
+  },
+  "documentos_relevantes": [
+   "Sentença homologatória do divórcio com relação de bens partilhados",
+   "Contrato de locação do apartamento da Praia Grande (10.11.23, R$ 2.200,00 mensais)",
+   "Documentos comprobatórios da hipossuficiência financeira do réu (fls. 233/269)"
+  ],
+  "pontos_de_atencao": [
+   "Em condomínio pós-divórcio, basta a vontade de um condômino para extinção; a alienação judicial é cabível quando não há consenso sobre uso e valor do bem",
+   "Uso gratuito de imóvel em condomínio após discordância manifestada pela outra parte gera obrigação de pagamento de aluguel desde a citação, por boa-fé objetiva",
+   "Reconvenção que busca partilha de bens diversos do objeto principal da ação é inadequada e deve ser extinta sem apreciação do mérito"
+  ],
+  "campos": {},
+  "documentos_apresentados": [],
+  "documentos_solicitados_depois": [],
+  "status": "Sentença publicada",
+  "desfecho": "O juiz acolheu parcialmente o pedido de extinção do condomínio do imóvel de São Paulo, determinando sua alienação judicial por hasta pública, e fixou aluguel provisório de R$ 1.250,00 mensais em favor da assistida desde a citação, a ser apurado definitivamente em perícia. Rejeitou a reconvenção do réu por inadequação da via eleita.",
+  "orientacao_aplicada": null,
+  "retornos": null,
+  "parte_contraria": null
+ },
+ {
+  "id": "1033719-54.2024.8.26.0053",
+  "origem": "publico",
+  "fonte_publica": "TJSP – Consulta de Julgados de 1º Grau",
+  "link": "https://esaj.tjsp.jus.br/cjpg/pesquisar.do?dadosConsulta.nuProcesso=1033719-54.2024.8.26.0053",
+  "data": "2025-09-03",
+  "area": "Fazenda Pública",
+  "tema": "Embargos de Declaração - Gratuidade e Prazo em Dobro",
+  "tipo_demanda": "fazenda_publica",
+  "polo_assistido": "autor",
+  "titulo": "Acolhimento de embargos de declaração para ratificação de gratuidade e prazo em dobro",
+  "fatos": "O assistido, herdeiro, ajuizou procedimento no Juizado Especial da Fazenda Pública contra a Universidade de São Paulo e outro, visando indenização por dano material. O juízo anterior havia concedido gratuidade de justiça e prazo em dobro ao assistido. A sentença proferida pelo juízo competente não manifestou expressamente sobre a ratificação desses benefícios, causando potencial dano processual.",
+  "pedido": null,
+  "classe": "Procedimento do Juizado Especial da Fazenda Pública",
+  "assunto": "Indenização por Dano Material",
+  "magistrado": "Aléssio Martins Gonçalves",
+  "vara": "3ª Vara do Juizado Especial da Fazenda Pública da Capital, Foro Central - Fazenda Pública/Acidentes",
+  "decisao": {
+   "resultado": "parcialmente_procedente",
+   "resumo": "O juiz acolheu parcialmente os embargos de declaração para ratificar expressamente o deferimento da gratuidade de justiça e anotar o direito ao prazo em dobro para todas as manifestações processuais do assistido, reconhecendo a omissão da sentença anterior e a prerrogativa do Departamento Jurídico XI de Agosto.",
+   "fundamentos": [
+    "Art. 64, § 4º do Código de Processo Civil - conservação de atos decisórios proferidos por juízo incompetente até nova decisão do juízo competente",
+    "Art. 186, § 3º do CPC - direito ao prazo em dobro para entidades de assistência jurídica gratuita",
+    "Jurisprudência consolidada do TJSP e STJ reconhecendo o Departamento Jurídico XI de Agosto como equiparado à Defensoria Pública para fins de prazo em dobro e gratuidade"
+   ]
+  },
+  "documentos_relevantes": [
+   "Sentença anterior da 8ª Vara da Fazenda Pública concedendo gratuidade e prazo em dobro",
+   "Embargos de Declaração protocolados tempestivamente",
+   "Atuação do Departamento Jurídico XI de Agosto como assistente jurídico"
+  ],
+  "pontos_de_atencao": [
+   "Importância de manifestação expressa do juízo competente sobre ratificação de benefícios processuais concedidos por juízo anterior, evitando omissões que causem danos processuais",
+   "Reconhecimento jurisprudencial consolidado do Departamento Jurídico XI de Agosto como equiparado à Defensoria Pública para concessão de prazo em dobro e gratuidade",
+   "Necessidade de anotação clara nos autos sobre direitos processuais do assistido para evitar riscos de supressão de direitos e garantir acesso ao duplo grau de jurisdição"
+  ],
+  "campos": {},
+  "documentos_apresentados": [],
+  "documentos_solicitados_depois": [],
+  "status": "Sentença publicada",
+  "desfecho": "O juiz acolheu parcialmente os embargos de declaração para ratificar expressamente o deferimento da gratuidade de justiça e anotar o direito ao prazo em dobro para todas as manifestações processuais do assistido, reconhecendo a omissão da sentença anterior e a prerrogativa do Departamento Jurídico XI de Agosto.",
+  "orientacao_aplicada": null,
+  "retornos": null,
+  "parte_contraria": null
+ },
+ {
+  "id": "1018356-56.2024.8.26.0011",
+  "origem": "publico",
+  "fonte_publica": "TJSP – Consulta de Julgados de 1º Grau",
+  "link": "https://esaj.tjsp.jus.br/cjpg/pesquisar.do?dadosConsulta.nuProcesso=1018356-56.2024.8.26.0011",
+  "data": "2025-06-11",
+  "area": "Fazenda Pública",
+  "tema": "Embargos à Execução - Falsificação de Assinatura",
+  "tipo_demanda": "cumprimento_sentenca_honorarios",
+  "polo_assistido": "reu",
+  "titulo": "Embargos à Execução por Falsificação de Assinatura em Cédula de Crédito Bancário",
+  "fatos": "A assistida foi incluída como avalista em Cédula de Crédito Bancário (CCB) de empresa de terceiros, alegando nunca ter integrado o quadro societário da empresa devedora e que sua assinatura no título executivo foi falsificada. A assistida afirma ter sido vítima de fraude e roubo de identidade, destacando que a assinatura no documento apresenta erro no seu nome. A assistida ajuizou ação declaratória de inexistência de relação jurídica e requereu a suspensão da execução.",
+  "pedido": null,
+  "classe": "Embargos à Execução",
+  "assunto": "Efeito Suspensivo / Impugnação / Embargos à Execução",
+  "magistrado": "Andrea Ferraz Musa",
+  "vara": "2ª Vara Cível, Foro Regional XI - Pinheiros",
+  "decisao": {
+   "resultado": "procedente",
+   "resumo": "O juízo acolheu os embargos à execução, reconhecendo a falsificação da assinatura da assistida na Cédula de Crédito Bancário com base em laudo pericial grafotécnico conclusivo, invalidando o título executivo e excluindo a assistida do polo passivo da execução.",
+   "fundamentos": [
+    "Artigo 783 e 784 do CPC - requisitos do título executivo extrajudicial",
+    "Artigo 411 do CPC - desconstituição da presunção de veracidade do documento por prova técnica idônea",
+    "Laudo pericial grafotécnico conclusivo que atestou falsificação por imitação das assinaturas e rubricas"
+   ]
+  },
+  "documentos_relevantes": [
+   "Cédula de Crédito Bancário com reconhecimento de firma em cartório",
+   "Laudo pericial grafotécnico do perito nomeado pelo juízo",
+   "Ação declaratória de inexistência de relação jurídica (nº 1175046-40.2024.8.26.0100)",
+   "Documentos pessoais (RG, CPF, comprovantes de residência e renda) utilizados pela instituição financeira"
+  ],
+  "pontos_de_atencao": [
+   "Reconhecimento de firma em cartório não supre vício de falsidade material quando comprovada por prova técnica idônea",
+   "Laudo pericial grafotécnico é prova determinante para desconstituir presunção de veracidade de título executivo extrajudicial",
+   "Alegação de fraude e roubo de identidade deve ser acompanhada de prova pericial específica para invalidar execução"
+  ],
+  "campos": {},
+  "documentos_apresentados": [],
+  "documentos_solicitados_depois": [],
+  "status": "Sentença publicada",
+  "desfecho": "O juízo acolheu os embargos à execução, reconhecendo a falsificação da assinatura da assistida na Cédula de Crédito Bancário com base em laudo pericial grafotécnico conclusivo, invalidando o título executivo e excluindo a assistida do polo passivo da execução.",
+  "orientacao_aplicada": null,
+  "retornos": null,
+  "parte_contraria": null
+ },
+ {
+  "id": "1013569-02.2024.8.26.0005",
+  "origem": "publico",
+  "fonte_publica": "TJSP – Consulta de Julgados de 1º Grau",
+  "link": "https://esaj.tjsp.jus.br/cjpg/pesquisar.do?dadosConsulta.nuProcesso=1013569-02.2024.8.26.0005",
+  "data": "2025-03-17",
+  "area": "Cível",
+  "tema": "Indenização por dano moral - homicídio culposo",
+  "tipo_demanda": "consumidor_dano_moral",
+  "polo_assistido": "reu",
+  "titulo": "Indenização por dano moral decorrente de atropelamento fatal",
+  "fatos": "O assistido, alcoolizado e sem permissão para dirigir, atropelou o genitor de um dos autores e esposa do outro autor, fugiu do local sem prestar assistência, resultando no óbito da vítima. O assistido foi preso em flagrante e condenado criminalmente a 6 anos e 8 meses de reclusão em regime inicial fechado.",
+  "pedido": null,
+  "classe": "Procedimento Comum Cível",
+  "assunto": "Indenização por Dano Moral",
+  "magistrado": "HENRIQUE MAUL BRASILIO DE SOUZA",
+  "vara": "3ª Vara Cível, Foro Regional V - São Miguel Paulista",
+  "decisao": {
+   "resultado": "parcialmente_procedente",
+   "resumo": "O juiz reconheceu a responsabilidade civil do assistido e condenou-o ao pagamento de indenização por dano moral aos autores no valor de R$ 200.000,00, reduzindo o valor inicialmente pleiteado de R$ 500.000,00. A decisão foi desfavorável ao assistido, porém com moderação do valor indenizatório.",
+   "fundamentos": [
+    "Artigo 186 do Código Civil: responsabilidade por ato ilícito que causa dano moral",
+    "Artigo 927 do Código Civil: obrigação de reparar dano causado por ato ilícito",
+    "Sentença criminal que fundamentou as majorantes do homicídio culposo (embriaguez, falta de habilitação e falta de socorro)"
+   ]
+  },
+  "documentos_relevantes": [
+   "Sentença criminal condenando o réu a 6 anos e 8 meses de reclusão",
+   "Confissão do réu quanto à sua responsabilidade civil",
+   "Documentação comprobatória do óbito da vítima"
+  ],
+  "pontos_de_atencao": [
+   "Em casos de dano moral por morte, o juiz deve considerar a capacidade econômica do réu e aplicar moderação, mesmo diante de sofrimento notório dos familiares",
+   "A confissão da responsabilidade civil pelo réu facilita o reconhecimento do ilícito, mas não impede a discussão sobre o valor indenizatório",
+   "Réus hipossuficientes com antecedentes criminais podem ter a indenização reduzida significativamente (60% de redução neste caso) considerando sua capacidade de pagamento"
+  ],
+  "campos": {},
+  "documentos_apresentados": [],
+  "documentos_solicitados_depois": [],
+  "status": "Sentença publicada",
+  "desfecho": "O juiz reconheceu a responsabilidade civil do assistido e condenou-o ao pagamento de indenização por dano moral aos autores no valor de R$ 200.000,00, reduzindo o valor inicialmente pleiteado de R$ 500.000,00. A decisão foi desfavorável ao assistido, porém com moderação do valor indenizatório.",
+  "orientacao_aplicada": null,
+  "retornos": null,
+  "parte_contraria": null
+ },
+ {
+  "id": "0032085-85.2013.8.26.0001",
+  "origem": "publico",
+  "fonte_publica": "TJSP – Consulta de Julgados de 1º Grau",
+  "link": "https://esaj.tjsp.jus.br/cjpg/pesquisar.do?dadosConsulta.nuProcesso=0032085-85.2013.8.26.0001",
+  "data": "2025-03-11",
+  "area": "Cível",
+  "tema": "Prescrição intercorrente em execução",
+  "tipo_demanda": "obrigacao_contratual",
+  "polo_assistido": "reu",
+  "titulo": "Extinção de execução por prescrição intercorrente em cobrança de prestação de serviços educacionais",
+  "fatos": "Ação monitória convertida em execução ajuizada para cobrança de valores referentes a contrato de prestação de serviços educacionais. A execução foi suspensa em setembro de 2017 após pesquisas infrutíferas de bens penhoráveis da executada. Desde então, transcorreram mais de 6 anos sem localização de bens suficientes para satisfação do crédito, apesar de pesquisas realizadas em 2019, 2022 e 2024.",
+  "pedido": null,
+  "classe": "Monitória",
+  "assunto": "Prestação de Serviços",
+  "magistrado": "Ana Claudia Dabus Guimarães e Souza",
+  "vara": "2ª Vara Cível, Foro Regional I - Santana",
+  "decisao": {
+   "resultado": "extinto_sem_merito",
+   "resumo": "O juiz reconheceu a prescrição intercorrente e extinguiu a execução, determinando o desbloqueio de todos os valores bloqueados nas contas bancárias da executada. A decisão foi favorável ao assistido, que teve sua execução extinta.",
+   "fundamentos": [
+    "Art. 921, §§ 1º e 4º do CPC: suspensão da execução por 1 ano quando não localizados bens penhoráveis, após o qual inicia-se a prescrição intercorrente",
+    "Art. 206, § 5º, I do Código Civil: prescrição de 5 anos para cobrança de mensalidades escolares",
+    "Art. 924, V do CPC: extinção da execução por prescrição intercorrente"
+   ]
+  },
+  "documentos_relevantes": [
+   "Pesquisas de bens penhoráveis infrutíferas (2019, 2022, 2024)",
+   "Bloqueios de valores irrisórios comparados ao valor da dívida",
+   "Suspensão da execução em setembro de 2017",
+   "Documentação de hipossuficiência da executada"
+  ],
+  "pontos_de_atencao": [
+   "A prescrição intercorrente é de análise objetiva: após 1 ano de suspensão por falta de bens penhoráveis, o prazo prescricional volta a correr independentemente de diligências posteriores",
+   "Entidades de assistência jurídica gratuita como o Departamento Jurídico XI de Agosto não têm direito ao prazo em dobro (prerrogativa exclusiva da Defensoria Pública conforme art. 186 do CPC)",
+   "Em execuções de longa duração sem êxito na localização de bens, a prescrição intercorrente é instrumento importante de proteção ao devedor hipossuficiente"
+  ],
+  "campos": {},
+  "documentos_apresentados": [],
+  "documentos_solicitados_depois": [],
+  "status": "Sentença publicada",
+  "desfecho": "O juiz reconheceu a prescrição intercorrente e extinguiu a execução, determinando o desbloqueio de todos os valores bloqueados nas contas bancárias da executada. A decisão foi favorável ao assistido, que teve sua execução extinta.",
+  "orientacao_aplicada": null,
+  "retornos": null,
+  "parte_contraria": null
+ },
+ {
+  "id": "1007355-85.2021.8.26.0009",
+  "origem": "publico",
+  "fonte_publica": "TJSP – Consulta de Julgados de 1º Grau",
+  "link": "https://esaj.tjsp.jus.br/cjpg/pesquisar.do?dadosConsulta.nuProcesso=1007355-85.2021.8.26.0009",
+  "data": "2023-10-24",
+  "area": "Cível",
+  "tema": "Despejo por falta de pagamento",
+  "tipo_demanda": "locacao_inadimplencia",
+  "polo_assistido": "autor",
+  "titulo": "Despejo de garagem por inadimplência de aluguel",
+  "fatos": "O assistido, titular de direitos hereditários sobre imóvel, alugou a garagem da residência para locatário que, durante a pandemia, passou as chaves para o requerido sem anuência. O requerido ocupou a garagem com seus materiais para prestar serviços de mecânica. Após várias notificações e tentativas de formalizar contrato de locação, o requerido deixou de pagar os aluguéis integralmente a partir de maio de 2020, pagando apenas R$ 300,00 mensais em vez dos R$ 850,00 acordados, e posteriormente cessou os pagamentos.",
+  "pedido": null,
+  "classe": "Despejo por Falta de Pagamento Cumulado Com Cobrança",
+  "assunto": "Requerimento de Reintegração de Posse",
+  "magistrado": "Claudia Ribeiro",
+  "vara": "4ª Vara Cível, Foro Regional IX - Vila Prudente",
+  "decisao": {
+   "resultado": "procedente",
+   "resumo": "O juiz acolheu a ação de despejo, reconhecendo a existência de contrato de locação verbal e a inadimplência do requerido. A sentença determinou a rescisão do contrato e a reintegração do assistido na posse do imóvel, condenando o requerido ao pagamento dos aluguéis e encargos devidos.",
+   "fundamentos": [
+    "Lei nº 8.245/1991 (Lei de Locações) - art. 59, § 1º, que autoriza o despejo por falta de pagamento",
+    "Contrato de locação verbal comprovado pelos pagamentos realizados e pelas notificações enviadas",
+    "Inadimplência do requerido a partir de maio de 2020, com redução unilateral do valor pago e posterior cessação dos pagamentos"
+   ]
+  },
+  "documentos_relevantes": [
+   "Documentos de fls. 12/33 (comprovantes de tentativas de formalização do contrato)",
+   "Planilha de cálculo dos aluguéis devidos (fl. 47)",
+   "Boletim de ocorrência mencionado pelo requerido (fls. 100/125)",
+   "Correspondência e notificações ao requerido"
+  ],
+  "pontos_de_atencao": [
+   "Contratos verbais de locação são válidos e podem ser comprovados por pagamentos realizados e correspondência entre as partes",
+   "Alegações de corte de água e luz pelo locador devem ser comprovadas documentalmente; simples afirmação não afasta a inadimplência",
+   "Benfeitorias realizadas pelo locatário sem autorização expressa não justificam redução unilateral do aluguel ou cessação de pagamentos"
+  ],
+  "campos": {},
+  "documentos_apresentados": [],
+  "documentos_solicitados_depois": [],
+  "status": "Sentença publicada",
+  "desfecho": "O juiz acolheu a ação de despejo, reconhecendo a existência de contrato de locação verbal e a inadimplência do requerido. A sentença determinou a rescisão do contrato e a reintegração do assistido na posse do imóvel, condenando o requerido ao pagamento dos aluguéis e encargos devidos.",
+  "orientacao_aplicada": null,
+  "retornos": null,
+  "parte_contraria": null
+ },
+ {
+  "id": "1007701-97.2022.8.26.0624",
+  "origem": "publico",
+  "fonte_publica": "TJSP – Consulta de Julgados de 1º Grau",
+  "link": "https://esaj.tjsp.jus.br/cjpg/pesquisar.do?dadosConsulta.nuProcesso=1007701-97.2022.8.26.0624",
+  "data": "2022-12-16",
+  "area": "Cível",
+  "tema": "Despejo por inadimplência locatícia",
+  "tipo_demanda": "locacao_inadimplencia",
+  "polo_assistido": "autor",
+  "titulo": "Despejo por falta de pagamento de aluguéis cumulado com cobrança",
+  "fatos": "O assistido alugou imóvel situado em Tatuí ao requerido mediante contrato escrito com vigência desde 10/02/2021, pelo aluguel mensal de R$ 800,00, prorrogado por prazo indeterminado após o termo inicial. O requerido encontra-se inadimplente com os aluguéis dos meses de junho, julho, agosto, setembro e outubro de 2022, tendo realizado apenas pagamento parcial de R$ 300,00 referente a junho, gerando débito total de R$ 7.811,00 incluindo multa.",
+  "pedido": null,
+  "classe": "Despejo por Falta de Pagamento Cumulado Com Cobrança",
+  "assunto": "Despejo por Inadimplemento",
+  "magistrado": "Rubens Petersen Neto",
+  "vara": "2ª Vara Cível, Foro de Tatuí",
+  "decisao": {
+   "resultado": "procedente",
+   "resumo": "O juiz julgou procedente a ação, declarando rescindido o contrato de locação, decretando o despejo com prazo de 15 dias para desocupação voluntária, e condenando o requerido ao pagamento de R$ 7.811,00 acrescido dos aluguéis em atraso até a efetiva desocupação, além de custas, despesas processuais e honorários advocatícios de 10% do valor da condenação. A decisão foi favorável ao assistido.",
+   "fundamentos": [
+    "Revelia: presunção de veracidade das alegações de fato conforme CPC art. 344",
+    "Lei nº 8.245/1991 art. 23: obrigações do locatário incluindo pagamento de aluguéis",
+    "Correção monetária e juros de mora de 12% ao ano conforme CC art. 406 c/c CTN art. 161, § 1º"
+   ]
+  },
+  "documentos_relevantes": [
+   "Contrato de locação escrito",
+   "Comprovante de pagamento parcial de R$ 300,00 referente a junho",
+   "Cálculo do débito locatício de R$ 7.811,00 incluindo multa",
+   "Citação válida do requerido"
+  ],
+  "pontos_de_atencao": [
+   "Revelia do requerido facilita procedência: falta de defesa presume veracidade dos fatos alegados",
+   "Documentação contratual clara e cálculo de débito bem fundamentado são essenciais para procedência",
+   "Concessão de prazo de 15 dias para desocupação voluntária antes de execução compulsória segue jurisprudência pacífica"
+  ],
+  "campos": {},
+  "documentos_apresentados": [],
+  "documentos_solicitados_depois": [],
+  "status": "Sentença publicada",
+  "desfecho": "O juiz julgou procedente a ação, declarando rescindido o contrato de locação, decretando o despejo com prazo de 15 dias para desocupação voluntária, e condenando o requerido ao pagamento de R$ 7.811,00 acrescido dos aluguéis em atraso até a efetiva desocupação, além de custas, despesas processuais e honorários advocatícios de 10% do valor da condenação. A decisão foi favorável ao assistido.",
+  "orientacao_aplicada": null,
+  "retornos": null,
+  "parte_contraria": null
+ },
+ {
+  "id": "1068116-45.2017.8.26.0002",
+  "origem": "publico",
+  "fonte_publica": "TJSP – Consulta de Julgados de 1º Grau",
+  "link": "https://esaj.tjsp.jus.br/cjpg/pesquisar.do?dadosConsulta.nuProcesso=1068116-45.2017.8.26.0002",
+  "data": "2022-08-08",
+  "area": "Cível",
+  "tema": "Despejo por inadimplência locatícia",
+  "tipo_demanda": "locacao_inadimplencia",
+  "polo_assistido": "reu",
+  "titulo": "Despejo por falta de pagamento de aluguel e encargos condominiais",
+  "fatos": "A proprietária de apartamento residencial celebrou contrato de locação com a ré em maio de 2016, pelo qual esta se obrigou ao pagamento de aluguel mensal de R$ 1.825,00 mais encargos condominiais de R$ 473,00. A locatária deixou de efetuar os pagamentos de março a novembro de 2017, acumulando saldo devedor de R$ 25.066,89. A proprietária ajuizou ação de despejo cumulada com cobrança.",
+  "pedido": "Rescisão do contrato de locação, despejo da inquilina e condenação ao pagamento de aluguéis e encargos locatícios até a desocupação",
+  "classe": "Despejo por Falta de Pagamento Cumulado Com Cobrança",
+  "assunto": "Inadimplemento",
+  "magistrado": "Renato Siqueira De Pretto",
+  "vara": "10ª Vara Cível, Foro Regional II - Santo Amaro",
+  "decisao": {
+   "resultado": "procedente",
+   "resumo": "O juiz acolheu integralmente os pedidos da autora, rescindindo o contrato de locação e decretando o despejo da ré-locatária, condenando-a ao pagamento de todos os aluguéis e encargos locatícios em aberto até a desocupação, além de custas, despesas processuais e honorários advocatícios de 10% sobre o valor da condenação. A decisão foi desfavorável ao assistido.",
+   "fundamentos": [
+    "Contrato de locação celebrado em 23/05/2016 com comprovação documental da inadimplência (fls. 8/14)",
+    "Falta de pagamento dos aluguéis e encargos de março a novembro de 2017, totalizando R$ 25.066,89",
+    "Art. 487, inciso I, do Código de Processo Civil - julgamento antecipado da lide baseado em prova documental"
+   ]
+  },
+  "documentos_relevantes": [
+   "Contrato de locação residencial de 23/05/2016",
+   "Comprovantes de inadimplência de março a novembro de 2017",
+   "Caução em dinheiro de R$ 5.475,00",
+   "Documentação do imóvel (Apartamento 62 A, Bloco A, Edifício Mandevilla)"
+  ],
+  "pontos_de_atencao": [
+   "Citação por edital com nomeação de curador especial não impede julgamento antecipado quando há prova documental clara da inadimplência",
+   "Contestação por negativa geral do curador especial afasta revelia mas não obsta julgamento de mérito em casos de prova documental inequívoca",
+   "Curador especial não faz jus ao prazo em dobro (prerrogativa exclusiva de Defensor Público) nem à gratuidade de justiça automática, apenas à isenção de custas processuais"
+  ],
+  "campos": {},
+  "documentos_apresentados": [],
+  "documentos_solicitados_depois": [],
+  "status": "Sentença publicada",
+  "desfecho": "O juiz acolheu integralmente os pedidos da autora, rescindindo o contrato de locação e decretando o despejo da ré-locatária, condenando-a ao pagamento de todos os aluguéis e encargos locatícios em aberto até a desocupação, além de custas, despesas processuais e honorários advocatícios de 10% sobre o valor da condenação. A decisão foi desfavorável ao assistido.",
+  "orientacao_aplicada": null,
+  "retornos": null,
+  "parte_contraria": null
+ },
+ {
+  "id": "1028045-59.2021.8.26.0002",
+  "origem": "publico",
+  "fonte_publica": "TJSP – Consulta de Julgados de 1º Grau",
+  "link": "https://esaj.tjsp.jus.br/cjpg/pesquisar.do?dadosConsulta.nuProcesso=1028045-59.2021.8.26.0002",
+  "data": "2022-06-10",
+  "area": "Cível",
+  "tema": "Cobrança de aluguéis inadimplidos",
+  "tipo_demanda": "locacao_inadimplencia",
+  "polo_assistido": "reu",
+  "titulo": "Cobrança de aluguéis - Locação inadimplida",
+  "fatos": "O assistido, citado com hora certa e representado por curador especial, foi demandado pelo proprietário para cobrança de aluguéis referentes aos meses de maio a agosto de 2020, no valor total de R$ 27.571,29, decorrentes de contrato de locação celebrado em 04/02/2014. O assistido não ofereceu contestação substancial, apenas negativa geral.",
+  "pedido": null,
+  "classe": "Procedimento Comum Cível",
+  "assunto": "Cobrança de Aluguéis - Sem despejo",
+  "magistrado": "Renato Siqueira De Pretto",
+  "vara": "10ª Vara Cível, Foro Regional II - Santo Amaro",
+  "decisao": {
+   "resultado": "procedente",
+   "resumo": "O juiz julgou procedente o pedido do autor, condenando os réus ao pagamento solidário de R$ 27.571,29 acrescido de correção monetária e juros de mora, além de custas e honorários advocatícios. A decisão foi desfavorável ao assistido.",
+   "fundamentos": [
+    "Contrato de locação anexado aos autos (fls. 6/11) comprovando a relação locatícia",
+    "Planilha de fls. 4 demonstrando o débito de R$ 27.571,29 referente aos meses de maio a agosto de 2020",
+    "Artigo 487, inciso I, do Código de Processo Civil - julgamento antecipado da lide por prova documental"
+   ]
+  },
+  "documentos_relevantes": [
+   "Contrato de locação (fls. 6/11)",
+   "Planilha de débito (fls. 4)",
+   "Contestação por negativa geral do curador especial (fls. 42/45)",
+   "Réplica (fls. 52/53)"
+  ],
+  "pontos_de_atencao": [
+   "Curador especial nomeado para réu citado com hora certa não faz jus automaticamente aos benefícios de gratuidade de justiça, apenas à isenção de custas processuais",
+   "Contestação por negativa geral não impede julgamento antecipado quando a prova é exclusivamente documental",
+   "Débitos locatícios devem ser comprovados por planilha detalhada e contrato de locação para fundamentar condenação"
+  ],
+  "campos": {},
+  "documentos_apresentados": [],
+  "documentos_solicitados_depois": [],
+  "status": "Sentença publicada",
+  "desfecho": "O juiz julgou procedente o pedido do autor, condenando os réus ao pagamento solidário de R$ 27.571,29 acrescido de correção monetária e juros de mora, além de custas e honorários advocatícios. A decisão foi desfavorável ao assistido.",
+  "orientacao_aplicada": null,
+  "retornos": null,
+  "parte_contraria": null
+ },
+ {
+  "id": "1006433-76.2020.8.26.0624",
+  "origem": "publico",
+  "fonte_publica": "TJSP – Consulta de Julgados de 1º Grau",
+  "link": "https://esaj.tjsp.jus.br/cjpg/pesquisar.do?dadosConsulta.nuProcesso=1006433-76.2020.8.26.0624",
+  "data": "2021-06-18",
+  "area": "Cível",
+  "tema": "Despejo por falta de pagamento",
+  "tipo_demanda": "locacao_inadimplencia",
+  "polo_assistido": "autor",
+  "titulo": "Despejo por falta de pagamento cumulado com cobrança de aluguéis",
+  "fatos": "Os proprietários locaram imóvel comercial situado na rua XI de Agosto para fins comerciais, mediante contrato de 24 meses iniciado em fevereiro de 2019. O valor inicial era de R$ 2.000,00 mensais pelos primeiros 6 meses, passando a R$ 2.800,00 a partir do 7º mês. Os locatários deixaram de pagar a partir de março de 2020, acumulando débito de aluguéis, IPTU e multa contratual. O imóvel foi desocupado ao término do contrato em fevereiro de 2021.",
+  "pedido": null,
+  "classe": "Despejo por Falta de Pagamento",
+  "assunto": "Locação de Imóvel",
+  "magistrado": "LIGIA CRISTINA BERARDI POSSAS",
+  "vara": "3ª Vara Cível, Foro de Tatuí",
+  "decisao": {
+   "resultado": "parcialmente_procedente",
+   "resumo": "O juiz acolheu parcialmente os pedidos dos autores, condenando os réus ao pagamento dos aluguéis em aberto, rejeitando a alegação de imprevisão por pandemia, pois ambas as partes foram afetadas e os réus não comprovaram dificuldade econômica que justificasse o inadimplemento integral.",
+   "fundamentos": [
+    "Artigo 373, inciso I, do Código de Processo Civil - ônus da prova do autor quanto aos fatos constitutivos de seu direito",
+    "Artigo 320 do Código Civil - locatário deve comprovar pagamento mediante documentação bancária",
+    "Jurisprudência do TJSP sobre inaplicabilidade da teoria da imprevisão em locações, pois a pandemia afetou ambas as partes e não foi comprovada desproporção manifesta"
+   ]
+  },
+  "documentos_relevantes": [
+   "Contrato de locação de 24 meses com valores especificados",
+   "Documentos comprobatórios da falta de pagamento a partir de março de 2020",
+   "Fotos e documentos apresentados pelos réus sobre reformas no imóvel",
+   "Comprovação de desocupação do imóvel em fevereiro de 2021"
+  ],
+  "pontos_de_atencao": [
+   "A alegação de pandemia e força maior não afasta a obrigação de pagamento quando ambas as partes são afetadas e não há comprovação de desproporção manifesta",
+   "O locatário deve comprovar pagamento mediante documentação bancária autenticada, não sendo suficiente impugnação genérica",
+   "Reformas realizadas no imóvel pelo locatário não justificam retenção de aluguel sem acordo prévio documentado"
+  ],
+  "campos": {},
+  "documentos_apresentados": [],
+  "documentos_solicitados_depois": [],
+  "status": "Sentença publicada",
+  "desfecho": "O juiz acolheu parcialmente os pedidos dos autores, condenando os réus ao pagamento dos aluguéis em aberto, rejeitando a alegação de imprevisão por pandemia, pois ambas as partes foram afetadas e os réus não comprovaram dificuldade econômica que justificasse o inadimplemento integral.",
+  "orientacao_aplicada": null,
+  "retornos": null,
+  "parte_contraria": null
+ },
+ {
+  "id": "1045393-27.2020.8.26.0002",
+  "origem": "publico",
+  "fonte_publica": "TJSP – Consulta de Julgados de 1º Grau",
+  "link": "https://esaj.tjsp.jus.br/cjpg/pesquisar.do?dadosConsulta.nuProcesso=1045393-27.2020.8.26.0002",
+  "data": "2020-11-18",
+  "area": "Cível",
+  "tema": "Despejo por inadimplência e sub-rogação locatícia",
+  "tipo_demanda": "locacao_inadimplencia",
+  "polo_assistido": "reu",
+  "titulo": "Despejo por falta de pagamento com cobrança de aluguéis - sub-rogação sem notificação escrita",
+  "fatos": "Os autores, proprietários de imóvel residencial, ajuizaram ação de despejo cumulada com cobrança contra os réus, locatários desde 2008. Alegaram inadimplência de aluguéis desde maio/2019 e débitos de IPTU e taxas condominiais. Os réus alegaram separação de fato em maio/2010, sustentando que apenas um deles permaneceu no imóvel e deveria ter ocorrido sub-rogação automática do contrato, liberando o outro réu das obrigações.",
+  "pedido": null,
+  "classe": "Despejo por Falta de Pagamento Cumulado Com Cobrança",
+  "assunto": "Inadimplemento",
+  "magistrado": "Claudia Carneiro Calbucci Renaux",
+  "vara": "7ª Vara Cível, Foro Regional II - Santo Amaro",
+  "decisao": {
+   "resultado": "procedente",
+   "resumo": "O juiz rejeitou a preliminar de ilegitimidade passiva do réu que saiu do imóvel, pois não houve notificação escrita ao locador sobre a sub-rogação, conforme exigido pelo art. 12, §1º da Lei 8.245/91. Manteve ambos os réus como obrigados pelo contrato original e procedeu à ação de despejo com condenação ao pagamento dos débitos.",
+   "fundamentos": [
+    "Art. 12 e §1º da Lei 8.245/91 - exigência de notificação escrita ao locador e fiador para eficácia da sub-rogação em caso de separação de fato",
+    "Jurisprudência do TJSP (Apelações nº 1001595-25.2018.8.26.0248 e nº 1001919-69.2016.8.26.0576) - impossibilidade de sub-rogação sem comunicação escrita",
+    "Ausência de comprovação nos autos da comunicação por escrito aos locadores"
+   ]
+  },
+  "documentos_relevantes": [
+   "Contrato de locação de 02/05/2008",
+   "Comprovantes de débito de aluguéis desde maio/2019",
+   "Débitos de IPTU 2016/2020",
+   "Acordo não cumprido integralmente no processo anterior nº 1016439-05.2019.8.26.0002"
+  ],
+  "pontos_de_atencao": [
+   "A sub-rogação automática do contrato de locação em caso de separação de fato depende de notificação escrita ao locador - comunicação verbal ou por e-mail é insuficiente",
+   "O ônus de comprovar a notificação escrita recai sobre o locatário que pretende se exonerar das obrigações",
+   "Ambos os cônjuges/companheiros permanecem legitimados passivamente enquanto não houver notificação escrita adequada ao locador"
+  ],
+  "campos": {},
+  "documentos_apresentados": [],
+  "documentos_solicitados_depois": [],
+  "status": "Sentença publicada",
+  "desfecho": "O juiz rejeitou a preliminar de ilegitimidade passiva do réu que saiu do imóvel, pois não houve notificação escrita ao locador sobre a sub-rogação, conforme exigido pelo art. 12, §1º da Lei 8.245/91. Manteve ambos os réus como obrigados pelo contrato original e procedeu à ação de despejo com condenação ao pagamento dos débitos.",
+  "orientacao_aplicada": null,
+  "retornos": null,
+  "parte_contraria": null
+ },
+ {
+  "id": "1030806-79.2016.8.26.0506",
+  "origem": "publico",
+  "fonte_publica": "TJSP – Consulta de Julgados de 1º Grau",
+  "link": "https://esaj.tjsp.jus.br/cjpg/pesquisar.do?dadosConsulta.nuProcesso=1030806-79.2016.8.26.0506",
+  "data": "2020-09-29",
+  "area": "Família",
+  "tema": "Direito real de habitação e aluguel",
+  "tipo_demanda": "outro",
+  "polo_assistido": "reu",
+  "titulo": "Cobrança de aluguel em imóvel com direito real de habitação",
+  "fatos": "O assistido herdou um prédio residencial com seus irmãos paternos após o falecimento do pai em 2007. Uma das herdeiras (companheira do falecido) reside no imóvel há décadas, bem como outros herdeiros. O autor (irmão do assistido) ajuizou ação cobrando aluguel pela ocupação do imóvel pelos herdeiros, incluindo o assistido, desde 2007.",
+  "pedido": null,
+  "classe": "Procedimento Comum Cível",
+  "assunto": "Cobrança de Aluguéis - Sem despejo",
+  "magistrado": "Francisco Camara Marques Pereira",
+  "vara": "1ª Vara Cível, Foro de Ribeirão Preto",
+  "decisao": {
+   "resultado": "parcialmente_procedente",
+   "resumo": "O juiz reconheceu o direito real de habitação da companheira do falecido, afastando a cobrança de aluguel dela. Porém, condenou o assistido ao reembolso de 25% dos aluguéis da unidade não ocupada pela companheira, caso comprovada a locação, a ser apurada em liquidação.",
+   "fundamentos": [
+    "Art. 1.831 do Código Civil - direito real de habitação do cônjuge/companheiro sobrevivente",
+    "Arts. 1.319 e 1.326 do Código Civil - responsabilidade do condômino pelos frutos percebidos",
+    "REsp 1.336.117 SP (STJ) - direito real de habitação afasta obrigação de pagar aluguel"
+   ]
+  },
+  "documentos_relevantes": [
+   "Escritura de herança (págs. 21/28)",
+   "Documento de endereço indicando unidades distintas (pág. 105)",
+   "Prova de ocupação e eventual locação da unidade dos fundos"
+  ],
+  "pontos_de_atencao": [
+   "Direito real de habitação protege cônjuge/companheiro sobrevivente de cobrança de aluguel enquanto viver",
+   "Em condomínio, cada herdeiro tem direito à sua cota-parte dos frutos do imóvel, não apenas à ocupação gratuita",
+   "Necessidade de prova clara da locação e seus valores para liquidação de eventual débito"
+  ],
+  "campos": {},
+  "documentos_apresentados": [],
+  "documentos_solicitados_depois": [],
+  "status": "Sentença publicada",
+  "desfecho": "O juiz reconheceu o direito real de habitação da companheira do falecido, afastando a cobrança de aluguel dela. Porém, condenou o assistido ao reembolso de 25% dos aluguéis da unidade não ocupada pela companheira, caso comprovada a locação, a ser apurada em liquidação.",
+  "orientacao_aplicada": null,
+  "retornos": null,
+  "parte_contraria": null
+ },
+ {
+  "id": "1005078-70.2019.8.26.0008",
+  "origem": "publico",
+  "fonte_publica": "TJSP – Consulta de Julgados de 1º Grau",
+  "link": "https://esaj.tjsp.jus.br/cjpg/pesquisar.do?dadosConsulta.nuProcesso=1005078-70.2019.8.26.0008",
+  "data": "2019-12-12",
+  "area": "Cível",
+  "tema": "Despejo por inadimplência locatícia",
+  "tipo_demanda": "locacao_inadimplencia",
+  "polo_assistido": "autor",
+  "titulo": "Despejo e cobrança de aluguéis em atraso",
+  "fatos": "Duas pessoas jurídicas locadoras firmaram contrato escrito de locação de imóvel comercial com área de 36,51 m² com prazo de 60 meses iniciado em outubro de 2010. O locatário pessoa física deveria ser substituído pela pessoa jurídica exploradora da atividade (restaurante) no prazo de 120 dias. O aluguel mensal era de R$ 2.136,64 mais encargos. A locatária deixou de pagar os aluguéis de novembro/2017 e fevereiro/2018 a abril/2019, acumulando débito de R$ 38.216,47.",
+  "pedido": null,
+  "classe": "Despejo por Falta de Pagamento Cumulado Com Cobrança",
+  "assunto": "Locação de Imóvel",
+  "magistrado": "Rubens Pedreiro Lopes",
+  "vara": "4ª Vara Cível, Foro Regional VIII - Tatuapé",
+  "decisao": {
+   "resultado": "procedente",
+   "resumo": "O juiz julgou procedente o pedido, declarando resolvido o vínculo locatício, decretando o despejo com notificação de 15 dias para desocupação voluntária, e condenando a ré ao pagamento do débito de R$ 38.216,47 atualizado monetariamente, juros de 1% ao mês, multa de 2%, além de custas e honorários advocatícios de R$ 2.500,00. A decisão foi favorável aos locadores.",
+   "fundamentos": [
+    "Art. 23, inciso I da Lei 8.245/91 - obrigação do locatário de pagar aluguéis e encargos convencionados",
+    "Art. 62, I da Lei 8.245/91 - consequências do não pagamento com rescisão e despejo",
+    "Art. 373, II do CPC - ônus da ré de demonstrar o efetivo pagamento dos aluguéis",
+    "Efeitos da revelia (art. 344 do CPC) - presunção de verdade dos fatos alegados na petição inicial"
+   ]
+  },
+  "documentos_relevantes": [
+   "Contrato escrito de locação (fls. 33/44)",
+   "Planilha de cálculo do débito atualizado (fls. 20/24)",
+   "Documentos de constituição da pessoa jurídica locatária junto à JUCESP (fls. 25/26, 27/28, 102/103)",
+   "Boletos de pagamento enviados via e-mail (fl. 32)"
+  ],
+  "pontos_de_atencao": [
+   "Importância da regularização processual da representação: a ré deixou transcorrer o prazo para regularizar a representação, resultando em revelia e ineficácia da contestação",
+   "Sucessão na relação locatícia: mesmo sem formalização de aditamento contratual, a instalação efetiva do restaurante no imóvel e sua informação como sede à JUCESP comprovaram a sucessão",
+   "Ônus probatório: incumbia à ré demonstrar o pagamento dos aluguéis, e a ausência dessa prova, combinada com a revelia, levou ao acolhimento integral do pedido"
+  ],
+  "campos": {},
+  "documentos_apresentados": [],
+  "documentos_solicitados_depois": [],
+  "status": "Sentença publicada",
+  "desfecho": "O juiz julgou procedente o pedido, declarando resolvido o vínculo locatício, decretando o despejo com notificação de 15 dias para desocupação voluntária, e condenando a ré ao pagamento do débito de R$ 38.216,47 atualizado monetariamente, juros de 1% ao mês, multa de 2%, além de custas e honorários advocatícios de R$ 2.500,00. A decisão foi favorável aos locadores.",
+  "orientacao_aplicada": null,
+  "retornos": null,
+  "parte_contraria": null
+ },
+ {
+  "id": "1038453-48.2017.8.26.0100",
+  "origem": "publico",
+  "fonte_publica": "TJSP – Consulta de Julgados de 1º Grau",
+  "link": "https://esaj.tjsp.jus.br/cjpg/pesquisar.do?dadosConsulta.nuProcesso=1038453-48.2017.8.26.0100",
+  "data": "2019-06-27",
+  "area": "Cível",
+  "tema": "Despejo por falta de pagamento de aluguel",
+  "tipo_demanda": "locacao_inadimplencia",
+  "polo_assistido": "reu",
+  "titulo": "Despejo por inadimplência de aluguel - Locação comercial",
+  "fatos": "A autora, herdeira do espólio que era proprietária de imóvel comercial, ajuizou ação de despejo cumulada com cobrança contra a locatária e sua fiadora. A locatária deixou de efetuar o pagamento integral dos aluguéis e encargos vencidos nos 15 meses anteriores ao ajuizamento. A fiadora havia notificado o locador em 2007 sobre sua exoneração da fiança.",
+  "pedido": null,
+  "classe": "Despejo por Falta de Pagamento Cumulado Com Cobrança",
+  "assunto": "Locação de Imóvel",
+  "magistrado": "Sergio da Costa Leite",
+  "vara": "33ª Vara Cível, Foro Central Cível",
+  "decisao": {
+   "resultado": "parcialmente_procedente",
+   "resumo": "O juiz julgou procedente a ação em relação à locatária, decretando o despejo e condenando-a ao pagamento dos aluguéis vencidos desde fevereiro de 2016 com correção monetária, juros e multa contratual. Julgou improcedente em relação à fiadora, reconhecendo sua exoneração válida conforme artigo 835 do Código Civil, com cessação da responsabilidade 60 dias após notificação em 2007.",
+   "fundamentos": [
+    "Artigo 835 do Código Civil - exoneração de fiança com prazo de 60 dias após notificação do credor",
+    "Contrato de locação comprovado e incontroverso quanto à inadimplência parcial da locatária",
+    "Jurisprudência do STJ (AgInt no AREsp 909.546/MG) - fiador pode se exonerar após prorrogação do contrato por tempo indeterminado, mas antes do ajuizamento da ação de despejo"
+   ]
+  },
+  "documentos_relevantes": [
+   "Contrato de locação (folhas 10/11)",
+   "Notificação de exoneração da fiadora de 13.01.2009 (folhas 132/133)",
+   "Sentença de usucapião reconhecendo direitos da autora sobre o imóvel (folhas 143/144)",
+   "Documentos comprobatórios da inadimplência da locatária"
+  ],
+  "pontos_de_atencao": [
+   "Exoneração de fiança deve ser notificada ao credor e observar o prazo de 60 dias do artigo 835 do CC - se ocorrida antes do ajuizamento da ação, extingue a responsabilidade mesmo com cláusula de renúncia contratual",
+   "Legitimidade ativa do herdeiro para ação de despejo pode ser comprovada por sentença de usucapião ou documentação do inventário encerrado",
+   "Gratuidade de justiça concedida à parte representada por departamento jurídico não impede condenação em custas e honorários, mas suspende exigibilidade até perda da hipossuficiência"
+  ],
+  "campos": {},
+  "documentos_apresentados": [],
+  "documentos_solicitados_depois": [],
+  "status": "Sentença publicada",
+  "desfecho": "O juiz julgou procedente a ação em relação à locatária, decretando o despejo e condenando-a ao pagamento dos aluguéis vencidos desde fevereiro de 2016 com correção monetária, juros e multa contratual. Julgou improcedente em relação à fiadora, reconhecendo sua exoneração válida conforme artigo 835 do Código Civil, com cessação da responsabilidade 60 dias após notificação em 2007.",
+  "orientacao_aplicada": null,
+  "retornos": null,
+  "parte_contraria": null
+ },
+ {
+  "id": "1006894-49.2015.8.26.0066",
+  "origem": "publico",
+  "fonte_publica": "TJSP – Consulta de Julgados de 1º Grau",
+  "link": "https://esaj.tjsp.jus.br/cjpg/pesquisar.do?dadosConsulta.nuProcesso=1006894-49.2015.8.26.0066",
+  "data": "2016-08-02",
+  "area": "Cível",
+  "tema": "Despejo por inadimplência de aluguel",
+  "tipo_demanda": "locacao_inadimplencia",
+  "polo_assistido": "autor",
+  "titulo": "Despejo por falta de pagamento de aluguel cumulado com cobrança de alugueres",
+  "fatos": "O autor locou verbalmente ao réu imóvel residencial pelo valor mensal de R$ 150,00. Desde abril de 2013, o réu não vem arcando com o pagamento dos alugueres, acumulando débito de R$ 5.645,03. O réu alegou ser proprietário indireto do imóvel, afirmando que este pertence à genitora das partes e é dos três irmãos, invocando o direito fundamental de moradia.",
+  "pedido": null,
+  "classe": "Despejo",
+  "assunto": "Locação de Imóvel",
+  "magistrado": "Cláudio Bárbaro Vita",
+  "vara": "1ª Vara Cível, Foro de Barretos",
+  "decisao": {
+   "resultado": "procedente",
+   "resumo": "O juiz julgou procedente a ação, declarando rescindido o contrato verbal de locação e decretando o despejo do réu, com prazo de 15 dias para desocupação voluntária. Condenou o réu ao pagamento de todos os alugueres vencidos desde abril de 2013, com correção monetária e juros de mora, além de custas e honorários advocatícios. A decisão foi favorável ao autor.",
+   "fundamentos": [
+    "Instrumento particular de compromisso irretratável e irrevogável de venda e compra (fls. 12/14), que comprova a propriedade do autor e a alienação da cota parte do réu",
+    "Inadimplência não negada pelo réu, que apenas alegou ser proprietário sem comprovar documentalmente",
+    "Art. 63, § 1º, 'b' da Lei 8.245/91 (Lei de Locação), que estabelece o prazo de 15 dias para desocupação voluntária"
+   ]
+  },
+  "documentos_relevantes": [
+   "Instrumento particular de compromisso irretratável e irrevogável de venda e compra (fls. 12/14)",
+   "Planilha de débito no valor de R$ 5.645,03",
+   "Contrato verbal de locação (não documentado, mas reconhecido pelas partes)"
+  ],
+  "pontos_de_atencao": [
+   "Importância de documentação clara de propriedade: o contrato de venda e compra foi decisivo para afastar a alegação do réu de co-propriedade",
+   "Ônus da prova: o réu, ao alegar ser proprietário, deveria ter trazido documentação comprobatória; sua inércia foi prejudicial",
+   "Defesa de direito fundamental de moradia não afasta obrigação contratual de pagamento de aluguel em locação verbal"
+  ],
+  "campos": {},
+  "documentos_apresentados": [],
+  "documentos_solicitados_depois": [],
+  "status": "Sentença publicada",
+  "desfecho": "O juiz julgou procedente a ação, declarando rescindido o contrato verbal de locação e decretando o despejo do réu, com prazo de 15 dias para desocupação voluntária. Condenou o réu ao pagamento de todos os alugueres vencidos desde abril de 2013, com correção monetária e juros de mora, além de custas e honorários advocatícios. A decisão foi favorável ao autor.",
+  "orientacao_aplicada": null,
+  "retornos": null,
+  "parte_contraria": null
+ },
+ {
+  "id": "1014993-43.2014.8.26.0001",
+  "origem": "publico",
+  "fonte_publica": "TJSP – Consulta de Julgados de 1º Grau",
+  "link": "https://esaj.tjsp.jus.br/cjpg/pesquisar.do?dadosConsulta.nuProcesso=1014993-43.2014.8.26.0001",
+  "data": "2015-03-25",
+  "area": "Cível",
+  "tema": "Despejo por falta de pagamento de aluguel",
+  "tipo_demanda": "locacao_inadimplencia",
+  "polo_assistido": "reu",
+  "titulo": "Despejo por inadimplência locatícia com reconvenção por danos morais",
+  "fatos": "O assistido celebrou contrato de locação residencial pelo prazo de 30 meses, com aluguel mensal de R$ 835,00 acrescido de IPTU de R$ 120,00. O locador ajuizou ação de despejo alegando inadimplência desde março de 2014. O assistido alegou ter firmado acordo verbal com representante da imobiliária para desocupação sem multa rescisória, com débitos descontados da caução. Afirmou ter se mudado em maio de 2014 e que sofreu ameaças de vizinho do mesmo quintal, formalizando boletins de ocorrência.",
+  "pedido": "Rescisão da locação com despejo; condenação ao pagamento de aluguéis e IPTU vencidos; condenação ao pagamento de custas e honorários; na reconvenção, condenação do locador ao pagamento de danos morais no valor de quinze salários mínimos",
+  "classe": "Despejo por Falta de Pagamento",
+  "assunto": "Locação de Imóvel",
+  "magistrado": "Carolina Martins Clemencio Duprat Cardoso",
+  "vara": "3ª Vara Cível, Foro Regional I - Santana",
+  "decisao": {
+   "resultado": "parcialmente_procedente",
+   "resumo": "O juiz julgou procedente a ação principal de despejo, rescindindo a locação e condenando o assistido ao pagamento dos aluguéis e IPTU vencidos até a desocupação (descontada a caução), mas reconheceu procedente a reconvenção por danos morais, condenando o locador a indenizar o assistido em R$ 1.500,00 pela violação do direito ao uso pacífico do imóvel.",
+   "fundamentos": [
+    "Contrato de locação (fls. 15/20) comprovando a relação jurídica e as obrigações assumidas",
+    "Art. 22, incisos I e II da Lei 8.245/91 (Lei de Locações), que obriga o locador a garantir o pleno uso e gozo pacífico do imóvel locado",
+    "Cláusula IX do contrato de locação, que prevê a restituição da caução quando da desocupação, se não houver débito locatício"
+   ]
+  },
+  "documentos_relevantes": [
+   "Contrato de locação (fls. 15/20)",
+   "Boletins de ocorrência (fls. 109/112 e 24 de abril de 2014) comprovando ameaças de morte por vizinho",
+   "Comprovante de pagamento do mês de março (fls. 92/98)",
+   "Certificado de desocupação pelo oficial de justiça (fls. 27)"
+  ],
+  "pontos_de_atencao": [
+   "Acordos verbais em contratos de locação com forma escrita não prosperam sem comprovação documental; o locatário deve agir com cautela e formalizar qualquer alteração contratual",
+   "A obrigação do locador de garantir o uso pacífico do imóvel é fundamental; ameaças e situações de perigo que inviabilizam a permanência podem gerar direito a indenização por danos morais",
+   "A caução deve ser descontada do débito locatício, pois sua finalidade é cobrir dívidas verificadas durante a relação locatícia"
+  ],
+  "campos": {},
+  "documentos_apresentados": [],
+  "documentos_solicitados_depois": [],
+  "status": "Sentença publicada",
+  "desfecho": "O juiz julgou procedente a ação principal de despejo, rescindindo a locação e condenando o assistido ao pagamento dos aluguéis e IPTU vencidos até a desocupação (descontada a caução), mas reconheceu procedente a reconvenção por danos morais, condenando o locador a indenizar o assistido em R$ 1.500,00 pela violação do direito ao uso pacífico do imóvel.",
+  "orientacao_aplicada": null,
+  "retornos": null,
+  "parte_contraria": null
+ },
+ {
+  "id": "0007844-47.2013.8.26.0001",
+  "origem": "publico",
+  "fonte_publica": "TJSP – Consulta de Julgados de 1º Grau",
+  "link": "https://esaj.tjsp.jus.br/cjpg/pesquisar.do?dadosConsulta.nuProcesso=0007844-47.2013.8.26.0001",
+  "data": "2015-01-30",
+  "area": "Cível",
+  "tema": "Impenhorabilidade bem de família - fiador locação",
+  "tipo_demanda": "locacao_inadimplencia",
+  "polo_assistido": "reu",
+  "titulo": "Embargos à execução - bem de família de fiador em contrato de locação",
+  "fatos": "O assistido e seu cônjuge foram executados por terem sido fiadores em contrato de locação de imóvel urbano. Celebraram acordo com o credor, mas diante da impossibilidade de cumprimento, a parte credora requereu o início da fase de cumprimento de sentença. O assistido alegou a impenhorabilidade do imóvel residencial penhorado, invocando a Lei nº 8.009/90 (bem de família).",
+  "pedido": null,
+  "classe": "Embargos à Execução",
+  "assunto": "Efeito Suspensivo / Impugnação / Embargos à Execução",
+  "magistrado": "Carolina Martins Clemencio Duprat Cardoso",
+  "vara": "3ª Vara Cível, Foro Regional I - Santana",
+  "decisao": {
+   "resultado": "improcedente",
+   "resumo": "O juiz julgou improcedentes os embargos, mantendo a penhora do bem de família do fiador. Decidiu que a Lei nº 8.009/90 admite exceção à impenhorabilidade para obrigações decorrentes de fiança em contrato de locação (art. 3º, VII), decisão já pacificada pelo STF, sendo desfavorável ao assistido.",
+   "fundamentos": [
+    "Lei nº 8.009/90, art. 3º, inciso VII - exceção à impenhorabilidade para fiança em contrato de locação",
+    "Lei nº 8.245/91 - Lei do Inquilinato",
+    "RE 407688/STF (Rel. Min. Cezar Peluso, 08/02/2006) - constitucionalidade da penhorabilidade do bem de família do fiador"
+   ]
+  },
+  "documentos_relevantes": [
+   "Contrato de locação original (fl. 18/9)",
+   "Acordo celebrado entre as partes em processo de execução",
+   "Mandado de intimação do cônjuge (juntado em 07/02/2013)"
+  ],
+  "pontos_de_atencao": [
+   "A celebração de acordo em processo de execução não constitui novação nem altera a natureza da obrigação de garantia original - o ânimo de novar deve ser inequívoco conforme art. 361 do CC",
+   "A impenhorabilidade do bem de família não é absoluta - Lei nº 8.009/90 prevê exceções expressas, incluindo fiança em locação",
+   "Cônjuges executados têm direito ao prazo em dobro por analogia ao art. 738, § 1º do CPC, mesmo quando representados por assistência jurídica"
+  ],
+  "campos": {},
+  "documentos_apresentados": [],
+  "documentos_solicitados_depois": [],
+  "status": "Sentença publicada",
+  "desfecho": "O juiz julgou improcedentes os embargos, mantendo a penhora do bem de família do fiador. Decidiu que a Lei nº 8.009/90 admite exceção à impenhorabilidade para obrigações decorrentes de fiança em contrato de locação (art. 3º, VII), decisão já pacificada pelo STF, sendo desfavorável ao assistido.",
+  "orientacao_aplicada": null,
+  "retornos": null,
+  "parte_contraria": null
+ },
+ {
+  "id": "0049088-87.2012.8.26.0001",
+  "origem": "publico",
+  "fonte_publica": "TJSP – Consulta de Julgados de 1º Grau",
+  "link": "https://esaj.tjsp.jus.br/cjpg/pesquisar.do?dadosConsulta.nuProcesso=0049088-87.2012.8.26.0001",
+  "data": "2014-10-16",
+  "area": "Cível",
+  "tema": "Despejo por falta de pagamento",
+  "tipo_demanda": "locacao_inadimplencia",
+  "polo_assistido": "reu",
+  "titulo": "Despejo por falta de pagamento cumulado com cobrança de aluguéis",
+  "fatos": "O autor alegou ter locado ao réu um imóvel residencial mediante contrato verbal desde dezembro de 2009, no valor de R$ 320,00 mensais. Afirmou que o réu deixou de pagar os aluguéis desde junho de 2011, alegando estar reformando o imóvel, mas sem comprovar os gastos. O réu contestou a existência de relação locatícia, argumentando que o imóvel era herança de seu avó, nunca regularizada, e que os valores pagos eram por liberalidade, não por contrato de locação.",
+  "pedido": "Despejo do imóvel e condenação do réu ao pagamento de aluguéis vencidos e vincendos, encargos da locação, multa, juros, correção monetária, custas processuais e honorários advocatícios",
+  "classe": "Despejo por Falta de Pagamento Cumulado Com Cobrança",
+  "assunto": "Locação de Imóvel",
+  "magistrado": "Ariane de Fátima Alves Dias Paukoski Simoni",
+  "vara": "1ª Vara Cível, Foro Regional I - Santana",
+  "decisao": {
+   "resultado": "improcedente",
+   "resumo": "O juiz julgou improcedente o pedido de despejo e cobrança, entendendo que o autor não comprovou adequadamente a existência de relação locatícia entre as partes, nem demonstrou legitimidade para pleitear o despejo de herdeiro do imóvel sem estar devidamente habilitado como administrador provisório dos bens hereditários.",
+   "fundamentos": [
+    "Artigo 333 do Código de Processo Civil: ônus da prova incumbe ao autor para provar os fatos constitutivos de seu direito",
+    "Artigo 5º da Lei nº 8.245/91: despejo é ação adequada à recuperação de imóvel ocupado em decorrência de relação locatícia, que não foi comprovada",
+    "Princípio de que o autor não pode pleitear direito alheio em nome próprio sem estar devidamente habilitado, especialmente em caso de herança com múltiplos herdeiros"
+   ]
+  },
+  "documentos_relevantes": [
+   "Recibos de pagamento de aluguel (fls. 08/10) que demonstravam apenas pagamentos pontuais, insuficientes para comprovar relação locatícia",
+   "Certidão de óbito (fls. 58) comprovando que o autor e a mãe do réu eram irmãos",
+   "Documento de cobrança de IPTU (fls. 59vº) mostrando que o imóvel estava registrado em nome de empresa, não do autor",
+   "Ausência de contrato escrito de locação entre as partes"
+  ],
+  "pontos_de_atencao": [
+   "Em ações de despejo, é imprescindível comprovar a existência de relação locatícia válida; meros pagamentos pontuais não constituem prova suficiente de contrato de locação",
+   "Quando o imóvel é bem hereditário com múltiplos herdeiros e inventário não aberto, o herdeiro que não é administrador provisório não tem legitimidade para propor ação de despejo em nome próprio",
+   "A falta de documentação adequada (contrato escrito, comprovação de propriedade ou posse legítima) é fatal para ações de despejo, invertendo o ônus probatório contra o autor"
+  ],
+  "campos": {},
+  "documentos_apresentados": [],
+  "documentos_solicitados_depois": [],
+  "status": "Sentença publicada",
+  "desfecho": "O juiz julgou improcedente o pedido de despejo e cobrança, entendendo que o autor não comprovou adequadamente a existência de relação locatícia entre as partes, nem demonstrou legitimidade para pleitear o despejo de herdeiro do imóvel sem estar devidamente habilitado como administrador provisório dos bens hereditários.",
+  "orientacao_aplicada": null,
+  "retornos": null,
+  "parte_contraria": null
+ },
+ {
+  "id": "0047818-28.2012.8.26.0001",
+  "origem": "publico",
+  "fonte_publica": "TJSP – Consulta de Julgados de 1º Grau",
+  "link": "https://esaj.tjsp.jus.br/cjpg/pesquisar.do?dadosConsulta.nuProcesso=0047818-28.2012.8.26.0001",
+  "data": "2014-10-16",
+  "area": "Cível",
+  "tema": "Despejo por falta de pagamento cumulado com cobrança",
+  "tipo_demanda": "locacao_inadimplencia",
+  "polo_assistido": "reu",
+  "titulo": "Despejo e cobrança de aluguéis em locação residencial",
+  "fatos": "O assistido celebrou contrato de locação de imóvel residencial em 30/03/2011 com prazo de 12 meses e aluguel inicial de R$ 530,00 mensais. Após perda de emprego do cônjuge em abril de 2012, o assistido deixou de pagar os aluguéis, encargos e despesas (água, luz, IPTU). O assistido alega ter conversado com a locadora sobre a situação financeira e que esta permitiu o pagamento parcial. O assistido desocupou o imóvel após receber notificação extrajudicial, devolvendo as chaves à locadora.",
+  "pedido": null,
+  "classe": "Despejo por Falta de Pagamento Cumulado Com Cobrança",
+  "assunto": "Locação de Imóvel",
+  "magistrado": "Ariane de Fátima Alves Dias Paukoski Simoni",
+  "vara": "1ª Vara Cível, Foro Regional I - Santana",
+  "decisao": {
+   "resultado": "parcialmente_procedente",
+   "resumo": "O juiz extinguiu o processo sem resolução do mérito quanto ao pedido de despejo, pois o imóvel já havia sido desocupado e a posse reintegrada à locadora. Julgou procedente apenas o pedido de cobrança, condenando o assistido ao pagamento dos aluguéis e encargos vencidos e vincendos até a desocupação, com correção monetária e juros de mora, decisão desfavorável ao assistido.",
+   "fundamentos": [
+    "Artigo 267, VI do CPC (extinção do processo sem resolução do mérito quanto ao despejo, por perda do objeto)",
+    "Cláusula 2ª do contrato (imóvel entregue com instalações em perfeito funcionamento)",
+    "Cláusula 6ª do contrato (benfeitorias exigem autorização expressa do locador)"
+   ]
+  },
+  "documentos_relevantes": [
+   "Contrato de locação de 30/03/2011 (fls. 08/09)",
+   "Notificação extrajudicial (fls. 12)",
+   "Auto de constatação, depósito e imissão na posse (fls. 30)",
+   "Contestação do assistido (fls. 47/53)"
+  ],
+  "pontos_de_atencao": [
+   "Perda de objeto quanto ao despejo quando o imóvel já foi desocupado antes da sentença - verificar se há auto de constatação de desocupação",
+   "Pedido de indenização por benfeitorias deve ser feito por reconvenção, não em contestação - orientar cliente sobre procedimento correto",
+   "Falta de documentação comprovando autorização do locador para reparos inviabiliza defesa por benfeitorias necessárias"
+  ],
+  "campos": {},
+  "documentos_apresentados": [],
+  "documentos_solicitados_depois": [],
+  "status": "Sentença publicada",
+  "desfecho": "O juiz extinguiu o processo sem resolução do mérito quanto ao pedido de despejo, pois o imóvel já havia sido desocupado e a posse reintegrada à locadora. Julgou procedente apenas o pedido de cobrança, condenando o assistido ao pagamento dos aluguéis e encargos vencidos e vincendos até a desocupação, com correção monetária e juros de mora, decisão desfavorável ao assistido.",
+  "orientacao_aplicada": null,
+  "retornos": null,
+  "parte_contraria": null
+ },
+ {
+  "id": "1017336-12.2014.8.26.0001",
+  "origem": "publico",
+  "fonte_publica": "TJSP – Consulta de Julgados de 1º Grau",
+  "link": "https://esaj.tjsp.jus.br/cjpg/pesquisar.do?dadosConsulta.nuProcesso=1017336-12.2014.8.26.0001",
+  "data": "2014-09-15",
+  "area": "Cível",
+  "tema": "Despejo por Denúncia Vazia",
+  "tipo_demanda": "locacao_inadimplencia",
+  "polo_assistido": "reu",
+  "titulo": "Despejo por Denúncia Vazia com Prazo de Desocupação",
+  "fatos": "Os proprietários e locadores de um imóvel locaram-no à ré. O contrato de locação foi tacitamente prorrogado após seu vencimento, passando a ter prazo indeterminado. Os locadores notificaram extrajudicialmente a ré para desocupação no prazo de trinta dias, o que não foi observado. A ré, assistida pelo Departamento Jurídico XI de Agosto, manifestou concordância com a desocupação.",
+  "pedido": null,
+  "classe": "Despejo",
+  "assunto": "Despejo por Denúncia Vazia",
+  "magistrado": "Fernanda de Carvalho Queiroz",
+  "vara": "4ª Vara Cível, Foro Regional I - Santana",
+  "decisao": {
+   "resultado": "procedente",
+   "resumo": "O juiz acolheu o pedido de despejo por denúncia vazia, declarando rescindido o contrato de locação e fixando prazo de 6 (seis) meses para desocupação voluntária do imóvel, contados da citação. A decisão foi favorável aos autores (locadores), mas concedeu à ré o benefício legal de prazo estendido para desocupação.",
+   "fundamentos": [
+    "Lei nº 8.245/91, artigo 61 - concessão de prazo de 6 meses para desocupação quando o locatário manifesta concordância",
+    "Lei nº 8.245/91, artigo 46, § 2º - disciplina da denúncia vazia",
+    "Artigo 330, inciso I, do Código de Processo Civil - julgamento imediato sem necessidade de audiência"
+   ]
+  },
+  "documentos_relevantes": [
+   "Contrato de locação",
+   "Notificação extrajudicial para desocupação",
+   "Manifestação de concordância da ré com a desocupação"
+  ],
+  "pontos_de_atencao": [
+   "Assistido por convênio entre Defensoria Pública e DJ XI de Agosto não tem direito a prazo em dobro para recorrer, conforme jurisprudência do STJ",
+   "Benefício do artigo 61 da Lei de Locações é automático quando o locatário manifesta concordância com a desocupação",
+   "Prazo de 6 meses começa a contar da citação; se cumprido, ré fica isenta de custas e honorários"
+  ],
+  "campos": {},
+  "documentos_apresentados": [],
+  "documentos_solicitados_depois": [],
+  "status": "Sentença publicada",
+  "desfecho": "O juiz acolheu o pedido de despejo por denúncia vazia, declarando rescindido o contrato de locação e fixando prazo de 6 (seis) meses para desocupação voluntária do imóvel, contados da citação. A decisão foi favorável aos autores (locadores), mas concedeu à ré o benefício legal de prazo estendido para desocupação.",
+  "orientacao_aplicada": null,
+  "retornos": null,
+  "parte_contraria": null
+ },
+ {
+  "id": "1011591-51.2014.8.26.0001",
+  "origem": "publico",
+  "fonte_publica": "TJSP – Consulta de Julgados de 1º Grau",
+  "link": "https://esaj.tjsp.jus.br/cjpg/pesquisar.do?dadosConsulta.nuProcesso=1011591-51.2014.8.26.0001",
+  "data": "2014-09-10",
+  "area": "Cível",
+  "tema": "Despejo por falta de pagamento",
+  "tipo_demanda": "locacao_inadimplencia",
+  "polo_assistido": "reu",
+  "titulo": "Despejo por falta de pagamento cumulado com cobrança de aluguéis",
+  "fatos": "O locador ajuizou ação de despejo cumulada com cobrança contra a locatária, alegando que ela deixou de pagar os aluguéis e encargos da locação a partir de janeiro de 2014. A ré contestou sustentando que o locador não comparecia em sua residência para receber os aluguéis, conforme teriam combinado, e que realizou pagamentos parciais (R$ 50,00 em novembro de 2013 e R$ 150,00 em janeiro de 2014) que não foram reconhecidos pelo autor.",
+  "pedido": null,
+  "classe": "Despejo por Falta de Pagamento Cumulado Com Cobrança",
+  "assunto": "Locação de Imóvel",
+  "magistrado": "Ademir Modesto de Souza",
+  "vara": "8ª Vara Cível, Foro Regional I - Santana",
+  "decisao": {
+   "resultado": "procedente",
+   "resumo": "O juiz julgou procedente a ação, declarando rescindida a relação locatícia e decretando o despejo da ré, condenando-a ao pagamento dos aluguéis e encargos vencidos desde janeiro de 2014, com descontos dos valores comprovadamente pagos e da caução. A decisão foi desfavorável ao assistido.",
+   "fundamentos": [
+    "Artigo 9º, inciso III, da Lei 8.245/91 (Lei de Locações) - rescisão por falta de pagamento",
+    "Confissão da ré quanto à cessação dos pagamentos a partir de janeiro de 2014",
+    "Falta de comprovação de pagamentos e de emenda da mora no prazo legal"
+   ]
+  },
+  "documentos_relevantes": [
+   "Contrato de locação com cláusulas de juros de mora e multa",
+   "Comprovantes de pagamentos parciais alegados pela ré (R$ 50,00 em novembro de 2013 e R$ 150,00 em janeiro de 2014)",
+   "Caução prestada pela locatária",
+   "Citação e contestação da ré"
+  ],
+  "pontos_de_atencao": [
+   "A mora é incontroversa quando o locatário confessa a cessação dos pagamentos e não comprova pagamentos posteriores ou emenda da mora no prazo legal",
+   "Pagamentos parciais não reconhecidos pelo locador devem ser descontados na fase de execução, mas sem compensação em dobro na ausência de má-fé comprovada e sem reconvenção",
+   "A caução não pode ser utilizada para compensar aluguéis não pagos para desqualificar a mora, pois representa garantia geral da locação e só pode ser descontada ao final do contrato"
+  ],
+  "campos": {},
+  "documentos_apresentados": [],
+  "documentos_solicitados_depois": [],
+  "status": "Sentença publicada",
+  "desfecho": "O juiz julgou procedente a ação, declarando rescindida a relação locatícia e decretando o despejo da ré, condenando-a ao pagamento dos aluguéis e encargos vencidos desde janeiro de 2014, com descontos dos valores comprovadamente pagos e da caução. A decisão foi desfavorável ao assistido.",
+  "orientacao_aplicada": null,
+  "retornos": null,
+  "parte_contraria": null
+ },
+ {
+  "id": "0012987-17.2013.8.26.0001",
+  "origem": "publico",
+  "fonte_publica": "TJSP – Consulta de Julgados de 1º Grau",
+  "link": "https://esaj.tjsp.jus.br/cjpg/pesquisar.do?dadosConsulta.nuProcesso=0012987-17.2013.8.26.0001",
+  "data": "2014-09-10",
+  "area": "Cível",
+  "tema": "Despejo por denúncia vazia",
+  "tipo_demanda": "locacao_inadimplencia",
+  "polo_assistido": "reu",
+  "titulo": "Despejo por denúncia vazia - carência de ação por falta de notificação prévia",
+  "fatos": "O assistido locou imóvel não residencial por prazo determinado, posteriormente prorrogado por prazo indeterminado. O locador ajuizou ação de despejo por denúncia vazia, alegando rescisão da locação. O assistido apresentou reconvenção questionando a autenticidade de sua assinatura no contrato de locação.",
+  "pedido": null,
+  "classe": "Despejo",
+  "assunto": "Despejo por Denúncia Vazia",
+  "magistrado": "Ademir Modesto de Souza",
+  "vara": "8ª Vara Cível, Foro Regional I - Santana",
+  "decisao": {
+   "resultado": "extinto_sem_merito",
+   "resumo": "O juiz extinguiu a ação de despejo sem resolução do mérito, reconhecendo carência de ação do autor por falta de notificação prévia ao locatário, requisito essencial para o despejo por denúncia vazia. A decisão foi favorável ao assistido.",
+   "fundamentos": [
+    "Art. 267, VI do CPC (extinção do processo sem resolução do mérito)",
+    "Art. 390 do CPC (incidente de falsidade deve ser arguido em contestação, não por reconvenção)",
+    "Jurisprudência do TJSP: notificação premonitória é condição inarredável para ajuizamento e procedência de despejo por denúncia vazia (Apelação Cível nº 992.09.079202-4)"
+   ]
+  },
+  "documentos_relevantes": [
+   "Contrato de locação (fls. 07)",
+   "Notificação de fls. 08 (não comprovado recebimento pela ré)",
+   "Mandado de citação (fls. 30)",
+   "Procuração"
+  ],
+  "pontos_de_atencao": [
+   "Notificação prévia é requisito essencial e inarredável para despejo por denúncia vazia em locações prorrogadas por prazo indeterminado - sua ausência gera carência de ação",
+   "Incidente de falsidade documental é matéria de defesa que deve ser arguida em contestação (art. 390 CPC), não por reconvenção - uso indevido de reconvenção para este fim constitui erro grosseiro",
+   "Arguição de falsidade exige mínimo de verossimilhança e não é automática - deve ter relevância para o deslinde da causa e não pode procrastinar injustificavelmente a solução da lide"
+  ],
+  "campos": {},
+  "documentos_apresentados": [],
+  "documentos_solicitados_depois": [],
+  "status": "Sentença publicada",
+  "desfecho": "O juiz extinguiu a ação de despejo sem resolução do mérito, reconhecendo carência de ação do autor por falta de notificação prévia ao locatário, requisito essencial para o despejo por denúncia vazia. A decisão foi favorável ao assistido.",
+  "orientacao_aplicada": null,
+  "retornos": null,
+  "parte_contraria": null
+ },
+ {
+  "id": "1109923-37.2020.8.26.0100",
+  "origem": "publico",
+  "fonte_publica": "TJSP – Consulta de Julgados de 1º Grau",
+  "link": "https://esaj.tjsp.jus.br/cjpg/pesquisar.do?dadosConsulta.nuProcesso=1109923-37.2020.8.26.0100",
+  "data": "2021-05-25",
+  "area": "Cível",
+  "tema": "Empréstimo vs. Sociedade de Fato",
+  "tipo_demanda": "obrigacao_contratual",
+  "polo_assistido": "reu",
+  "titulo": "Cobrança de empréstimo com alegação de sociedade de fato",
+  "fatos": "O assistido e seu sócio foram demandados pelo autor para cobrança de R$ 34.470,15, alegadamente emprestado entre fevereiro de 2019 e março de 2020 para incremento de atividade comercial de empresa de suplementos alimentares. Os assistidos contestaram alegando que houve sociedade de fato entre o autor e um deles, sendo os valores contribuições de capital social e não empréstimo, e reconvindo para declaração de inexigibilidade dos valores e reconhecimento da sociedade de fato.",
+  "pedido": null,
+  "classe": "Procedimento Comum Cível",
+  "assunto": "Compromisso",
+  "magistrado": "Juliana Pitelli da Guia",
+  "vara": "39ª Vara Cível, Foro Central Cível",
+  "decisao": {
+   "resultado": "improcedente",
+   "resumo": "O juiz rejeitou a tese de sociedade de fato por falta de prova documental suficiente de affectio societatis, condenando os assistidos ao pagamento de R$ 34.470,15 ao autor, considerando os valores como empréstimo e não como contribuição social.",
+   "fundamentos": [
+    "Artigo 987 do Código Civil: exigência de prova escrita para reconhecimento de sociedade de fato entre sócios",
+    "Artigo 981 do Código Civil: definição de sociedade em comum exigindo affectio societatis e contribuição conjunta com partilha de resultados",
+    "Jurisprudência do TJSP sobre impossibilidade de reconhecer sociedade de fato sem elementos concretos de vínculo societário e affectio societatis"
+   ]
+  },
+  "documentos_relevantes": [
+   "Pagamentos de aluguéis de prédio da empresa feitos pelo autor",
+   "Boletos pagos pelo autor em nome da empresa",
+   "Transferências de valores para o sócio",
+   "Mensagens trocadas entre as partes (insuficientes para demonstrar affectio societatis)"
+  ],
+  "pontos_de_atencao": [
+   "Sociedade de fato exige prova documental de affectio societatis, não sendo suficiente mera contribuição de capital ou pagamento de despesas",
+   "Ausência de clareza sobre a relação jurídica estabelecida entre as partes prejudica o reconhecimento de vínculo societário",
+   "Empresa já existia desde 2018, enquanto alegada sociedade de fato teria iniciado em 2019, o que enfraquece a tese de parceria desde o início"
+  ],
+  "campos": {},
+  "documentos_apresentados": [],
+  "documentos_solicitados_depois": [],
+  "status": "Sentença publicada",
+  "desfecho": "O juiz rejeitou a tese de sociedade de fato por falta de prova documental suficiente de affectio societatis, condenando os assistidos ao pagamento de R$ 34.470,15 ao autor, considerando os valores como empréstimo e não como contribuição social.",
+  "orientacao_aplicada": null,
+  "retornos": null,
+  "parte_contraria": null
+ },
+ {
+  "id": "1032574-95.2019.8.26.0001",
+  "origem": "publico",
+  "fonte_publica": "TJSP – Consulta de Julgados de 1º Grau",
+  "link": "https://esaj.tjsp.jus.br/cjpg/pesquisar.do?dadosConsulta.nuProcesso=1032574-95.2019.8.26.0001",
+  "data": "2020-11-23",
+  "area": "Cível",
+  "tema": "Ressarcimento de verbas trabalhistas",
+  "tipo_demanda": "obrigacao_contratual",
+  "polo_assistido": "reu",
+  "titulo": "Ação de indenização por dano material - ressarcimento de verbas trabalhistas",
+  "fatos": "A autora, empresa de fast food, contratou o réu para fornecimento de mão de obra para entrega de alimentos. Um entregador do réu ajuizou reclamação trabalhista contra a autora, que foi condenada subsidiariamente ao pagamento de verbas trabalhistas. A autora pagou o valor de R$ 23.636,52 e agora cobra do réu o ressarcimento, invocando cláusula contratual de regresso.",
+  "pedido": null,
+  "classe": "Procedimento Comum Cível",
+  "assunto": "Indenização por Dano Material",
+  "magistrado": "ADEVANIR CARLOS MOREIRA DA SILVEIRA",
+  "vara": "4ª Vara Cível, Foro Regional I - Santana",
+  "decisao": {
+   "resultado": "procedente",
+   "resumo": "O juiz condenou o réu ao pagamento de R$ 23.636,52 com atualização monetária e juros de mora, reconhecendo que o réu era o empregador principal do entregador e que a autora, condenada subsidiariamente, tem direito de regresso conforme contrato celebrado.",
+   "fundamentos": [
+    "Contrato de fornecimento de mão de obra (cláusula 11) que atribuía ao réu a responsabilidade pelos encargos trabalhistas",
+    "Decisão transitada em julgado da Justiça do Trabalho reconhecendo vínculo empregatício entre o entregador e o réu",
+    "Artigo 151 do Código Civil (coação) - rejeitado o argumento do réu de que foi coagido a contratar"
+   ]
+  },
+  "documentos_relevantes": [
+   "Contrato de fornecimento de mão de obra (fls. 16/18)",
+   "Decisão transitada em julgado da reclamação trabalhista nº 1001811-75.2016.5.02.0053 (fls. 19/26)",
+   "Documentos comprovando pagamento e transação com o reclamante (fls. 27/31)"
+  ],
+  "pontos_de_atencao": [
+   "Verificar se o contrato de fornecimento de mão de obra atribui expressamente ao fornecedor a responsabilidade pelos encargos trabalhistas",
+   "Confirmar se há decisão transitada em julgado da Justiça do Trabalho reconhecendo o vínculo empregatício e a condenação subsidiária da tomadora",
+   "Documentar o pagamento efetivo realizado pela tomadora para comprovar o direito de regresso"
+  ],
+  "campos": {},
+  "documentos_apresentados": [],
+  "documentos_solicitados_depois": [],
+  "status": "Sentença publicada",
+  "desfecho": "O juiz condenou o réu ao pagamento de R$ 23.636,52 com atualização monetária e juros de mora, reconhecendo que o réu era o empregador principal do entregador e que a autora, condenada subsidiariamente, tem direito de regresso conforme contrato celebrado.",
+  "orientacao_aplicada": null,
+  "retornos": null,
+  "parte_contraria": null
+ },
+ {
+  "id": "0010484-95.2012.8.26.0053",
+  "origem": "publico",
+  "fonte_publica": "TJSP – Consulta de Julgados de 1º Grau",
+  "link": "https://esaj.tjsp.jus.br/cjpg/pesquisar.do?dadosConsulta.nuProcesso=0010484-95.2012.8.26.0053",
+  "data": "2012-04-24",
+  "area": "Fazenda Pública",
+  "tema": "Indenização por dano moral - Prisão por alimentos",
+  "tipo_demanda": "fazenda_publica",
+  "polo_assistido": "reu",
+  "titulo": "Indenização por dano moral - Falta de aviso sobre prisão por inadimplemento de alimentos",
+  "fatos": "O assistido ajuizou ação contra a Fazenda do Estado de São Paulo buscando indenização por dano moral, alegando que não foi avisado pela Defensoria Pública e pelo Centro Acadêmico XI de Agosto sobre sua prisão decorrente de dívida alimentícia. O assistido admitiu que a dívida existia e que a prisão ocorreu pelo não pagamento dos alimentos, tendo contratado advogado particular para sua defesa.",
+  "pedido": null,
+  "classe": "Procedimento Comum Cível",
+  "assunto": "Indenização por Dano Moral",
+  "magistrado": "Walter Godoy dos Santos Junior",
+  "vara": "1ª Vara do Juizado Especial da Fazenda Pública, Foro Central - Fazenda Pública/Acidentes",
+  "decisao": {
+   "resultado": "improcedente",
+   "resumo": "O juiz indeferiu a inicial e extinguiu o processo sem mérito, entendendo que a Lei de Alimentos prevê expressamente a prisão nesse caso e que não há dever legal da Defensoria Pública ou do Centro Acadêmico XI de Agosto de avisar previamente sobre a execução da prisão, devendo o devedor estar ciente de suas responsabilidades.",
+   "fundamentos": [
+    "Lei nº 9.099/95, art. 38 (dispensa de relatório)",
+    "Lei de Alimentos - previsão de prisão por inadimplemento",
+    "Código de Processo Civil, art. 295, I, parágrafo único, II (indeferimento da inicial)",
+    "Código de Processo Civil, art. 267, I (extinção do processo)"
+   ]
+  },
+  "documentos_relevantes": [
+   "Inicial da ação",
+   "Alegações sobre falta de aviso da Defensoria Pública",
+   "Alegações sobre falta de aviso do Centro Acadêmico XI de Agosto",
+   "Admissão da existência da dívida alimentícia"
+  ],
+  "pontos_de_atencao": [
+   "Não há dever legal de órgãos públicos ou instituições de ensino de avisar previamente sobre execução de prisão por alimentos",
+   "A Lei de Alimentos prevê expressamente a prisão como medida coercitiva, dispensando notificação prévia",
+   "O devedor de alimentos deve estar ciente de suas responsabilidades e não pode transferi-las a terceiros"
+  ],
+  "campos": {},
+  "documentos_apresentados": [],
+  "documentos_solicitados_depois": [],
+  "status": "Sentença publicada",
+  "desfecho": "O juiz indeferiu a inicial e extinguiu o processo sem mérito, entendendo que a Lei de Alimentos prevê expressamente a prisão nesse caso e que não há dever legal da Defensoria Pública ou do Centro Acadêmico XI de Agosto de avisar previamente sobre a execução da prisão, devendo o devedor estar ciente de suas responsabilidades.",
+  "orientacao_aplicada": null,
+  "retornos": null,
+  "parte_contraria": null
+ },
+ {
+  "id": "1006960-96.2018.8.26.0624",
+  "origem": "publico",
+  "fonte_publica": "TJSP – Consulta de Julgados de 1º Grau",
+  "link": "https://esaj.tjsp.jus.br/cjpg/pesquisar.do?dadosConsulta.nuProcesso=1006960-96.2018.8.26.0624",
+  "data": "2025-03-11",
+  "area": "Cível",
+  "tema": "Reivindicação de imóvel com usucapião",
+  "tipo_demanda": "usucapiao",
+  "polo_assistido": "autor",
+  "titulo": "Reivindicação de lotes com defesa de usucapião",
+  "fatos": "Os autores, proprietários registrados de dois lotes em loteamento, constataram que os réus haviam edificado residências sobre seus terrenos. Os réus alegam ter adquirido e possuído os lotes desde meados de 1987, com aprovação municipal, exercendo posse mansa, pacífica e ininterrupta por mais de 32 anos. Os autores sustentam que a posse seria injusta, clandestina e precária.",
+  "pedido": null,
+  "classe": "Procedimento Comum Cível",
+  "assunto": "Reivindicação",
+  "magistrado": "Danielle Oliveira de Menezes Pinto Rafful Kanawaty",
+  "vara": "1ª Vara Cível, Foro de Tatuí",
+  "decisao": {
+   "resultado": "outro",
+   "resumo": "<UNKNOWN>",
+   "fundamentos": [
+    "Exceção de usucapião ordinária (posse de mais de 32 anos com boa-fé e justo título)",
+    "Documentos de aprovação e numeração predial da Prefeitura Municipal de Tatuí (27.10.1987)",
+    "Registros no Cartório de Registro de Imóveis (matrículas e desmembramento de 2011)"
+   ]
+  },
+  "documentos_relevantes": [
+   "Laudo técnico sobre localização dos imóveis",
+   "Certidão de numeração predial da Prefeitura Municipal",
+   "Escritura pública de aquisição do lote (07.07.1986)",
+   "Parecer do Cartório de Registro de Imóveis"
+  ],
+  "pontos_de_atencao": [
+   "Verificar se a posse foi realmente mansa, pacífica e ininterrupta, considerando a alegação de vizinhança com pai de um dos autores",
+   "Analisar se a aprovação municipal e numeração predial constituem elementos de boa-fé e justo título para usucapião",
+   "Avaliar se houve invasão clandestina ou se a posse foi exercida de forma ostensiva e contínua"
+  ],
+  "campos": {},
+  "documentos_apresentados": [],
+  "documentos_solicitados_depois": [],
+  "status": "Sentença publicada",
+  "desfecho": "<UNKNOWN>",
+  "orientacao_aplicada": null,
+  "retornos": null,
+  "parte_contraria": null
+ },
+ {
+  "id": "1149395-06.2024.8.26.0100",
+  "origem": "publico",
+  "fonte_publica": "TJSP – Consulta de Julgados de 1º Grau",
+  "link": "https://esaj.tjsp.jus.br/cjpg/pesquisar.do?dadosConsulta.nuProcesso=1149395-06.2024.8.26.0100",
+  "data": "2024-12-01",
+  "area": "Outros",
+  "tema": "Usucapião Extraordinária - Gratuidade Judiciária",
+  "tipo_demanda": "usucapiao",
+  "polo_assistido": "autor",
+  "titulo": "Embargos de Declaração - Concessão de Gratuidade Judiciária em Usucapião",
+  "fatos": "A autora, assistida por advogado do Departamento Jurídico XI de Agosto, ajuizou ação de usucapião extraordinária contra a requerida e outros. A sentença inicial deixou de deferir os benefícios da gratuidade judiciária, solicitando apresentação de documentos para análise da hipossuficiência, e não apreciou o pedido de prazo em dobro.",
+  "pedido": null,
+  "classe": "Usucapião",
+  "assunto": "Usucapião Extraordinária",
+  "magistrado": "Evandro Lambert De Faria",
+  "vara": "2ª Vara de Registros Públicos, Foro Central Cível",
+  "decisao": {
+   "resultado": "favoravel_ao_assistido",
+   "resumo": "O juiz acolheu os embargos de declaração da autora, deferindo os benefícios da gratuidade judiciária e concedendo prazo em dobro aos advogados que a assistem, reconhecendo que a instituição de prática jurídica atua em caráter suplementar à Defensoria Pública e que a autora foi submetida a avaliação socioeconômica rigorosa.",
+   "fundamentos": [
+    "Art. 1.022, CPC - embargos de declaração para integrar omissão, esclarecer contradição ou obscuridade",
+    "Art. 186, § 3º, CPC - aplicação de prazo em dobro para escritório de prática jurídica que atua em colaboração com a Defensoria Pública",
+    "Reconhecimento de que o Departamento Jurídico XI de Agosto atua no atendimento da população carente com avaliação socioeconômica rigorosa"
+   ]
+  },
+  "documentos_relevantes": [
+   "Sentença de fls. 48-55 que deixou de deferir gratuidade judiciária",
+   "Embargos de declaração opostos pela autora",
+   "Documentação de assistência jurídica pelo Departamento Jurídico XI de Agosto"
+  ],
+  "pontos_de_atencao": [
+   "Instituições de prática jurídica que atendem população carente têm presunção de hipossuficiência sem necessidade de comprovação adicional",
+   "Embargos de declaração são adequados para corrigir omissões do juiz quanto à apreciação de pedidos acessórios",
+   "Escritórios de prática jurídica em colaboração com Defensoria Pública fazem jus ao prazo em dobro previsto no art. 186, § 3º, CPC"
+  ],
+  "campos": {},
+  "documentos_apresentados": [],
+  "documentos_solicitados_depois": [],
+  "status": "Sentença publicada",
+  "desfecho": "O juiz acolheu os embargos de declaração da autora, deferindo os benefícios da gratuidade judiciária e concedendo prazo em dobro aos advogados que a assistem, reconhecendo que a instituição de prática jurídica atua em caráter suplementar à Defensoria Pública e que a autora foi submetida a avaliação socioeconômica rigorosa.",
+  "orientacao_aplicada": null,
+  "retornos": null,
+  "parte_contraria": null
+ },
+ {
+  "id": "1027249-68.2021.8.26.0002",
+  "origem": "publico",
+  "fonte_publica": "TJSP – Consulta de Julgados de 1º Grau",
+  "link": "https://esaj.tjsp.jus.br/cjpg/pesquisar.do?dadosConsulta.nuProcesso=1027249-68.2021.8.26.0002",
+  "data": "2024-03-28",
+  "area": "Cível",
+  "tema": "Obrigação de fazer - Aditamento de contrato",
+  "tipo_demanda": "obrigacao_contratual",
+  "polo_assistido": "reu",
+  "titulo": "Ação de obrigação de fazer para aditamento de contrato de compra e venda de imóvel",
+  "fatos": "O assistido e seu irmão adquiriram conjuntamente um terreno na década de 1990, realizando pagamentos em conjunto. Porém, apenas o nome da ré constou no contrato de compromisso de compra e venda, por escolha dela. O autor buscava obrigar a ré a aditar o contrato para incluir seu nome como comprador, alegando que havia contribuído financeiramente. A ré argumentava que o contrato já havia sido integralmente cumprido e que o aditamento era juridicamente impossível.",
+  "pedido": null,
+  "classe": "Procedimento Comum Cível",
+  "assunto": "Defeito, nulidade ou anulação",
+  "magistrado": "Eurico Leonel Peixoto Filho",
+  "vara": "5ª Vara Cível, Foro Regional II - Santo Amaro",
+  "decisao": {
+   "resultado": "parcialmente_procedente",
+   "resumo": "O juiz reconheceu que o assistido contribuiu financeiramente para a aquisição do imóvel e que faz jus a quinhão do bem, condenando a ré a reconhecer a condição de adquirente do assistido. Porém, rejeitou o pedido de aditamento do contrato por ser juridicamente impossível, já que o contrato é ato jurídico perfeito e já foi integralmente cumprido.",
+   "fundamentos": [
+    "Imprescritibilidade da ação de adjudicação compulsória, que visa assegurar o direito de propriedade do promissário-comprador",
+    "Prova testemunhal confirmando que o assistido desembolsou parte do preço do terreno",
+    "Impossibilidade jurídica de aditar contrato que constitui ato jurídico perfeito já integralmente cumprido"
+   ]
+  },
+  "documentos_relevantes": [
+   "Contrato de compromisso de compra e venda de 16 de novembro de 1989",
+   "Recibos de pagamento em nome do marido da ré (fls. 35/39)",
+   "Depoimento pessoal da ré e testemunhas (Maria Senhora, Luciana, Marisa e Silvaneide)"
+  ],
+  "pontos_de_atencao": [
+   "Ações de adjudicação compulsória são imprescritíveis, mesmo que o contrato tenha sido celebrado há décadas",
+   "A contribuição financeira de terceiro para aquisição de imóvel pode gerar direito de propriedade, mesmo sem constar no contrato original",
+   "Aditamento de contrato já cumprido é juridicamente impossível; a solução adequada é a ação de adjudicação compulsória ou usucapião"
+  ],
+  "campos": {},
+  "documentos_apresentados": [],
+  "documentos_solicitados_depois": [],
+  "status": "Sentença publicada",
+  "desfecho": "O juiz reconheceu que o assistido contribuiu financeiramente para a aquisição do imóvel e que faz jus a quinhão do bem, condenando a ré a reconhecer a condição de adquirente do assistido. Porém, rejeitou o pedido de aditamento do contrato por ser juridicamente impossível, já que o contrato é ato jurídico perfeito e já foi integralmente cumprido.",
+  "orientacao_aplicada": null,
+  "retornos": null,
+  "parte_contraria": null
+ },
+ {
+  "id": "1005944-88.2022.8.26.0100",
+  "origem": "publico",
+  "fonte_publica": "TJSP – Consulta de Julgados de 1º Grau",
+  "link": "https://esaj.tjsp.jus.br/cjpg/pesquisar.do?dadosConsulta.nuProcesso=1005944-88.2022.8.26.0100",
+  "data": "2022-02-23",
+  "area": "Cível",
+  "tema": "Nulidade de usucapião extrajudicial",
+  "tipo_demanda": "usucapiao",
+  "polo_assistido": "reu",
+  "titulo": "Pedido de Providências para anulação de usucapião extrajudicial",
+  "fatos": "O assistido, proprietário atual do imóvel, obteve a usucapião extrajudicial do bem com base em contrato particular de 1987 (com firma reconhecida), ata notarial de 2021 comprovando posse há mais de cinco anos, e documentação complementar. O requerente (filho do alienante original) questiona a validade do contrato e da ata notarial, alegando fraude, e busca anular o registro de usucapião e paralisar obras no terreno.",
+  "pedido": null,
+  "classe": "Pedido de Providências",
+  "assunto": "Liminar",
+  "magistrado": "Luciana Carone Nucci Eugênio Mahuad",
+  "vara": "1ª Vara de Registros Públicos, Foro Central Cível",
+  "decisao": {
+   "resultado": "improcedente",
+   "resumo": "O juiz indeferiu a inicial e extinguiu o feito, reconhecendo que não há invalidade de registro a ser reconhecida na via administrativa (Vara de Registros Públicos), sendo que questões sobre validade de negócios jurídicos devem ser discutidas em ação adequada. A decisão foi desfavorável ao requerente e favorável ao assistido.",
+   "fundamentos": [
+    "Artigo 38 do Código Judiciário do Estado de São Paulo (Decreto-Lei Complementar n. 3/1969): competência das Varas de Registros Públicos limitada a feitos contenciosos ou administrativos relativos aos registros públicos",
+    "Artigo 214 da Lei de Registros Públicos: nulidade reconhecida é a do registro (vício extrínseco), não do título (vício intrínseco)",
+    "Artigo 214, § 3º da Lei de Registros Públicos: bloqueio de matrícula cabível apenas quando provada nulidade de pleno direito do registro e evidência de fraude ou invalidade negocial"
+   ]
+  },
+  "documentos_relevantes": [
+   "Contrato particular de 1987 com firma reconhecida pelo 16º Tabelião de Notas",
+   "Ata notarial de 19 de janeiro de 2021 lavrada por Tabelião de Notas",
+   "Matrícula do imóvel (R.01, Matrícula n. 247.684) com registros de alienação e cessão de direitos",
+   "Certidões negativas e documentação do procedimento extrajudicial de usucapião"
+  ],
+  "pontos_de_atencao": [
+   "Questões sobre validade intrínseca de negócios jurídicos (fraude, invalidade de contrato) não são apreciáveis em Pedido de Providências perante Vara de Registros Públicos; devem ser discutidas em ação adequada",
+   "Documentos formalmente hígidos (contrato com firma reconhecida e ata notarial lavrada por Tabelião) não podem ser desconstituídos na via administrativa sem prova concreta de invalidade do registro em si",
+   "Tutela provisória para bloqueio de matrícula e impedimento de obras não é cabível em Pedido de Providências sem comprovação de nulidade de pleno direito do registro e evidência de fraude"
+  ],
+  "campos": {},
+  "documentos_apresentados": [],
+  "documentos_solicitados_depois": [],
+  "status": "Sentença publicada",
+  "desfecho": "O juiz indeferiu a inicial e extinguiu o feito, reconhecendo que não há invalidade de registro a ser reconhecida na via administrativa (Vara de Registros Públicos), sendo que questões sobre validade de negócios jurídicos devem ser discutidas em ação adequada. A decisão foi desfavorável ao requerente e favorável ao assistido.",
+  "orientacao_aplicada": null,
+  "retornos": null,
+  "parte_contraria": null
+ },
+ {
+  "id": "1023449-97.2019.8.26.0100",
+  "origem": "publico",
+  "fonte_publica": "TJSP – Consulta de Julgados de 1º Grau",
+  "link": "https://esaj.tjsp.jus.br/cjpg/pesquisar.do?dadosConsulta.nuProcesso=1023449-97.2019.8.26.0100",
+  "data": "2019-09-13",
+  "area": "Cível",
+  "tema": "Interdito Proibitório - Posse de Armários",
+  "tipo_demanda": "outro",
+  "polo_assistido": "reu",
+  "titulo": "Interdito Proibitório - Disputa sobre Posse de Armários em Instituição Pública",
+  "fatos": "O assistido, Centro Acadêmico, havia instalado armários em instituição de ensino pública com autorização, cobrando taxa de utilização. Após má gestão e cessação da cobrança, o autor utilizou graciosamente os armários por aproximadamente 5 anos. O assistido, com nova administração, comunicou a retomada da posse dos armários para redistribuição aos alunos mais humildes.",
+  "pedido": null,
+  "classe": "Interdito Proibitório",
+  "assunto": "Esbulho / Turbação / Ameaça",
+  "magistrado": "Andrea de Abreu",
+  "vara": "10ª Vara Cível, Foro Central Cível",
+  "decisao": {
+   "resultado": "improcedente",
+   "resumo": "O juiz julgou improcedente a ação, reconhecendo que o uso dos armários pelo autor era meramente temporário e gratuito, não caracterizando posse apta a gerar direitos de propriedade ou usucapião. A decisão foi favorável ao assistido (Centro Acadêmico XI de Agosto).",
+   "fundamentos": [
+    "Artigo 487, I do CPC - julgamento de improcedência",
+    "Princípio de que bem móvel instalado em prédio público não pode ser objeto de usucapião",
+    "Caracterização de uso temporário e gratuito, não constituindo posse com animus domini"
+   ]
+  },
+  "documentos_relevantes": [
+   "Documentos juntados pelo autor (não especificados na sentença)",
+   "Fato de que os armários foram instalados com permissão da instituição pública",
+   "Comunicação da nova administração sobre retomada da posse",
+   "Histórico de cobrança de taxa (R$ 50,00) e posterior cessação"
+  ],
+  "pontos_de_atencao": [
+   "Uso gratuito e temporário de bem em instituição pública não gera direito de propriedade ou usucapião",
+   "Má administração anterior não confere direitos perpétuos ao usuário",
+   "Bens móveis em imóvel público não são passíveis de usucapião - verificar fundamentação legal específica",
+   "Redistribuição de recursos públicos para fins sociais (alunos humildes) pode ser argumento de interesse público relevante"
+  ],
+  "campos": {},
+  "documentos_apresentados": [],
+  "documentos_solicitados_depois": [],
+  "status": "Sentença publicada",
+  "desfecho": "O juiz julgou improcedente a ação, reconhecendo que o uso dos armários pelo autor era meramente temporário e gratuito, não caracterizando posse apta a gerar direitos de propriedade ou usucapião. A decisão foi favorável ao assistido (Centro Acadêmico XI de Agosto).",
+  "orientacao_aplicada": null,
+  "retornos": null,
+  "parte_contraria": null
+ },
+ {
+  "id": "1007170-18.2014.8.26.0001",
+  "origem": "publico",
+  "fonte_publica": "TJSP – Consulta de Julgados de 1º Grau",
+  "link": "https://esaj.tjsp.jus.br/cjpg/pesquisar.do?dadosConsulta.nuProcesso=1007170-18.2014.8.26.0001",
+  "data": "2014-09-10",
+  "area": "Cível",
+  "tema": "Reintegração de Posse - Inépcia",
+  "tipo_demanda": "outro",
+  "polo_assistido": "reu",
+  "titulo": "Reintegração de Posse - Extinção por Inépcia da Inicial",
+  "fatos": "Os autores, proprietários registrados de imóvel localizado em São Paulo, ajuizaram ação de reintegração de posse contra ocupantes desconhecidos que habitavam o terreno há aproximadamente 60 anos. Os réus, identificados durante o processo, alegaram posse mansa e pacífica, com ânimo de domínio, há mais de meio século, construindo suas casas e ali residindo com suas famílias.",
+  "pedido": null,
+  "classe": "Reintegração / Manutenção de Posse",
+  "assunto": "Esbulho / Turbação / Ameaça",
+  "magistrado": "Fernanda de Carvalho Queiroz",
+  "vara": "4ª Vara Cível, Foro Regional I - Santana",
+  "decisao": {
+   "resultado": "improcedente",
+   "resumo": "O juiz acolheu as preliminares de inépcia da petição inicial e falta de interesse de agir, extinguindo o processo sem julgamento do mérito. A sentença reconheceu que os autores não descreveram adequadamente a posse indireta nem o esbulho, utilizando via processual inadequada (reintegração em vez de imissão de posse), desfavorável aos assistidos.",
+   "fundamentos": [
+    "Art. 330, I do CPC - julgamento antecipado da lide",
+    "Art. 927 do CPC - requisitos mínimos da petição inicial",
+    "Inépcia da inicial por falta de descrição da posse e do esbulho",
+    "Inadequação da via processual - ação de reintegração não se presta a quem busca posse com fulcro no domínio"
+   ]
+  },
+  "documentos_relevantes": [
+   "Matrícula nº 120.271 do 15º CRI comprovando propriedade",
+   "Documentos juntados com a inicial",
+   "Contestação dos réus com alegação de usucapião"
+  ],
+  "pontos_de_atencao": [
+   "Ações possessórias exigem descrição clara da posse e do esbulho - falta de detalhamento leva à inépcia",
+   "Diferenciação entre ius possessionis e ius possidendi: proprietário que nunca exerceu posse deve usar imissão de posse, não reintegração",
+   "Posse mansa e pacífica por mais de 60 anos pode fundamentar usucapião extraordinária - questão não foi julgada por vício processual"
+  ],
+  "campos": {},
+  "documentos_apresentados": [],
+  "documentos_solicitados_depois": [],
+  "status": "Sentença publicada",
+  "desfecho": "O juiz acolheu as preliminares de inépcia da petição inicial e falta de interesse de agir, extinguindo o processo sem julgamento do mérito. A sentença reconheceu que os autores não descreveram adequadamente a posse indireta nem o esbulho, utilizando via processual inadequada (reintegração em vez de imissão de posse), desfavorável aos assistidos.",
+  "orientacao_aplicada": null,
+  "retornos": null,
+  "parte_contraria": null
+ },
+ {
+  "id": "0115839-17.2007.8.26.0006",
+  "origem": "publico",
+  "fonte_publica": "TJSP – Consulta de Julgados de 1º Grau",
+  "link": "https://esaj.tjsp.jus.br/cjpg/pesquisar.do?dadosConsulta.nuProcesso=0115839-17.2007.8.26.0006",
+  "data": "2012-06-28",
+  "area": "Cível",
+  "tema": "Reintegração de posse com esbulho possessório",
+  "tipo_demanda": "outro",
+  "polo_assistido": "reu",
+  "titulo": "Reintegração de posse por esbulho com colocação de cerca",
+  "fatos": "A autora alegava ser possuidora de imóvel na Rua 5 de Maio e afirmava que havia cedido aos requeridos apenas 250 metros quadrados (10m de frente por 5m de fundos) para moradia. Os requeridos, que haviam proposto ação de usucapião constitucional sobre essa área cedida, posteriormente cercaram área adicional nos fundos do terreno (também de 250 metros quadrados), invadindo posse que a autora alegava manter. O esbulho teria ocorrido em outubro de 2007.",
+  "pedido": null,
+  "classe": "Reintegração / Manutenção de Posse",
+  "assunto": "Posse",
+  "magistrado": "Cristina Aparecida Faceira Medina Mogioni",
+  "vara": "3ª Vara Cível, Foro Regional VI - Penha de França",
+  "decisao": {
+   "resultado": "procedente",
+   "resumo": "O juiz julgou procedente a ação, reintegrando a autora na posse do imóvel e condenando os requeridos a demolir a cerca. A decisão considerou que os requeridos, ao proporem usucapião constitucional de apenas 250 metros quadrados, fizeram prova de que não possuíam área maior, não podendo posteriormente alegar posse de área superior.",
+   "fundamentos": [
+    "Artigo 269, I, do Código de Processo Civil (julgamento de mérito)",
+    "Prova pericial que demonstrou colocação da cerca há aproximadamente 3 anos antes do laudo",
+    "Prova oral das testemunhas confirmando que os fundos pertenciam à autora e que a cerca foi construída pelos requeridos"
+   ]
+  },
+  "documentos_relevantes": [
+   "Laudo pericial (fls. 164/181) com fotografia das partes vizinhas",
+   "Boletim de Ocorrência registrado pela autora sobre o esbulho",
+   "Ação de usucapião constitucional proposta pelos requeridos descrevendo apenas 250 metros quadrados",
+   "Depoimentos das testemunhas Davi Souza da Silva e Laura Amélia Lapo da Rocha"
+  ],
+  "pontos_de_atencao": [
+   "Inconsistência processual: requeridos propuseram usucapião de área menor mas depois alegaram posse de área maior - a propositura da ação de usucapião constitucional constitui prova contra sua própria alegação de posse maior",
+   "Importância da prova pericial e oral para estabelecer data e circunstâncias do esbulho, especialmente quando há conflito sobre fatos possessórios",
+   "Cuidado com orientações jurídicas que incentivem descrição incompleta de posses em ações de usucapião - pode gerar contradições processuais e prejuízos posteriores"
+  ],
+  "campos": {},
+  "documentos_apresentados": [],
+  "documentos_solicitados_depois": [],
+  "status": "Sentença publicada",
+  "desfecho": "O juiz julgou procedente a ação, reintegrando a autora na posse do imóvel e condenando os requeridos a demolir a cerca. A decisão considerou que os requeridos, ao proporem usucapião constitucional de apenas 250 metros quadrados, fizeram prova de que não possuíam área maior, não podendo posteriormente alegar posse de área superior.",
+  "orientacao_aplicada": null,
+  "retornos": null,
+  "parte_contraria": null
+ },
+ {
+  "id": "1000448-53.2025.8.26.0624",
+  "origem": "publico",
+  "fonte_publica": "TJSP – Consulta de Julgados de 1º Grau",
+  "link": "https://esaj.tjsp.jus.br/cjpg/pesquisar.do?dadosConsulta.nuProcesso=1000448-53.2025.8.26.0624",
+  "data": "2025-11-17",
+  "area": "Consumidor",
+  "tema": "Indenização por defeito em reparo de veículo sinistrado",
+  "tipo_demanda": "consumidor_dano_moral",
+  "polo_assistido": "indefinido",
+  "titulo": "Obrigação de fazer e indenização por danos materiais e morais em reparo de veículo sinistrado",
+  "fatos": "O assistido, proprietário de veículo Chevrolet/Ônix 2015, envolveu-se em acidente de trânsito em 08/06/2024 e encaminhou o veículo para oficina autorizada pela seguradora. O veículo permaneceu na oficina de 08/06/2024 até 28/09/2024, quando foi devolvido com alegação de conclusão dos reparos. Após a devolução, o assistido constatou que diversos defeitos persistiam no veículo, particularmente na parte traseira, e solicitou reavaliação pela seguradora, sem obter resposta satisfatória.",
+  "pedido": null,
+  "classe": "Procedimento Comum Cível",
+  "assunto": "Irregularidade no atendimento",
+  "magistrado": "LIGIA CRISTINA BERARDI POSSAS",
+  "vara": "3ª Vara Cível, Foro de Tatuí",
+  "decisao": {
+   "resultado": "parcialmente_procedente",
+   "resumo": "O juiz reconheceu que a seguradora autorizou reparos apenas na parte dianteira do veículo, negando cobertura para danos na parte traseira por ausência de nexo causal com o acidente. A perícia constatou defeitos decorrentes da prestação de serviços pela oficina. A decisão foi parcialmente favorável ao assistido, condenando a seguradora a obrigações específicas, mas rejeitando parte dos pedidos de indenização moral.",
+   "fundamentos": [
+    "Laudo pericial (fls. 314/366) que constatou defeitos decorrentes da prestação de serviços pela oficina autorizada",
+    "Boletim de ocorrência nº 202406080415584 e laudo de vistoria da seguradora",
+    "Código de Defesa do Consumidor - responsabilidade pela qualidade dos serviços prestados"
+   ]
+  },
+  "documentos_relevantes": [
+   "Laudo pericial com esclarecimentos (fls. 314/366 e 378)",
+   "Boletim de ocorrência nº 202406080415584",
+   "Laudo de vistoria da seguradora",
+   "Documentos juntados pela autora (fls. 13/43)"
+  ],
+  "pontos_de_atencao": [
+   "Verificar se a seguradora autorizou reparos apenas parciais e se houve comunicação clara sobre limitações de cobertura",
+   "Analisar se a oficina autorizada realizou serviços com defeitos e se há responsabilidade solidária da seguradora",
+   "Avaliar se o lapso temporal entre o acidente e a devolução do veículo (112 dias) caracteriza dano moral indenizável"
+  ],
+  "campos": {},
+  "documentos_apresentados": [],
+  "documentos_solicitados_depois": [],
+  "status": "Sentença publicada",
+  "desfecho": "O juiz reconheceu que a seguradora autorizou reparos apenas na parte dianteira do veículo, negando cobertura para danos na parte traseira por ausência de nexo causal com o acidente. A perícia constatou defeitos decorrentes da prestação de serviços pela oficina. A decisão foi parcialmente favorável ao assistido, condenando a seguradora a obrigações específicas, mas rejeitando parte dos pedidos de indenização moral.",
+  "orientacao_aplicada": null,
+  "retornos": null,
+  "parte_contraria": null
+ },
+ {
+  "id": "1003099-92.2024.8.26.0624",
+  "origem": "publico",
+  "fonte_publica": "TJSP – Consulta de Julgados de 1º Grau",
+  "link": "https://esaj.tjsp.jus.br/cjpg/pesquisar.do?dadosConsulta.nuProcesso=1003099-92.2024.8.26.0624",
+  "data": "2025-05-19",
+  "area": "Fazenda Pública",
+  "tema": "Indenização por dano moral - acidente com veículo público",
+  "tipo_demanda": "fazenda_publica",
+  "polo_assistido": "autor",
+  "titulo": "Indenização por dano moral decorrente de acidente com caminhão do Corpo de Bombeiros",
+  "fatos": "O assistido trabalhava em loja localizada em via pública durante festividades de fim de ano. Um caminhão do Corpo de Bombeiros, ao passar pelo local, enroscou em fios de internet que estavam baixos (danificados previamente por caminhão de coleta de lixo), derrubando a fachada/placa da loja sobre pessoas na calçada, causando ferimentos e escoriações no assistido, que necessitou afastamento de suas atividades e sofreu trauma psicológico.",
+  "pedido": null,
+  "classe": "Procedimento Comum Cível",
+  "assunto": "Indenização por Dano Moral",
+  "magistrado": "LIGIA CRISTINA BERARDI POSSAS",
+  "vara": "3ª Vara Cível, Foro de Tatuí",
+  "decisao": {
+   "resultado": "parcialmente_procedente",
+   "resumo": "O juiz acolheu a ilegitimidade passiva do Município de Tatuí, extinguindo o processo sem resolução do mérito quanto a este. Quanto à Fazenda Pública do Estado de São Paulo, reconheceu a responsabilidade civil administrativa do Estado pela conduta imperita do condutor do caminhão de bombeiros, configurando-se os três requisitos: dano moral e material, ação da Administração Pública e nexo causal. A decisão foi favorável ao assistido.",
+   "fundamentos": [
+    "Artigo 37, §6º da Constituição Federal (responsabilidade civil da Administração Pública)",
+    "Artigo 186 do Código Civil (nexo de imputação subjetivo)",
+    "Boletim de ocorrência nº 202312200416566 e vídeo do acidente demonstrando a conduta imperita do agente público",
+    "Teoria do Risco Administrativo aplicável a danos causados por agente público no exercício de função estatal"
+   ]
+  },
+  "documentos_relevantes": [
+   "Boletim de ocorrência nº 202312200416566",
+   "Vídeo do acidente (link em fls. 2)",
+   "Fotografias do local e dinâmica do acidente",
+   "Documentos de comprovação de ferimentos e afastamento de atividades"
+  ],
+  "pontos_de_atencao": [
+   "Ilegitimidade passiva do Município quando o dano é causado por órgão estadual (Corpo de Bombeiros vinculado à Secretaria de Segurança Pública)",
+   "Importância de prova visual (vídeo) para demonstração clara do nexo causal e conduta imperita do agente público",
+   "Responsabilidade objetiva do Estado por danos causados por agente público em exercício de função, independentemente de culpa comprovada, quando há nexo causal direto"
+  ],
+  "campos": {},
+  "documentos_apresentados": [],
+  "documentos_solicitados_depois": [],
+  "status": "Sentença publicada",
+  "desfecho": "O juiz acolheu a ilegitimidade passiva do Município de Tatuí, extinguindo o processo sem resolução do mérito quanto a este. Quanto à Fazenda Pública do Estado de São Paulo, reconheceu a responsabilidade civil administrativa do Estado pela conduta imperita do condutor do caminhão de bombeiros, configurando-se os três requisitos: dano moral e material, ação da Administração Pública e nexo causal. A decisão foi favorável ao assistido.",
+  "orientacao_aplicada": null,
+  "retornos": null,
+  "parte_contraria": null
+ },
+ {
+  "id": "1048662-24.2023.8.26.0114",
+  "origem": "publico",
+  "fonte_publica": "TJSP – Consulta de Julgados de 1º Grau",
+  "link": "https://esaj.tjsp.jus.br/cjpg/pesquisar.do?dadosConsulta.nuProcesso=1048662-24.2023.8.26.0114",
+  "data": "2024-05-15",
+  "area": "Consumidor",
+  "tema": "Fraude bancária e responsabilidade civil",
+  "tipo_demanda": "bancario",
+  "polo_assistido": "autor",
+  "titulo": "Ação de indenização por fraude bancária após furto de cartão",
+  "fatos": "O assistido foi vítima de furto em ônibus na cidade de Campinas/SP em 07/02/2023, tendo sido subtraídos sua aposentadoria e seu cartão de crédito. Terceiro utilizou o cartão para realizar saques e contratou empréstimo consignado em nome do assistido, se passando por ele. O assistido comunicou o banco sobre o furto aproximadamente 3 horas após o ocorrido, solicitando o bloqueio do cartão.",
+  "pedido": null,
+  "classe": "Procedimento Comum Cível",
+  "assunto": "DIREITO PROCESSUAL CIVIL E DO TRABALHO",
+  "magistrado": "RICARDO BAREA BORGES",
+  "vara": "3ª Vara Cível, Foro de Campinas",
+  "decisao": {
+   "resultado": "improcedente",
+   "resumo": "O juiz julgou improcedente a ação, entendendo que as movimentações bancárias contestadas foram realizadas mediante operação com cartão magnético e digitação de senha pessoal e intransferível, de conhecimento exclusivo do titular, caracterizando culpa exclusiva do consumidor. Embora tenha reconhecido a responsabilidade objetiva das instituições bancárias em relações de consumo, aplicou a causa excludente de responsabilidade prevista no CDC.",
+   "fundamentos": [
+    "Artigo 8º do Código de Defesa do Consumidor - segurança no fornecimento de serviços",
+    "Artigos 12, §3º, III e 14, §3º, II do CDC - causas excludentes de responsabilidade (culpa exclusiva do consumidor)",
+    "Súmula 297 do STJ - aplicabilidade do CDC às instituições financeiras"
+   ]
+  },
+  "documentos_relevantes": [
+   "Boletim de ocorrência do furto (fls. 24/25)",
+   "Comunicação ao banco para bloqueio do cartão (fls. 33/34)",
+   "Cédula de Crédito Bancário nº 000806081666 de R$ 16.000,00 em 76 parcelas",
+   "Documentos juntados pela instituição financeira (fls. 91/158)"
+  ],
+  "pontos_de_atencao": [
+   "Em casos de fraude bancária, a comunicação rápida ao banco não afasta a responsabilidade se as operações exigiram senha pessoal e intransferível do titular",
+   "A responsabilidade objetiva do banco em relações de consumo pode ser afastada pela culpa exclusiva do consumidor na guarda de dados sensíveis como senha",
+   "Operações de TED e empréstimos consignados que exigem autenticação eletrônica podem caracterizar culpa do consumidor se a senha foi comprometida por negligência do titular"
+  ],
+  "campos": {},
+  "documentos_apresentados": [],
+  "documentos_solicitados_depois": [],
+  "status": "Sentença publicada",
+  "desfecho": "O juiz julgou improcedente a ação, entendendo que as movimentações bancárias contestadas foram realizadas mediante operação com cartão magnético e digitação de senha pessoal e intransferível, de conhecimento exclusivo do titular, caracterizando culpa exclusiva do consumidor. Embora tenha reconhecido a responsabilidade objetiva das instituições bancárias em relações de consumo, aplicou a causa excludente de responsabilidade prevista no CDC.",
+  "orientacao_aplicada": null,
+  "retornos": null,
+  "parte_contraria": null
+ },
+ {
+  "id": "1001621-17.2020.8.26.0001",
+  "origem": "publico",
+  "fonte_publica": "TJSP – Consulta de Julgados de 1º Grau",
+  "link": "https://esaj.tjsp.jus.br/cjpg/pesquisar.do?dadosConsulta.nuProcesso=1001621-17.2020.8.26.0001",
+  "data": "2023-12-01",
+  "area": "Consumidor",
+  "tema": "Nulidade de empréstimo consignado por incapacidade",
+  "tipo_demanda": "consumidor_dano_moral",
+  "polo_assistido": "autor",
+  "titulo": "Ação anulatória de empréstimo consignado por incapacidade do contratante",
+  "fatos": "O assistido, analfabeto e portador de demência atestada em dezembro de 2018, celebrou quatro contratos de empréstimo consignado em janeiro de 2015 e fevereiro de 2016, assinados a rogo por terceiros, totalizando R$ 13.123,59. Os descontos foram realizados na folha de aposentadoria, e o nome do assistido foi incluído em órgão de proteção ao crédito após suspensão de pagamento pelo INSS.",
+  "pedido": null,
+  "classe": "Procedimento Comum Cível",
+  "assunto": "Empréstimo consignado",
+  "magistrado": "Fernanda Rossanez Vaz da Silva",
+  "vara": "1ª Vara Cível, Foro Regional I - Santana",
+  "decisao": {
+   "resultado": "improcedente",
+   "resumo": "O juízo julgou improcedente a ação, entendendo que não houve comprovação de que o assistido não recebeu os valores contratados em sua conta corrente, e que a incapacidade não foi demonstrada como existente no momento da contratação, sendo a sentença de interdição posterior aos contratos.",
+   "fundamentos": [
+    "Código de Defesa do Consumidor (artigos 2º e 3º da Lei nº 8.078/90) - aplicabilidade ao caso",
+    "Necessidade de comprovação de incapacidade no momento da contratação, não sendo suficiente diagnóstico posterior",
+    "Ônus da prova sobre o autor quanto ao não recebimento dos valores e à incapacidade contemporânea aos contratos"
+   ]
+  },
+  "documentos_relevantes": [
+   "Extratos bancários da Caixa Econômica Federal (fls. 411/412) que comprovaram recebimento dos valores",
+   "Laudo de demência de dezembro de 2018",
+   "Sentença de interdição de 23/05/2019",
+   "Contratos de empréstimo consignado (cédulas de crédito bancário)"
+  ],
+  "pontos_de_atencao": [
+   "Em casos de incapacidade superveniente, é fundamental comprovar que a incapacidade existia no momento da contratação, não sendo suficiente diagnóstico posterior",
+   "A comprovação de recebimento dos valores em conta corrente do contratante é elemento crucial para afastar pretensão de nulidade",
+   "Documentação bancária obtida via ofício ao banco (Bacenjud) pode ser decisiva para esclarecer fatos controvertidos sobre transferência de valores"
+  ],
+  "campos": {},
+  "documentos_apresentados": [],
+  "documentos_solicitados_depois": [],
+  "status": "Sentença publicada",
+  "desfecho": "O juízo julgou improcedente a ação, entendendo que não houve comprovação de que o assistido não recebeu os valores contratados em sua conta corrente, e que a incapacidade não foi demonstrada como existente no momento da contratação, sendo a sentença de interdição posterior aos contratos.",
+  "orientacao_aplicada": null,
+  "retornos": null,
+  "parte_contraria": null
+ },
+ {
+  "id": "1014905-60.2018.8.26.0002",
+  "origem": "publico",
+  "fonte_publica": "TJSP – Consulta de Julgados de 1º Grau",
+  "link": "https://esaj.tjsp.jus.br/cjpg/pesquisar.do?dadosConsulta.nuProcesso=1014905-60.2018.8.26.0002",
+  "data": "2022-06-24",
+  "area": "Consumidor",
+  "tema": "Vício de qualidade em venda de veículo",
+  "tipo_demanda": "consumidor_dano_moral",
+  "polo_assistido": "autor",
+  "titulo": "Indenização por entrega de veículo com especificação diversa da contratada",
+  "fatos": "O assistido celebrou contrato para aquisição de veículo RENAULT/[parte]-FLEX 1.6 16V pelo valor de R$ 26.900,00. Contudo, na retirada do veículo, constatou que recebeu bem diverso: RENAULT/[parte]-FLEX 1.0 16V. Embora tenha sido assinada declaração de troca, esta nunca foi efetivada. Segundo tabela FIPE, o veículo entregue possuía valor de R$ 24.655,00, enquanto o contratado tinha preço de mercado de R$ 26.548,00, gerando diferença de R$ 1.893,00.",
+  "pedido": null,
+  "classe": "Procedimento Comum Cível",
+  "assunto": "Indenização por Dano Material",
+  "magistrado": "Renato Siqueira De Pretto",
+  "vara": "10ª Vara Cível, Foro Regional II - Santo Amaro",
+  "decisao": {
+   "resultado": "parcialmente_procedente",
+   "resumo": "O juiz reconheceu o vício de qualidade na entrega do veículo e condenou os réus ao pagamento de R$ 1.893,00 (diferença de preço), com correção monetária e juros de mora, rejeitando os pedidos de dano moral e indenização por honorários advocatícios. A decisão foi favorável ao assistido quanto ao dano material.",
+   "fundamentos": [
+    "Art. 18, § 1º, inciso III, do Código de Defesa do Consumidor - abatimento proporcional do preço em caso de vício de qualidade",
+    "Documentos de fls. 43 comprovando o compromisso da ré em realizar a troca do veículo",
+    "REsp 202.504-SP do STJ - inadimplemento contratual por si só não gera dano moral sem violação a direitos de personalidade"
+   ]
+  },
+  "documentos_relevantes": [
+   "Contrato de aquisição do veículo (fls. 43)",
+   "Declaração de troca assinada pela ré",
+   "Tabela FIPE comprovando diferença de valores entre os veículos",
+   "Documentos de fls. 80/85 comprovando sucessão empresarial"
+  ],
+  "pontos_de_atencao": [
+   "Sucessão empresarial: a nova pessoa jurídica constituída no mesmo endereço, com mesmo objeto social e aproveitando o estabelecimento da devedora, responde pelos débitos da antecessora",
+   "Responsabilidade do sócio: em caso de dissolução da empresa, o sócio responde pelos débitos pendentes conforme art. 110 do CPC",
+   "Dano moral em relação de consumo: simples inadimplemento contratual não gera dano moral; é necessária violação a direitos de personalidade"
+  ],
+  "campos": {},
+  "documentos_apresentados": [],
+  "documentos_solicitados_depois": [],
+  "status": "Sentença publicada",
+  "desfecho": "O juiz reconheceu o vício de qualidade na entrega do veículo e condenou os réus ao pagamento de R$ 1.893,00 (diferença de preço), com correção monetária e juros de mora, rejeitando os pedidos de dano moral e indenização por honorários advocatícios. A decisão foi favorável ao assistido quanto ao dano material.",
+  "orientacao_aplicada": null,
+  "retornos": null,
+  "parte_contraria": null
+ },
+ {
+  "id": "1012525-43.2018.8.26.0009",
+  "origem": "publico",
+  "fonte_publica": "TJSP – Consulta de Julgados de 1º Grau",
+  "link": "https://esaj.tjsp.jus.br/cjpg/pesquisar.do?dadosConsulta.nuProcesso=1012525-43.2018.8.26.0009",
+  "data": "2021-08-10",
+  "area": "Cível",
+  "tema": "Responsabilidade civil de advogado",
+  "tipo_demanda": "obrigacao_contratual",
+  "polo_assistido": "autor",
+  "titulo": "Indenização por dano moral e material contra advogado por atraso na propositura de ação",
+  "fatos": "O assistido contratou advogado em 17/11/2014 para representá-lo em ação de reparação de danos por vício redibitório em veículo, mediante pagamento de R$ 810,00. O advogado apresentou cópia da petição inicial e dava respostas vagas sobre o andamento, mas a ação foi proposta apenas em 23/11/2017, três anos após a contratação. O feito foi julgado improcedente por prescrição, impedindo apreciação do mérito pelo Judiciário.",
+  "pedido": "Condenação do réu ao pagamento de indenização por dano moral de R$ 10.000,00, dano material de R$ 37.437,81 (perda de uma chance) e R$ 810,00 (honorários advocatícios)",
+  "classe": "Procedimento Comum Cível",
+  "assunto": "Indenização por Dano Moral",
+  "magistrado": "Claudia Ribeiro",
+  "vara": "4ª Vara Cível, Foro Regional IX - Vila Prudente",
+  "decisao": {
+   "resultado": "parcialmente_procedente",
+   "resumo": "O juiz condenou o advogado ao pagamento de indenização por dano moral de R$ 5.000,00 e dano material de R$ 810,00 (valor dos honorários), reconhecendo a responsabilidade pela demora injustificada na propositura da ação e aplicação da teoria da perda de uma chance. Rejeitou a pretensão de indenização pelo valor do veículo (R$ 37.437,81) por ter o assistido recebido indenização integral da seguradora.",
+   "fundamentos": [
+    "Artigo 373, inciso II do CPC: ônus do réu de demonstrar fatos extintivos, modificativos e impeditivos do direito do autor",
+    "Teoria da perda de uma chance: aplicável quando a conduta do advogado impede apreciação do mérito pelo Judiciário",
+    "Responsabilidade civil do advogado: obrigação de diligência profissional e cumprimento de prazos, independentemente de ser obrigação de meio"
+   ]
+  },
+  "documentos_relevantes": [
+   "Contrato de prestação de serviços advocatícios de 17/11/2014",
+   "Procuração outorgada ao réu de 17/11/2014",
+   "Correio eletrônico de 19/01/2015 confirmando interesse do assistido no ajuizamento da ação",
+   "Sentença de improcedência da ação original por prescrição (processo nº 1012007-87.2017.8.26.0009)"
+  ],
+  "pontos_de_atencao": [
+   "Advogado que não cumpre prazos e adia injustificadamente o ajuizamento de ação pode ser responsabilizado por dano moral e material, mesmo que a obrigação seja de meio",
+   "Teoria da perda de uma chance é aplicável quando a negligência profissional impede que o cliente tenha sua causa apreciada pelo Judiciário",
+   "Ônus probatório: cabe ao advogado comprovar as alegações de culpa do cliente (atraso na entrega de documentos, pedido para aguardar indenização securitária), não ao cliente comprovar a diligência"
+  ],
+  "campos": {},
+  "documentos_apresentados": [],
+  "documentos_solicitados_depois": [],
+  "status": "Sentença publicada",
+  "desfecho": "O juiz condenou o advogado ao pagamento de indenização por dano moral de R$ 5.000,00 e dano material de R$ 810,00 (valor dos honorários), reconhecendo a responsabilidade pela demora injustificada na propositura da ação e aplicação da teoria da perda de uma chance. Rejeitou a pretensão de indenização pelo valor do veículo (R$ 37.437,81) por ter o assistido recebido indenização integral da seguradora.",
+  "orientacao_aplicada": null,
+  "retornos": null,
+  "parte_contraria": null
+ },
+ {
+  "id": "1010078-75.2020.8.26.0506",
+  "origem": "publico",
+  "fonte_publica": "TJSP – Consulta de Julgados de 1º Grau",
+  "link": "https://esaj.tjsp.jus.br/cjpg/pesquisar.do?dadosConsulta.nuProcesso=1010078-75.2020.8.26.0506",
+  "data": "2021-07-12",
+  "area": "Consumidor",
+  "tema": "Rescisão de contrato de venda de veículo usado",
+  "tipo_demanda": "consumidor_dano_moral",
+  "polo_assistido": "autor",
+  "titulo": "Rescisão de contrato e devolução de valores em venda de veículo usado",
+  "fatos": "O assistido adquiriu um automóvel usado junto à ré em fevereiro de 2019. Em abril de 2019, o veículo apresentou problemas mecânicos. O assistido procurou a ré para reparos, mas alega que a empresa negou os devidos reparos. O assistido levou o veículo a mecânico recomendado pela ré e posteriormente a outro de sua confiança para sanar o problema. Posteriormente, o assistido suspendeu o pagamento das parcelas do financiamento.",
+  "pedido": "a) rescisão do contrato com devolução de R$9.198,00; b) indenização por danos materiais de R$6.447,51; c) indenização por danos morais; d) benefícios da justiça gratuita; e) exclusão do nome junto aos órgãos de proteção do crédito",
+  "classe": "Procedimento Comum Cível",
+  "assunto": "Rescisão do contrato e devolução do dinheiro",
+  "magistrado": "Alex Ricardo dos Santos Tavares",
+  "vara": "9ª Vara Cível, Foro de Ribeirão Preto",
+  "decisao": {
+   "resultado": "improcedente",
+   "resumo": "O juiz julgou improcedente o pedido de rescisão do contrato, devolução de valores e indenização por danos materiais e morais. A decisão fundamentou-se na ausência de comprovação de reclamação tempestiva durante o período de garantia (90 dias), considerando que o direito de reclamar pelos vícios expirou em 12.08.2019, e não houve documentação de que o assistido comunicou formalmente o problema à ré dentro desse prazo.",
+   "fundamentos": [
+    "Art. 26 da Lei 8.078/90 (CDC) - prazo de reclamação de vícios em produtos",
+    "Art. 27 do CDC - prazo prescricional de 5 anos para ação de reparação de danos",
+    "Art. 434 do CPC - ônus da prova incumbe à parte instruir petição inicial ou contestação com documentos que provem suas alegações",
+    "Cláusula quarta do contrato de compra e venda - garantia convencional de 90 dias"
+   ]
+  },
+  "documentos_relevantes": [
+   "Contrato de compra e venda de veículo usado (fls. 76/78)",
+   "Cláusula contratual de garantia de 90 dias",
+   "Ausência de comprovação de reclamação formal à ré (prints de mensagens, e-mails ou requerimento)",
+   "Confissão do assistido sobre suspensão de pagamento desde abril de 2019"
+  ],
+  "pontos_de_atencao": [
+   "Consumidor deve comprovar reclamação tempestiva durante período de garantia - não basta alegar verbalmente; documentação é essencial (e-mails, mensagens, requerimentos)",
+   "Prazo para reclamar vícios em produto começa a contar do término da garantia convencional (90 dias), não da descoberta do defeito - neste caso, prazo expirou em 12.08.2019",
+   "Ônus da prova de comunicação do vício incumbe ao consumidor, não ao fornecedor - não cabe prova negativa da empresa ré",
+   "Inadimplemento do consumidor (suspensão de pagamento) não invalida a cobrança pela ré, que permanece dentro da legalidade"
+  ],
+  "campos": {},
+  "documentos_apresentados": [],
+  "documentos_solicitados_depois": [],
+  "status": "Sentença publicada",
+  "desfecho": "O juiz julgou improcedente o pedido de rescisão do contrato, devolução de valores e indenização por danos materiais e morais. A decisão fundamentou-se na ausência de comprovação de reclamação tempestiva durante o período de garantia (90 dias), considerando que o direito de reclamar pelos vícios expirou em 12.08.2019, e não houve documentação de que o assistido comunicou formalmente o problema à ré dentro desse prazo.",
+  "orientacao_aplicada": null,
+  "retornos": null,
+  "parte_contraria": null
+ },
+ {
+  "id": "1102093-54.2019.8.26.0100",
+  "origem": "publico",
+  "fonte_publica": "TJSP – Consulta de Julgados de 1º Grau",
+  "link": "https://esaj.tjsp.jus.br/cjpg/pesquisar.do?dadosConsulta.nuProcesso=1102093-54.2019.8.26.0100",
+  "data": "2020-12-02",
+  "area": "Cível",
+  "tema": "Cobrança de compra e venda",
+  "tipo_demanda": "obrigacao_contratual",
+  "polo_assistido": "autor",
+  "titulo": "Cobrança de adiantamento por não entrega de agasalhos",
+  "fatos": "O assistido contratou a ré para confecção de 212 peças de agasalhos pelo valor de R$ 20.140,00, destinados à revenda. Transferiu R$ 10.070,00 (metade do valor) para a conta da ré, mas esta não procedeu com a entrega dos produtos. Mesmo após comunicação de resolução do contrato, a ré não devolveu os valores pagos. O assistido deixou de lucrar R$ 630,00 com a revenda de 18 agasalhos.",
+  "pedido": null,
+  "classe": "Procedimento Comum Cível",
+  "assunto": "Compra e Venda",
+  "magistrado": "MARCIA CARDOSO",
+  "vara": "5ª Vara Cível, Foro Regional VIII - Tatuapé",
+  "decisao": {
+   "resultado": "procedente",
+   "resumo": "O juiz condenou a ré à restituição de R$ 10.070,00 com correção monetária e juros, além de R$ 630,00 por lucros cessantes, reconhecendo o inadimplemento contratual e rejeitando as preliminares de falta de veracidade documental e decadência. A decisão foi favorável ao assistido.",
+   "fundamentos": [
+    "Art. 475 do Código Civil - resolução do contrato por inadimplemento com direito a indenização por perdas e danos",
+    "Art. 373, II do CPC - ônus da ré de provar fato impeditivo, extintivo ou modificativo do direito, não cumprido ao deixar de comprovar entrega ou devolução",
+    "Documentação comprobatória: orçamento nº 100183, comprovantes de transferências bancárias e diálogos via WhatsApp demonstrando a contratação e falta de cumprimento"
+   ]
+  },
+  "documentos_relevantes": [
+   "Orçamento nº 100183 fornecido pela ré",
+   "Comprovantes de transferências bancárias (R$ 10.070,00)",
+   "Diálogos via WhatsApp com responsável da empresa ré",
+   "Pedidos de compra dos agasalhos"
+  ],
+  "pontos_de_atencao": [
+   "Confissão implícita da ré ao alegar 'aguardar novo pedido para aproveitamento do crédito' reconhece o recebimento dos valores sem devolução",
+   "Rejeição da alegação de decadência do CDC por não se tratar de vício de produto e a autora não ser consumidora final (revenda)",
+   "Importância da documentação de comunicação (WhatsApp) e comprovantes bancários para demonstrar contratação e inadimplemento, mesmo sem contrato formal escrito"
+  ],
+  "campos": {},
+  "documentos_apresentados": [],
+  "documentos_solicitados_depois": [],
+  "status": "Sentença publicada",
+  "desfecho": "O juiz condenou a ré à restituição de R$ 10.070,00 com correção monetária e juros, além de R$ 630,00 por lucros cessantes, reconhecendo o inadimplemento contratual e rejeitando as preliminares de falta de veracidade documental e decadência. A decisão foi favorável ao assistido.",
+  "orientacao_aplicada": null,
+  "retornos": null,
+  "parte_contraria": null
+ },
+ {
+  "id": "1015815-10.2020.8.26.0005",
+  "origem": "publico",
+  "fonte_publica": "TJSP – Consulta de Julgados de 1º Grau",
+  "link": "https://esaj.tjsp.jus.br/cjpg/pesquisar.do?dadosConsulta.nuProcesso=1015815-10.2020.8.26.0005",
+  "data": "2020-11-10",
+  "area": "Consumidor",
+  "tema": "Rescisão de contrato e devolução de dinheiro",
+  "tipo_demanda": "consumidor_dano_moral",
+  "polo_assistido": "autor",
+  "titulo": "Rescisão de contrato de compra de refrigerador e devolução de valores",
+  "fatos": "A assistida adquiriu um refrigerador por R$ 899,90 através de propaganda televisiva de empresa denominada 123 Importados, cujo sócio é o réu. O pagamento foi realizado via boleto bancário emitido pelo Banco Itaú, com beneficiária a empresa U4CRYPTO. Semanas após a compra, a assistida tomou conhecimento de que a empresa 123 Importados é fraudulenta e objeto de investigação policial, não tendo recebido o produto.",
+  "pedido": null,
+  "classe": "Procedimento Comum Cível",
+  "assunto": "Rescisão do contrato e devolução do dinheiro",
+  "magistrado": "PATRICIA PERSICANO PIRES",
+  "vara": "3ª Vara Cível, Foro Regional V - São Miguel Paulista",
+  "decisao": {
+   "resultado": "extinto_sem_merito",
+   "resumo": "O juiz indeferiu a petição inicial quanto ao Banco Itaú, emissoras de televisão (Record, Bandeirantes e Rede TV Interactive) por ilegitimidade passiva, extinguindo o processo sem resolução do mérito contra eles. A ação prosseguirá contra Felipe Inocêncio da Silva, Online Intermediações e Comércio Ltda (123 Importados) e U4CRYPTO Soluções Tecnologias e Financeiras S/A.",
+   "fundamentos": [
+    "Art. 3º da Lei nº 8.078/90 (CDC) - conceito de fornecedor não abrange emissoras de televisão que veiculam propaganda",
+    "Jurisprudência do STJ (REsp. nº 1.157.228/RS) - emissoras de televisão não possuem responsabilidade por 'publicidade de palco'",
+    "Art. 330, II e art. 485, I e VI do CPC - ilegitimidade passiva e extinção do processo sem resolução do mérito"
+   ]
+  },
+  "documentos_relevantes": [
+   "Boleto bancário emitido pelo Banco Itaú",
+   "Propagandas televisivas veiculadas pelas emissoras",
+   "Investigação policial sobre a empresa 123 Importados",
+   "Contrato de compra e venda"
+  ],
+  "pontos_de_atencao": [
+   "Emissoras de televisão não são responsáveis por propaganda veiculada em seus programas - não são fornecedoras do produto",
+   "Instituições financeiras que emitem boleto são meros intermediários e não respondem pela entrega do produto ou fraude do vendedor",
+   "Em casos de compra por internet com suspeita de fraude, identificar corretamente os réus legítimos (vendedor e intermediadora) para prosseguimento da ação"
+  ],
+  "campos": {},
+  "documentos_apresentados": [],
+  "documentos_solicitados_depois": [],
+  "status": "Sentença publicada",
+  "desfecho": "O juiz indeferiu a petição inicial quanto ao Banco Itaú, emissoras de televisão (Record, Bandeirantes e Rede TV Interactive) por ilegitimidade passiva, extinguindo o processo sem resolução do mérito contra eles. A ação prosseguirá contra Felipe Inocêncio da Silva, Online Intermediações e Comércio Ltda (123 Importados) e U4CRYPTO Soluções Tecnologias e Financeiras S/A.",
+  "orientacao_aplicada": null,
+  "retornos": null,
+  "parte_contraria": null
+ },
+ {
+  "id": "1003051-83.2020.8.26.0007",
+  "origem": "publico",
+  "fonte_publica": "TJSP – Consulta de Julgados de 1º Grau",
+  "link": "https://esaj.tjsp.jus.br/cjpg/pesquisar.do?dadosConsulta.nuProcesso=1003051-83.2020.8.26.0007",
+  "data": "2020-08-11",
+  "area": "Consumidor",
+  "tema": "Prescrição de débito de cartão de crédito",
+  "tipo_demanda": "consumidor_dano_moral",
+  "polo_assistido": "reu",
+  "titulo": "Ação declaratória de inexigibilidade de débito prescrito",
+  "fatos": "O assistido ajuizou ação declaratória de inexigibilidade de débito contra empresa de consultoria e fundos de investimento em direitos creditórios, alegando cobrança administrativa de débitos de cartão de crédito vencidos em janeiro de 2012 e novembro de 2011. Os débitos originários foram cedidos por instituições financeiras aos réus, que continuaram cobrando administrativamente.",
+  "pedido": null,
+  "classe": "Procedimento Comum Cível",
+  "assunto": "Prescrição e Decadência",
+  "magistrado": "Carlos Alexandre Böttcher",
+  "vara": "4ª Vara Cível, Foro Regional VII - Itaquera",
+  "decisao": {
+   "resultado": "improcedente",
+   "resumo": "O juiz julgou improcedente o pedido, reconhecendo que embora os débitos estejam prescritos (prazo de 5 anos do CC art. 206, §5º, I), a prescrição atinge apenas a pretensão de cobrança judicial, não o direito subjetivo da dívida, permitindo cobrança administrativa pelas rés.",
+   "fundamentos": [
+    "Artigo 206, §5º, inciso I do Código Civil: prescrição em 5 anos para cobrança de dívida em instrumento particular",
+    "Súmula 323 do STJ: inscrição em cadastro de proteção ao crédito pode ser mantida até 5 anos, independentemente da prescrição da execução",
+    "REsp 1.694.322-SP do STJ: prescrição atinge a pretensão de cobrança, não o direito subjetivo em si"
+   ]
+  },
+  "documentos_relevantes": [
+   "Faturas de cartão de crédito vencidas em maio de 2017 (R$ 1.388,04)",
+   "Notificação do SCPC com débito atualizado de R$ 4.153,02",
+   "Notificação da SERASA com débito de R$ 10.528,26 atualizado até 25/07/2014",
+   "Contratos de cessão de crédito entre instituições financeiras e fundos de investimento"
+  ],
+  "pontos_de_atencao": [
+   "Distinção entre prescrição da pretensão (direito de ação) e prescrição do direito subjetivo (dívida): a prescrição não extingue a obrigação, apenas impede ação judicial",
+   "Cobrança administrativa de débito prescrito é permitida, desde que não haja inscrição em cadastro de inadimplentes após 5 anos do vencimento",
+   "Cedência de crédito não interrompe prescrição se não houver ato inequívoco de reconhecimento do direito pelo devedor"
+  ],
+  "campos": {},
+  "documentos_apresentados": [],
+  "documentos_solicitados_depois": [],
+  "status": "Sentença publicada",
+  "desfecho": "O juiz julgou improcedente o pedido, reconhecendo que embora os débitos estejam prescritos (prazo de 5 anos do CC art. 206, §5º, I), a prescrição atinge apenas a pretensão de cobrança judicial, não o direito subjetivo da dívida, permitindo cobrança administrativa pelas rés.",
+  "orientacao_aplicada": null,
+  "retornos": null,
+  "parte_contraria": null
+ },
+ {
+  "id": "1500384-92.2018.8.26.0571",
+  "origem": "publico",
+  "fonte_publica": "TJSP – Consulta de Julgados de 1º Grau",
+  "link": "https://esaj.tjsp.jus.br/cjpg/pesquisar.do?dadosConsulta.nuProcesso=1500384-92.2018.8.26.0571",
+  "data": "2025-08-08",
+  "area": "Outros",
+  "tema": "Homicídio qualificado por motivo fútil",
+  "tipo_demanda": "outro",
+  "polo_assistido": "indefinido",
+  "titulo": "Homicídio qualificado em acidente de trânsito causado por direção perigosa sob influência de álcool",
+  "fatos": "O acusado, após consumir bebida alcoólica em festa, conduzia veículo com cinco passageiros na Rodovia SP 141. Irritado com discussão entre passageiros, acelerou o veículo de forma perigosa, realizou manobras indevidas com o volante e colidiu frontalmente com outro automóvel, causando a morte de dois ocupantes do seu veículo e ferimentos em três outros passageiros e no veículo que colidiu.",
+  "pedido": null,
+  "classe": "Ação Penal - Procedimento Ordinário",
+  "assunto": "Homicídio Qualificado",
+  "magistrado": "Felipe Abraham de Camargo Jubram",
+  "vara": "1ª Vara Criminal, Foro de Tatuí",
+  "decisao": {
+   "resultado": "outro",
+   "resumo": "O Tribunal do Júri desclassificou os delitos dolosos contra a vida, respondendo negativamente aos terceiros quesitos, resultando em condenação por crimes culposos em vez de dolosos, conforme decisão do Conselho Popular.",
+   "fundamentos": [
+    "Artigo 121, § 2º, incisos II, III e IV do Código Penal (homicídio qualificado)",
+    "Artigo 14, inciso II do Código Penal (tentativa)",
+    "Artigo 70 do Código Penal (crime continuado)",
+    "Boletim de ocorrência, laudos periciais de exame veicular e necroscópico, tíquete do etilômetro e prova oral"
+   ]
+  },
+  "documentos_relevantes": [
+   "Boletim de ocorrência (fls. 08/12)",
+   "Laudos necroscópicos das duas vítimas fatais (fls. 97/99 e 101/103)",
+   "Tíquete do etilômetro comprovando embriaguez (fl. 68)",
+   "Laudos periciais de exame veicular do acusado e da vítima (fls. 88/91 e 92/95)"
+  ],
+  "pontos_de_atencao": [
+   "Desclassificação de crime doloso para culposo pelo Tribunal do Júri: avaliar se há elementos de dolo direto ou eventual que justifiquem revisão",
+   "Influência do álcool na conduta: embriaguez comprovada por etilômetro, mas Júri pode ter considerado falta de intenção específica de matar",
+   "Múltiplas vítimas em acidente de trânsito: complexidade de apuração de causalidade e culpa em casos com vários feridos e mortos"
+  ],
+  "campos": {},
+  "documentos_apresentados": [],
+  "documentos_solicitados_depois": [],
+  "status": "Sentença publicada",
+  "desfecho": "O Tribunal do Júri desclassificou os delitos dolosos contra a vida, respondendo negativamente aos terceiros quesitos, resultando em condenação por crimes culposos em vez de dolosos, conforme decisão do Conselho Popular.",
+  "orientacao_aplicada": null,
+  "retornos": null,
+  "parte_contraria": null
+ },
+ {
+  "id": "1009660-66.2024.8.26.0161",
+  "origem": "publico",
+  "fonte_publica": "TJSP – Consulta de Julgados de 1º Grau",
+  "link": "https://esaj.tjsp.jus.br/cjpg/pesquisar.do?dadosConsulta.nuProcesso=1009660-66.2024.8.26.0161",
+  "data": "2025-07-07",
+  "area": "Consumidor",
+  "tema": "Inscrição indevida em cadastro de proteção",
+  "tipo_demanda": "consumidor_dano_moral",
+  "polo_assistido": "autor",
+  "titulo": "Declaratória de inexigibilidade de débito por inscrição indevida",
+  "fatos": "O assistido alega nunca ter mantido relação jurídica com a ré e sofre restrição ou protesto indevido. A ré, recuperadora de créditos, inscreveu o assistido em cadastro de proteção ao crédito sem que houvesse contratação entre as partes. O assistido desconhecia completamente a existência do débito cobrado.",
+  "pedido": null,
+  "classe": "Procedimento Comum Cível",
+  "assunto": "Práticas Abusivas",
+  "magistrado": "ANDRE PASQUALE ROCCO SCAVONE",
+  "vara": "2ª Vara Cível, Foro de Diadema",
+  "decisao": {
+   "resultado": "parcialmente_procedente",
+   "resumo": "O juiz declarou inexigível o débito indicado na inicial, reconhecendo que a ré não comprovou o crédito e agiu com negligência ao cobrar débito de pessoa com quem nunca contratou. Porém, rejeitou o pedido de indenização por dano moral pela existência de outras restrições legítimas preexistentes, conforme Súmula STJ 385.",
+   "fundamentos": [
+    "Súmula STJ 385: da anotação irregular em cadastro de proteção ao crédito, não cabe indenização por dano moral quando preexistente legítima inscrição",
+    "Ônus da prova do crédito compete a quem o exige - nada veio aos autos comprovando a relação jurídica",
+    "Negligência da ré na contratação e, com maior negligência, no ato de cobrança sem verificar hipótese de fraude"
+   ]
+  },
+  "documentos_relevantes": [
+   "Comprovação de inscrição indevida em cadastro de proteção",
+   "Ausência de prova do crédito pela ré",
+   "Comprovação de outras restrições legítimas preexistentes"
+  ],
+  "pontos_de_atencao": [
+   "Verificar se existem outras inscrições legítimas preexistentes no cadastro de proteção, pois afastam o direito à indenização por dano moral conforme Súmula STJ 385",
+   "Exigir rigorosamente a prova do crédito de quem cobra, especialmente em casos de recuperadoras de crédito",
+   "Avaliar negligência da instituição financeira/cobradora na verificação de fraude antes de inscrever terceiro em cadastro de proteção"
+  ],
+  "campos": {},
+  "documentos_apresentados": [],
+  "documentos_solicitados_depois": [],
+  "status": "Sentença publicada",
+  "desfecho": "O juiz declarou inexigível o débito indicado na inicial, reconhecendo que a ré não comprovou o crédito e agiu com negligência ao cobrar débito de pessoa com quem nunca contratou. Porém, rejeitou o pedido de indenização por dano moral pela existência de outras restrições legítimas preexistentes, conforme Súmula STJ 385.",
+  "orientacao_aplicada": null,
+  "retornos": null,
+  "parte_contraria": null
+ },
+ {
+  "id": "1005159-35.2022.8.26.0001",
+  "origem": "publico",
+  "fonte_publica": "TJSP – Consulta de Julgados de 1º Grau",
+  "link": "https://esaj.tjsp.jus.br/cjpg/pesquisar.do?dadosConsulta.nuProcesso=1005159-35.2022.8.26.0001",
+  "data": "2024-11-29",
+  "area": "Cível",
+  "tema": "Compra e venda de veículo com transferência não realizada",
+  "tipo_demanda": "obrigacao_contratual",
+  "polo_assistido": "autor",
+  "titulo": "Responsabilidade por débitos de veículo não transferido",
+  "fatos": "A autora vendeu um veículo FIAT/PALIO a terceiro em setembro de 2011 por contrato verbal, entregando documentos e dinheiro para realização da transferência. O comprador não realizou a transferência da propriedade, deixando o veículo registrado em nome da autora. O veículo foi posteriormente revendido a terceiros desconhecidos. A autora recebeu multas de trânsito, débitos de IPVA e licenciamento durante o período em que não possuía o veículo, recuperando-o apenas em fevereiro de 2023.",
+  "pedido": "Condenação do réu ao pagamento de indenização por dano moral (R$ 10.000,00 requerido, R$ 3.000,00 arbitrado), reconhecimento de responsabilidade pelos débitos de IPVA, licenciamento e multas de trânsito, expedição de ofício ao DETRAN para desvinculação do nome da autora do veículo e transferência para o réu, e condenação ao pagamento de direito de regresso por valores cobrados pela Fazenda Pública.",
+  "classe": "Procedimento Comum Cível",
+  "assunto": "Compra e Venda",
+  "magistrado": "Marcelo Tsuno",
+  "vara": "9ª Vara Cível, Foro Regional I - Santana",
+  "decisao": {
+   "resultado": "parcialmente_procedente",
+   "resumo": "O juiz reconheceu que o réu é responsável pelos débitos de IPVA, licenciamento e multas de trânsito do período de setembro de 2011 a fevereiro de 2023, condenando-o ao pagamento de indenização por dano moral de R$ 3.000,00, favorável à autora.",
+   "fundamentos": [
+    "Presunção de veracidade dos fatos alegados pela autora, em razão da revelia do réu",
+    "Lei nº 9.503/97 (Código de Trânsito Brasileiro) - responsabilidade do proprietário pelos débitos do veículo",
+    "Dano moral reconhecido pela falha na transferência de propriedade que gerou débitos indevidos em nome da autora"
+   ]
+  },
+  "documentos_relevantes": [
+   "Contrato verbal de compra e venda de setembro de 2011",
+   "Boletim de ocorrência registrado pela autora",
+   "Multas de trânsito lançadas no prontuário do veículo",
+   "Débitos de IPVA e licenciamento do período de setembro de 2011 a fevereiro de 2023"
+  ],
+  "pontos_de_atencao": [
+   "Revelia do réu permitiu presunção de veracidade dos fatos, facilitando o reconhecimento da responsabilidade",
+   "Importante distinguir entre responsabilidade do réu perante a autora e direitos da Fazenda Pública de cobrar débitos de quem estiver legitimado pela lei",
+   "Documentação confusa e contraditória na inicial exigiu emendas e esclarecimentos, reforçando importância de petições iniciais bem estruturadas"
+  ],
+  "campos": {},
+  "documentos_apresentados": [],
+  "documentos_solicitados_depois": [],
+  "status": "Sentença publicada",
+  "desfecho": "O juiz reconheceu que o réu é responsável pelos débitos de IPVA, licenciamento e multas de trânsito do período de setembro de 2011 a fevereiro de 2023, condenando-o ao pagamento de indenização por dano moral de R$ 3.000,00, favorável à autora.",
+  "orientacao_aplicada": null,
+  "retornos": null,
+  "parte_contraria": null
+ },
+ {
+  "id": "1010256-15.2024.8.26.0011",
+  "origem": "publico",
+  "fonte_publica": "TJSP – Consulta de Julgados de 1º Grau",
+  "link": "https://esaj.tjsp.jus.br/cjpg/pesquisar.do?dadosConsulta.nuProcesso=1010256-15.2024.8.26.0011",
+  "data": "2024-10-22",
+  "area": "Consumidor",
+  "tema": "Práticas abusivas em cartão de crédito",
+  "tipo_demanda": "consumidor_dano_moral",
+  "polo_assistido": "autor",
+  "titulo": "Declaratória de inexistência de débito e exclusão de cadastro de restrição",
+  "fatos": "O assistido realizou compras em farmácia de manipulação e foi induzido pela vendedora a contratar cartão de crédito com operadora de processamento de dados. Embora tenha utilizado o cartão apenas uma vez, geraram-se faturas com juros que excederam o valor das compras. O nome do assistido foi incluído em cadastro de restrição ao crédito. Posteriormente, o assistido celebrou acordo para quitação da dívida, que foi integralmente adimplido, mas a anotação permaneceu no cadastro.",
+  "pedido": null,
+  "classe": "Procedimento Comum Cível",
+  "assunto": "Práticas Abusivas",
+  "magistrado": "Vanessa Bannitz Baccala da Rocha",
+  "vara": "4ª Vara Cível, Foro Regional XI - Pinheiros",
+  "decisao": {
+   "resultado": "parcialmente_procedente",
+   "resumo": "O juiz declarou a inexigibilidade da dívida e condenou as rés a excluir o nome do assistido do cadastro de restrição, mas rejeitou o pedido de indenização por dano moral por falta de comprovação de negativação em órgão de restrição ao crédito.",
+   "fundamentos": [
+    "Artigo 487, III, 'a' do CPC - resolução do mérito",
+    "Comprovação do acordo celebrado e adimplemento integral pela autora (fls. 58, 60/68)",
+    "Ausência de negativação em órgão de restrição ao crédito - inclusão apenas em 'Serasa Limpa Nome' não constitui restrição ao crédito (fl. 39)"
+   ]
+  },
+  "documentos_relevantes": [
+   "Comprovantes de pagamento de 5 parcelas do acordo (fls. 60/68)",
+   "Contrato de cartão de crédito (fls. 35, 49, 52/54)",
+   "Acordo de 07/06/2020 para pagamento em 7 parcelas (fl. 58)",
+   "Documento de inclusão em 'Serasa Limpa Nome' (fl. 39)"
+  ],
+  "pontos_de_atencao": [
+   "Indução do consumidor à contratação de cartão de crédito no ponto de venda pode caracterizar prática abusiva, mesmo sem comprovação de dano moral",
+   "Distinção entre 'Serasa Limpa Nome' e órgãos de restrição ao crédito é relevante para configuração de dano moral",
+   "Revelia da corré Farma Conde por contestação intempestiva (citada em 09/07/2024, contestou em 04/09/2024) favoreceu o assistido"
+  ],
+  "campos": {},
+  "documentos_apresentados": [],
+  "documentos_solicitados_depois": [],
+  "status": "Sentença publicada",
+  "desfecho": "O juiz declarou a inexigibilidade da dívida e condenou as rés a excluir o nome do assistido do cadastro de restrição, mas rejeitou o pedido de indenização por dano moral por falta de comprovação de negativação em órgão de restrição ao crédito.",
+  "orientacao_aplicada": null,
+  "retornos": null,
+  "parte_contraria": null
+ },
+ {
+  "id": "1004159-37.2023.8.26.0624",
+  "origem": "publico",
+  "fonte_publica": "TJSP – Consulta de Julgados de 1º Grau",
+  "link": "https://esaj.tjsp.jus.br/cjpg/pesquisar.do?dadosConsulta.nuProcesso=1004159-37.2023.8.26.0624",
+  "data": "2024-02-14",
+  "area": "Cível",
+  "tema": "Indenização por acidente de trânsito",
+  "tipo_demanda": "consumidor_dano_moral",
+  "polo_assistido": "autor",
+  "titulo": "Indenização por danos morais e materiais em acidente de trânsito",
+  "fatos": "O assistido transitava regularmente pela rua Onze de Agosto em Tatuí quando foi atingido por um veículo que realizava conversão à esquerda sem a devida cautela. O assistido sofreu fratura de fêmur, trauma facial com dente afundado, gastos com medicamentos e ficou impossibilitado de trabalhar durante recuperação. A parte ré alegou que sinalizou a manobra e aguardou, mas a dinâmica do acidente, registrada em vídeo, demonstrou que o veículo entrou abruptamente na frente da motocicleta.",
+  "pedido": null,
+  "classe": "Procedimento Comum Cível",
+  "assunto": "Indenização por Dano Moral",
+  "magistrado": "LIGIA CRISTINA BERARDI POSSAS",
+  "vara": "3ª Vara Cível, Foro de Tatuí",
+  "decisao": {
+   "resultado": "parcialmente_procedente",
+   "resumo": "O juiz reconheceu a culpa da parte ré pela inobservância do dever legal de cautela ao realizar conversão sem parar e prestar atenção adequada ao fluxo de veículos. Condenou a parte ré ao pagamento de indenização por danos materiais comprovados (medicamentos e reparos da motocicleta) e danos morais, mas rejeitou o pedido de lucros cessantes por falta de comprovação adequada.",
+   "fundamentos": [
+    "Art. 34 do Código de Trânsito Nacional: condutor deve certificar-se de que pode executar manobra sem perigo para demais usuários da via",
+    "Presunção de culpa de quem atravessa a pista sem devida cautela, interrompendo trajetória de veículos que trafegam regularmente",
+    "Vídeo do acidente (link em fls. 122) e Boletim de Ocorrência da Polícia Militar (fls. 124/134) comprovando dinâmica do sinistro"
+   ]
+  },
+  "documentos_relevantes": [
+   "Vídeo da dinâmica do acidente",
+   "Boletim de Ocorrência da Polícia Militar",
+   "Documentos médicos comprovando internação e fratura de fêmur",
+   "Comprovantes de gastos com medicamentos"
+  ],
+  "pontos_de_atencao": [
+   "Importância do vídeo do acidente como prova decisiva da dinâmica dos fatos",
+   "Falta de habilitação do condutor da motocicleta não interfere na responsabilidade civil do outro condutor pelo acidente",
+   "Lucros cessantes devem ser comprovados com documentação específica (contracheques, recibos de trabalho autônomo), não sendo suficiente alegação genérica de impossibilidade de trabalhar"
+  ],
+  "campos": {},
+  "documentos_apresentados": [],
+  "documentos_solicitados_depois": [],
+  "status": "Sentença publicada",
+  "desfecho": "O juiz reconheceu a culpa da parte ré pela inobservância do dever legal de cautela ao realizar conversão sem parar e prestar atenção adequada ao fluxo de veículos. Condenou a parte ré ao pagamento de indenização por danos materiais comprovados (medicamentos e reparos da motocicleta) e danos morais, mas rejeitou o pedido de lucros cessantes por falta de comprovação adequada.",
+  "orientacao_aplicada": null,
+  "retornos": null,
+  "parte_contraria": null
+ },
+ {
+  "id": "0008886-90.2014.8.26.0650",
+  "origem": "publico",
+  "fonte_publica": "TJSP – Consulta de Julgados de 1º Grau",
+  "link": "https://esaj.tjsp.jus.br/cjpg/pesquisar.do?dadosConsulta.nuProcesso=0008886-90.2014.8.26.0650",
+  "data": "2023-06-27",
+  "area": "Cível",
+  "tema": "Sublocação com aluguel excessivo",
+  "tipo_demanda": "locacao_inadimplencia",
+  "polo_assistido": "autor",
+  "titulo": "Sublocação de imóvel com cobrança acima do limite legal",
+  "fatos": "O assistido sublocou imóvel de propriedade de terceiros, que havia sido locado originalmente por R$ 1.100,00. A parte ré sublocou o mesmo imóvel ao assistido por R$ 2.500,00, valor que ultrapassava o teto legal estabelecido pela Lei de Locações. O assistido realizou pagamentos parciais e atrasados durante a relação locatícia, posteriormente desocupando o imóvel.",
+  "pedido": null,
+  "classe": "Procedimento Comum Cível",
+  "assunto": "Indenização por Dano Moral",
+  "magistrado": "Rudi Hiroshi Shinen",
+  "vara": "1ª Vara, Foro de Valinhos",
+  "decisao": {
+   "resultado": "parcialmente_procedente",
+   "resumo": "O juiz reconheceu que o valor da sublocação (R$ 2.500,00) ultrapassou o limite legal estabelecido no art. 21 da Lei nº 8.245/91, que proíbe aluguel de sublocação superior ao da locação originária. Condenou a parte ré a devolver os valores pagos a maior, com correção monetária e juros, mas rejeitou o pedido de devolução em dobro e de indenização por danos morais, considerando tratar-se de mero dissabor contratual.",
+   "fundamentos": [
+    "Art. 21 da Lei nº 8.245/91: o aluguel da sublocação não poderá exceder o da locação originária",
+    "Princípio da autonomia da vontade com limites legais: normas de ordem pública não podem ser contornadas por acordo das partes",
+    "Jurisprudência do TJSP (Apelação Cível 1003156-22.2018.8.26.0010): reconhecimento de enriquecimento sem causa e limitação do aluguel ao valor da locação originária"
+   ]
+  },
+  "documentos_relevantes": [
+   "Contrato de locação originária fixando aluguel em R$ 1.100,00 com permissão de sublocação",
+   "Contrato de sublocação fixando aluguel em R$ 2.500,00",
+   "Comprovantes de pagamentos parciais e atrasados realizados pelo assistido"
+  ],
+  "pontos_de_atencao": [
+   "Verificar se a sublocação foi expressamente autorizada no contrato originário, pois a permissão é requisito de validade",
+   "Documentar com precisão os valores pagos a maior para cálculo correto da restituição com correção monetária e juros",
+   "Danos morais em contratos: mero dissabor ou aborrecimento não configura prejuízo moral indenizável; é necessário demonstrar sofrimento específico e relevante"
+  ],
+  "campos": {},
+  "documentos_apresentados": [],
+  "documentos_solicitados_depois": [],
+  "status": "Sentença publicada",
+  "desfecho": "O juiz reconheceu que o valor da sublocação (R$ 2.500,00) ultrapassou o limite legal estabelecido no art. 21 da Lei nº 8.245/91, que proíbe aluguel de sublocação superior ao da locação originária. Condenou a parte ré a devolver os valores pagos a maior, com correção monetária e juros, mas rejeitou o pedido de devolução em dobro e de indenização por danos morais, considerando tratar-se de mero dissabor contratual.",
+  "orientacao_aplicada": null,
+  "retornos": null,
+  "parte_contraria": null
+ },
+ {
+  "id": "1013506-58.2016.8.26.0004",
+  "origem": "publico",
+  "fonte_publica": "TJSP – Consulta de Julgados de 1º Grau",
+  "link": "https://esaj.tjsp.jus.br/cjpg/pesquisar.do?dadosConsulta.nuProcesso=1013506-58.2016.8.26.0004",
+  "data": "2022-07-05",
+  "area": "Cível",
+  "tema": "Indenização por dano material - reintegração de posse",
+  "tipo_demanda": "obrigacao_contratual",
+  "polo_assistido": "autor",
+  "titulo": "Ação indenizatória por demolição de imóvel em reintegração de posse",
+  "fatos": "Os assistidos venderam imóvel situado na Rodovia Anhanguera mediante contrato de promessa de venda e compra, comprometendo-se a desocupá-lo até a outorga da escritura definitiva. A ré, adquirente do imóvel, ajuizou ação de reintegração de posse em 2008, obtendo liminar que foi cumprida em 4.12.2009, resultando na demolição das edificações. Posteriormente, a ação possessória foi extinta em sede recursal, com trânsito em julgado em 17.03.2014. Os assistidos buscam ressarcimento pelos danos materiais e morais decorrentes da perda da moradia.",
+  "pedido": null,
+  "classe": "Procedimento Comum Cível",
+  "assunto": "Indenização por Dano Material",
+  "magistrado": "Simone de Figueiredo",
+  "vara": "8ª Vara Cível, Foro Regional I - Santana",
+  "decisao": {
+   "resultado": "improcedente",
+   "resumo": "O juiz julgou improcedente o pedido de indenização, entendendo que os assistidos venderam o imóvel e descumpriram a obrigação contratual de desocupação, não sendo possuidores de boa-fé. A decisão foi desfavorável aos assistidos.",
+   "fundamentos": [
+    "Artigo 206, §3º, IV, do Código Civil - prazo prescricional de três anos para reparação de danos",
+    "Contrato de Promessa de Venda e Compra de 28/10/1998 - cláusula de desocupação do imóvel até a outorga da escritura definitiva",
+    "Acórdão que reconheceu a propriedade da ré sobre o imóvel e extinguiu a ação possessória por inadequação da via eleita (questão processual, não material)"
+   ]
+  },
+  "documentos_relevantes": [
+   "Contrato de Promessa de Venda e Compra de 28/10/1998 (fls. 427/446)",
+   "Acórdão da ação possessória com embargos de declaração (fls. 251/259)",
+   "Foto do imóvel e planta do terreno (fls. 375 e 388)",
+   "Certidão de oficial de justiça do cumprimento da liminar (4.12.2009)"
+  ],
+  "pontos_de_atencao": [
+   "Verificar se há cláusula contratual expressa de desocupação do imóvel - descumprimento contratual afasta direito a indenização",
+   "Distinguir entre extinção processual (inadequação da via) e reconhecimento de direito material - a ré era proprietária, conforme reconhecido no acórdão",
+   "Prova oral insuficiente para refutar prova documental robusta - importância de documentação contratual clara"
+  ],
+  "campos": {},
+  "documentos_apresentados": [],
+  "documentos_solicitados_depois": [],
+  "status": "Sentença publicada",
+  "desfecho": "O juiz julgou improcedente o pedido de indenização, entendendo que os assistidos venderam o imóvel e descumpriram a obrigação contratual de desocupação, não sendo possuidores de boa-fé. A decisão foi desfavorável aos assistidos.",
+  "orientacao_aplicada": null,
+  "retornos": null,
+  "parte_contraria": null
+ }
+]

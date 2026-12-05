@@ -6,7 +6,7 @@ import unicodedata
 import uuid
 from datetime import date
 
-from . import bedrock, knowledge, store
+from . import bedrock, gestao, knowledge, store
 
 CAMPOS_ROTULO = {
     "polo_assistido": "Polo do assistido",
@@ -20,14 +20,24 @@ CAMPOS_ROTULO = {
 }
 PESOS = {"tipo_demanda": 3, "polo_assistido": 3, "citacao_judicial": 2, "contrato": 1,
          "garantia": 1, "notificacao_extrajudicial": 1, "purgou_mora_24m": 1, "acordo_informal": 1}
-AREA_POR_TIPO = {"locacao_inadimplencia": "Cível", "alimentos": "Família", "verbas_rescisorias": "Trabalhista"}
+AREA_POR_TIPO = {"locacao_inadimplencia": "Cível", "alimentos": "Família", "verbas_rescisorias": "Trabalhista",
+                 "usucapiao": "Cível", "consumidor_dano_moral": "Consumidor", "divorcio_guarda": "Família",
+                 "fazenda_publica": "Fazenda Pública", "bancario": "Consumidor", "obrigacao_contratual": "Cível"}
+TIPOS = ["locacao_inadimplencia", "alimentos", "verbas_rescisorias", "usucapiao", "consumidor_dano_moral", "divorcio_guarda",
+         "cumprimento_sentenca_honorarios", "fazenda_publica", "bancario", "obrigacao_contratual", "outro"]
+AREAS = ["Cível", "Família", "Consumidor", "Fazenda Pública", "Trabalhista", "Previdenciário", "Outros"]
+RESULTADO_ROTULO = {"procedente": "Procedente", "parcialmente_procedente": "Parcialmente procedente", "improcedente": "Improcedente",
+                    "acordo_homologado": "Acordo homologado", "extinto_sem_merito": "Extinto sem mérito",
+                    "favoravel_ao_assistido": "Favorável ao assistido", "desfavoravel_ao_assistido": "Desfavorável ao assistido", "outro": "Outro"}
 
 SCHEMA_EXTRACAO = {
     "type": "object",
     "properties": {
-        "tipo_demanda": {"type": "string", "enum": ["locacao_inadimplencia", "alimentos", "verbas_rescisorias", "outro"]},
-        "polo_assistido": {"type": "string", "enum": ["locatario", "locador", "alimentando", "trabalhador", "indefinido"],
-                           "description": "Quem é a pessoa atendida pelo DJ no conflito. Use 'indefinido' se o relato não permitir saber."},
+        "area": {"type": "string", "enum": AREAS},
+        "tema": {"type": "string", "description": "Tema jurídico em até 5 palavras."},
+        "tipo_demanda": {"type": "string", "enum": TIPOS},
+        "polo_assistido": {"type": "string", "enum": ["locatario", "locador", "alimentando", "trabalhador", "autor", "reu", "indefinido"],
+                           "description": "Quem é a pessoa atendida pelo DJ no conflito. Em locação use locatario/locador; nos demais temas use autor (quem pede) ou reu (quem é cobrado/processado). Use 'indefinido' se o relato não permitir saber."},
         "citacao_judicial": {"type": ["boolean", "null"], "description": "true se o assistido já foi citado/recebeu carta ou oficial de justiça em ação judicial; false se o relato diz que não há processo; null se não informado."},
         "notificacao_extrajudicial": {"type": ["boolean", "null"]},
         "contrato": {"type": ["string", "null"], "enum": ["escrito", "verbal", None]},
@@ -43,7 +53,7 @@ SCHEMA_EXTRACAO = {
                     "description": "Para cada campo preenchido, o trecho literal do relato que o sustenta."},
         "resumo": {"type": "string", "description": "Resumo neutro do relato em 1 frase."},
     },
-    "required": ["tipo_demanda", "polo_assistido", "documentos_mencionados", "trechos", "resumo"],
+    "required": ["area", "tema", "tipo_demanda", "polo_assistido", "documentos_mencionados", "trechos", "resumo"],
 }
 
 SYSTEM_EXTRACAO = (
@@ -59,9 +69,10 @@ SCHEMA_REDACAO = {
         "justificativas": {"type": "array", "description": "No máximo 4 itens, cada um com 1 frase curta.", "items": {"type": "object", "properties": {
             "texto": {"type": "string"}, "fontes": {"type": "array", "items": {"type": "string"}}},
             "required": ["texto", "fontes"]}},
+        "comparacao_decisoes": {"type": "string", "description": "2 a 3 frases comparando as decisões dos juízes nos casos semelhantes: o que se repete, o que levou a resultado favorável ou desfavorável ao assistido e o que isso sugere para este caso. Cite os casos pelo ID da fonte entre colchetes."},
         "por_que_mudou": {"type": ["string", "null"], "description": "Se houver 'mudancas', explique em 1 a 2 frases o motivo, citando a fonte. Caso contrário, null."},
     },
-    "required": ["recomendacao", "justificativas"],
+    "required": ["recomendacao", "justificativas", "comparacao_decisoes"],
 }
 
 SYSTEM_REDACAO = (
@@ -107,12 +118,12 @@ def extrair(relato, polo_informado=None, area_informada=None):
     if polo_informado:
         campos["polo_assistido"] = polo_informado
         campos.setdefault("trechos", {})["polo_assistido"] = "Informado pelo estagiário no formulário"
-    campos["area"] = area_informada or AREA_POR_TIPO.get(campos.get("tipo_demanda"), "Outros")
+    campos["area"] = area_informada or campos.get("area") or AREA_POR_TIPO.get(campos.get("tipo_demanda"), "Outros")
     campos["_origem"] = origem
     return campos
 
 
-def buscar_casos(relato, campos, k=3):
+def buscar_casos(relato, campos, k=4):
     try:
         q = bedrock.embed([relato], "search_query")[0]
     except Exception:
@@ -120,6 +131,8 @@ def buscar_casos(relato, campos, k=3):
     resultados = []
     for caso in knowledge.CASOS:
         cc = dict(caso["campos"], tipo_demanda=caso["tipo_demanda"], polo_assistido=caso["polo_assistido"])
+        if caso["area"] != campos.get("area") and caso["tipo_demanda"] != campos.get("tipo_demanda"):
+            cc["tipo_demanda"] = cc["tipo_demanda"] + "_outra_area"
         coincide, diverge, peso_ok, peso_tot = [], [], 0, 0
         for campo, peso in PESOS.items():
             a, b = campos.get(campo), cc.get(campo)
@@ -137,12 +150,17 @@ def buscar_casos(relato, campos, k=3):
         score = round(min(0.98, 0.55 * estrutural + 0.45 * min(1.0, texto)), 2)
         resultados.append({
             "id": caso["id"], "titulo": caso["titulo"], "area": caso["area"], "data": caso["data"],
-            "tags": [caso["area"], "Locação" if caso["tipo_demanda"].startswith("locacao") else caso["tipo_demanda"].replace("_", " ").title()],
+            "tags": [caso["area"], caso.get("tema") or ("Locação" if caso["tipo_demanda"].startswith("locacao") else caso["tipo_demanda"].replace("_", " ").title())],
+            "origem": caso.get("origem", "ficticio"), "link": caso.get("link"), "magistrado": caso.get("magistrado"), "vara": caso.get("vara"),
+            "decisao": ({**caso["decisao"], "rotulo": RESULTADO_ROTULO.get(caso["decisao"]["resultado"], caso["decisao"]["resultado"])}
+                        if caso.get("decisao") else {"resultado": "outro", "rotulo": caso["status"], "resumo": caso["desfecho"], "fundamentos": []}),
+            "documentos_relevantes": caso.get("documentos_relevantes") or [],
+            "pontos_de_atencao": caso.get("pontos_de_atencao") or [],
             "similaridade": score,
             "coincide": [CAMPOS_ROTULO[c] for c in coincide],
             "diverge": [CAMPOS_ROTULO[c] for c in diverge],
             "desfecho": caso["desfecho"],
-            "documentos_solicitados_depois": [knowledge.DOCUMENTOS[d] for d in caso["documentos_solicitados_depois"]],
+            "documentos_solicitados_depois": [knowledge.DOCUMENTOS[d] for d in caso.get("documentos_solicitados_depois") or []],
             "orientacao_aplicada": caso["orientacao_aplicada"],
             "fonte": f"caso:{caso['id']}",
         })
@@ -171,8 +189,9 @@ def montar_contexto(campos, na_data):
     else:
         ori = knowledge.orientacao_vigente(campos["area"], campos["tipo_demanda"], campos["polo_assistido"], na_data)
         if not ori:
-            gatilhos.append({"id": "SEM-ORIENTACAO", "nivel": "revisao", "fonte": "orientacao:OI-GERAL@v1",
-                             "mensagem": "Não há orientação interna vigente para este tipo de caso. Encaminhe ao orientador."})
+            ori = knowledge.get_orientacao("OI-GERAL", "v1")
+            gatilhos.append({"id": "SEM-ORIENTACAO", "nivel": "aviso", "fonte": "orientacao:OI-GERAL@v1",
+                             "mensagem": f"Não há orientação interna específica para “{campos.get('tema') or campos.get('tipo_demanda')}”. Checklist baseado nas regras gerais do DJ e nas decisões de casos semelhantes; confirme com o supervisor."})
 
     conflito = checar_conflito(campos)
     if conflito:
@@ -207,7 +226,7 @@ def montar_contexto(campos, na_data):
     faltando = [c for c in checklist if c["status"] == "faltando"]
     if niveis & {"bloqueio", "urgente", "revisao"}:
         semaforo = "vermelho"
-    elif faltando or perguntas:
+    elif faltando or perguntas or "aviso" in niveis:
         semaforo = "amarelo"
     else:
         semaforo = "verde"
@@ -272,7 +291,7 @@ def redigir(pacote):
                 "justificativas": [], "por_que_mudou": None, "_origem": "fallback", "erro": str(e)[:200]}
 
 
-def triagem(body):
+def triagem(body, usuario=None):
     t0 = time.time()
     relato = (body.get("relato") or "").strip()
     adicional = (body.get("informacao_adicional") or "").strip()
@@ -286,6 +305,14 @@ def triagem(body):
     casos = buscar_casos(texto, campos)
     for c in casos:
         ctx["fontes"].add(c["fonte"])
+    nomes = {x["nome"].lower() for x in ctx["checklist"]}
+    for c in casos[:3]:
+        if c["origem"] == "publico" and c["similaridade"] >= 0.6:
+            uteis = [d for d in c["documentos_relevantes"] if not re.search(r"fls|senten|embargo|decis|peti|R\$|\d{2}/\d{4}", d, re.I) and len(d) < 70]
+            for d in uteis[:2]:
+                if d.lower() not in nomes:
+                    nomes.add(d.lower())
+                    ctx["checklist"].append({"documento": "sug:" + d[:40], "nome": d, "status": "sugerido", "fonte": c["fonte"]})
 
     anterior = store.get(f"triagem#{body['anterior_id']}") if body.get("anterior_id") else None
     mudancas = comparar(anterior, ctx) if anterior else None
@@ -294,7 +321,7 @@ def triagem(body):
         "relato": texto, "campos_extraidos": {k: v for k, v in campos.items() if not k.startswith("_") and k != "trechos"},
         "orientacao_vigente": ctx["orientacao"], "checklist": ctx["checklist"], "perguntas_pendentes": ctx["perguntas"],
         "proximos_passos": ctx["proximos_passos"], "gatilhos_revisao": ctx["gatilhos"], "semaforo": ctx["semaforo"],
-        "casos_semelhantes": [{k: c[k] for k in ("fonte", "titulo", "similaridade", "coincide", "diverge", "desfecho", "documentos_solicitados_depois")} for c in casos],
+        "casos_semelhantes": [{k: c[k] for k in ("fonte", "titulo", "origem", "similaridade", "coincide", "diverge", "decisao", "documentos_relevantes", "pontos_de_atencao", "documentos_solicitados_depois")} for c in casos],
         "mudancas": mudancas, "fontes_permitidas": sorted(ctx["fontes"]),
     }
     redacao = redigir(pacote)
@@ -309,6 +336,7 @@ def triagem(body):
         "revisao_humana": ctx["revisao_humana"], "redacao": redacao, "mudancas": mudancas,
         "anterior": ({k: anterior[k] for k in ("id", "checklist", "proximos_passos", "gatilhos", "semaforo", "orientacao")} if anterior else None),
         "fontes": sorted(ctx["fontes"]), "duracao_s": round(time.time() - t0, 1),
+        "criado_por": usuario, "aprovacao": None,
     }
     store.put(f"triagem#{tid}", resultado)
     return resultado
@@ -318,6 +346,8 @@ def historico():
     out = []
     for t in store.list_prefix("triagem#"):
         status = {"vermelho": "Em revisão", "amarelo": "Aguardando documentos", "verde": "Triado"}[t["semaforo"]]
+        if t.get("aprovacao"):
+            status = "Aprovado pelo supervisor"
         out.append({"id": t["id"], "criado_em": t["criado_em"], "resumo": t["campos"].get("resumo"),
                     "titulo": (t["orientacao"] or {}).get("titulo") or t["campos"].get("area"),
                     "semaforo": t["semaforo"], "status": status, "anterior_id": t.get("anterior_id")})
@@ -329,10 +359,21 @@ def fonte(fid, triagem_id=None):
         c = knowledge.get_caso(fid.split(":", 1)[1])
         if not c:
             return None
+        if c.get("origem") == "publico":
+            dec = c["decisao"]
+            return {"tipo": "caso público", "id": fid, "titulo": f"Processo {c['id']} — {c['titulo']}", "data": c["data"],
+                    "conteudo": c["fatos"], "link": c["link"], "detalhes": {
+                        "Fonte": c["fonte_publica"], "Classe / assunto": f"{c.get('classe')} / {c.get('assunto')}",
+                        "Juízo": c.get("vara"), "Magistrado(a)": c.get("magistrado"), "Lado do DJ": c["polo_assistido"],
+                        "Decisão": f"{RESULTADO_ROTULO.get(dec['resultado'], dec['resultado'])} — {dec['resumo']}",
+                        "Fundamentos": "; ".join(dec.get("fundamentos") or []) or "—",
+                        "Documentos relevantes": "; ".join(c.get("documentos_relevantes") or []) or "—",
+                        "Pontos de atenção": "; ".join(c.get("pontos_de_atencao") or []) or "—"},
+                    "simulado": False, "anonimizado": True}
         return {"tipo": "caso", "id": fid, "titulo": f"Caso #{c['id']} — {c['titulo']}", "data": c["data"],
                 "conteudo": c["fatos"], "detalhes": {
                     "Área": c["area"], "Polo do assistido": c["polo_assistido"], "Status": c["status"],
-                    "Orientação aplicada": f"{c['orientacao_aplicada']['id']} {c['orientacao_aplicada']['versao']}",
+                    "Orientação aplicada": f"{c['orientacao_aplicada']['id']} {c['orientacao_aplicada']['versao']}" if c.get("orientacao_aplicada") else "—",
                     "Documentos apresentados": ", ".join(knowledge.DOCUMENTOS[d] for d in c["documentos_apresentados"]),
                     "Solicitados depois (retorno do assistido)": ", ".join(knowledge.DOCUMENTOS[d] for d in c["documentos_solicitados_depois"]) or "—",
                     "Retornos do assistido": str(c["retornos"]), "Desfecho": c["desfecho"]},
@@ -355,3 +396,13 @@ def fonte(fid, triagem_id=None):
                     "conteudo": t["relato"] + (f"\n\nInformação adicional: {t['informacao_adicional']}" if t.get("informacao_adicional") else ""),
                     "detalhes": {CAMPOS_ROTULO.get(k, k): v for k, v in trechos.items()}, "simulado": True}
     return None
+
+
+def aprovar(tid, usuario, comentario=""):
+    t = store.get(f"triagem#{tid}")
+    if not t:
+        return None
+    u = gestao.usuario(usuario) or {}
+    t["aprovacao"] = {"por": u.get("nome"), "perfil": u.get("perfil"), "em": time.strftime("%Y-%m-%dT%H:%M:%S"), "comentario": comentario}
+    store.put(f"triagem#{tid}", t)
+    return t

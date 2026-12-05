@@ -1,11 +1,13 @@
 import { Link } from "react-router-dom";
+import { useUsuario } from "../usuario";
 import { Zap, ArrowRight, Search, ListChecks, BookOpen, Bell, Scale } from "lucide-react";
 
 export default function Inicio() {
+  const { eu } = useUsuario();
   return (
     <div className="relative">
       <div className="flex justify-end"><Bell className="w-5 h-5 text-slate-600" /></div>
-      <h1 className="text-4xl font-bold mt-2">Olá, Lucas!</h1>
+      <h1 className="text-4xl font-bold mt-2">Olá, {(eu?.nome || "").replace("Dra. ", "").split(" ")[0]}!</h1>
       <p className="text-lg text-slate-700 mt-2">Como podemos ajudar na triagem<br />de um novo caso hoje?</p>
       <div className="card mt-8 p-6 flex items-center gap-6 bg-gradient-to-br from-white to-brand-50/60">
         <Zap className="w-7 h-7 text-brand-600 self-start mt-1" />

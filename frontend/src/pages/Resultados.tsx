@@ -4,6 +4,9 @@ import { useTriagem } from "../useTriagem";
 import { useFonte } from "../components/Fonte";
 import { Semaforo, Voltar } from "../components/ui";
 
+const RES: Record<string, string> = { procedente: "text-emerald-700", favoravel_ao_assistido: "text-emerald-700", acordo_homologado: "text-emerald-700",
+  parcialmente_procedente: "text-amber-700", improcedente: "text-rose-700", desfavoravel_ao_assistido: "text-rose-700", extinto_sem_merito: "text-slate-600" };
+
 export default function Resultados() {
   const { id } = useParams();
   const { t, erro } = useTriagem(id);
@@ -20,11 +23,14 @@ export default function Resultados() {
       <div className="mt-3 text-sm text-slate-500 italic">“{t.campos.resumo}”</div>
       <div className="space-y-4 mt-5">
         {t.casos_semelhantes.map((c: any) => (
-          <button key={c.id} onClick={() => open(c.fonte)} className="card w-full text-left p-5 flex gap-4 hover:border-brand-200">
+          <div role="button" key={c.id} onClick={() => open(c.fonte)} className="cursor-pointer card w-full text-left p-5 flex gap-4 hover:border-brand-200">
             <span className="w-11 h-11 rounded-full bg-brand-50 text-brand-600 grid place-items-center shrink-0"><FileText className="w-5 h-5" /></span>
             <div className="flex-1">
-              <div className="font-semibold">Caso #{c.id}</div>
+              <div className="flex items-center gap-2"><span className="font-semibold">{c.origem === "publico" ? `Processo ${c.id}` : `Caso #${c.id}`}</span>
+                <span className={`text-[10px] uppercase tracking-wide rounded px-1.5 py-0.5 font-semibold ${c.origem === "publico" ? "bg-sky-50 text-sky-700" : "bg-amber-100 text-amber-800"}`}>{c.origem === "publico" ? "Público · TJSP" : "Fictício"}</span></div>
               <div className="text-sm text-slate-600">{c.titulo}</div>
+              <div className="mt-2 text-[13px] bg-slate-50 rounded-lg px-3 py-2"><span className={`font-semibold mr-1 ${RES[c.decisao.resultado] || "text-slate-700"}`}>Decisão: {c.decisao.rotulo}.</span><span className="text-slate-600">{c.decisao.resumo}</span>
+                {c.magistrado && <div className="text-[11px] text-slate-400 mt-1">{c.vara} · {c.magistrado}</div>}</div>
               <div className="flex flex-wrap gap-2 mt-3 items-center">
                 {c.tags.map((g: string) => <span key={g} className="chip">{g}</span>)}
                 {c.coincide.slice(0, 4).map((x: string) => <span key={x} className="text-[11px] text-emerald-700 bg-emerald-50 rounded px-1.5 py-0.5">= {x}</span>)}
@@ -33,7 +39,7 @@ export default function Resultados() {
               </div>
             </div>
             <ChevronRight className="w-5 h-5 text-slate-400 self-center" />
-          </button>
+          </div>
         ))}
       </div>
       <div className="mt-6 flex items-center justify-between gap-4">

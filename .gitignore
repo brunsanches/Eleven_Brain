@@ -5,3 +5,4 @@ node_modules/
 frontend/dist/
 infra/build/
 infra/outputs.json
+backend/raw_tjsp.json

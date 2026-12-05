@@ -1,16 +1,21 @@
 import { useState } from "react";
 import { useNavigate, useParams } from "react-router-dom";
-import { CheckCircle2, Circle, Download, Info, AlertTriangle, ShieldAlert, Loader2, Plus, HelpCircle } from "lucide-react";
+import { CheckCircle2, Circle, Download, Info, AlertTriangle, ShieldAlert, Loader2, Plus, HelpCircle, Gavel, Lightbulb, BadgeCheck } from "lucide-react";
+import { useUsuario } from "../usuario";
 import { api, fmtData } from "../api";
 import { useTriagem } from "../useTriagem";
 import { FonteChip, useFonte } from "../components/Fonte";
 import { Semaforo, Simulado, Voltar } from "../components/ui";
 
-const NIVEL: Record<string, string> = { bloqueio: "Bloqueio", urgente: "Urgente", revisao: "Revisão" };
+const NIVEL: Record<string, string> = { bloqueio: "Bloqueio", urgente: "Urgente", revisao: "Revisão", aviso: "Atenção" };
 
 export default function Orientacao() {
   const { id } = useParams();
-  const { t, erro } = useTriagem(id);
+  const { t: t0, erro } = useTriagem(id);
+  const [tAprov, setTAprov] = useState<any>(null);
+  const t = tAprov || t0;
+  const { pode } = useUsuario();
+  const [coment, setComent] = useState("");
   const open = useFonte();
   const nav = useNavigate();
   const [info, setInfo] = useState("");
@@ -26,6 +31,8 @@ export default function Orientacao() {
     } finally { setLoading(false); }
   };
   const faltando = t.checklist.filter((c: any) => c.status === "faltando");
+  const sugeridos = t.checklist.filter((c: any) => c.status === "sugerido");
+  const aprovar = async () => setTAprov(await api.aprovar(t.id, coment));
 
   return (
     <div>
@@ -40,8 +47,8 @@ export default function Orientacao() {
       {t.gatilhos.length > 0 && (
         <div className="mt-4 space-y-2">
           {t.gatilhos.map((g: any) => (
-            <div key={g.id} className={`rounded-xl border p-4 flex gap-3 ${g.nivel === "revisao" ? "bg-amber-50 border-amber-200" : "bg-rose-50 border-rose-200"}`}>
-              {g.nivel === "bloqueio" ? <ShieldAlert className="w-5 h-5 text-rose-600 shrink-0" /> : <AlertTriangle className={`w-5 h-5 shrink-0 ${g.nivel === "revisao" ? "text-amber-600" : "text-rose-600"}`} />}
+            <div key={g.id} className={`rounded-xl border p-4 flex gap-3 ${g.nivel === "revisao" || g.nivel === "aviso" ? "bg-amber-50 border-amber-200" : "bg-rose-50 border-rose-200"}`}>
+              {g.nivel === "bloqueio" ? <ShieldAlert className="w-5 h-5 text-rose-600 shrink-0" /> : <AlertTriangle className={`w-5 h-5 shrink-0 ${g.nivel === "revisao" || g.nivel === "aviso" ? "text-amber-600" : "text-rose-600"}`} />}
               <div className="text-sm"><span className="font-semibold mr-1">{NIVEL[g.nivel]}:</span>{g.mensagem}
                 <div className="mt-2 flex gap-2 flex-wrap"><FonteChip id={g.fonte} />{(g.casos || []).map((c: string) => <FonteChip key={c} id={`caso:${c}`} />)}</div></div>
             </div>
@@ -53,13 +60,14 @@ export default function Orientacao() {
         <div className="mt-5 rounded-xl border border-emerald-200 bg-emerald-50/60 p-5">
           <div className="flex items-center gap-3"><CheckCircle2 className="w-6 h-6 text-emerald-600" />
             <h2 className="font-semibold text-lg">Solicitar os seguintes documentos:</h2>
-            <span className="ml-auto text-xs text-slate-600">{faltando.length} faltando · {t.checklist.length - faltando.length} informados</span></div>
+            <span className="ml-auto text-xs text-slate-600">{faltando.length} faltando · {t.checklist.length - faltando.length - sugeridos.length} informados{sugeridos.length > 0 && ` · ${sugeridos.length} sugeridos`}</span></div>
           <ul className="mt-3 space-y-2 pl-1">
             {t.checklist.map((c: any) => (
               <li key={c.documento} className="flex items-center gap-3 text-[15px]">
-                {c.status === "informado" ? <CheckCircle2 className="w-5 h-5 text-emerald-600" /> : <Circle className="w-5 h-5 text-slate-400" />}
+                {c.status === "informado" ? <CheckCircle2 className="w-5 h-5 text-emerald-600 shrink-0" /> : c.status === "sugerido" ? <Lightbulb className="w-5 h-5 text-sky-600 shrink-0" /> : <Circle className="w-5 h-5 text-slate-400 shrink-0" />}
                 <span className={c.status === "informado" ? "text-slate-500 line-through decoration-slate-300" : ""}>{c.nome}</span>
                 {c.status === "informado" && <span className="text-[11px] text-emerald-700">já informado no relato</span>}
+                {c.status === "sugerido" && <span className="text-[11px] text-sky-700 flex items-center gap-1">pesou na decisão de <FonteChip id={c.fonte} /></span>}
               </li>
             ))}
           </ul>
@@ -84,6 +92,22 @@ export default function Orientacao() {
         </>
       )}
 
+      {t.casos_semelhantes.length > 0 && (
+        <div className="mt-7 card p-5">
+          <h2 className="font-semibold flex items-center gap-2"><Gavel className="w-5 h-5 text-brand-600" /> Como os juízes decidiram casos semelhantes</h2>
+          {t.redacao.comparacao_decisoes && <p className="mt-2 text-[15px] leading-relaxed">{t.redacao.comparacao_decisoes.replace(/\[caso:([^\]]+)\]/g, (_: string, x: string) => (x.length > 10 ? `Proc. ${x}` : `Caso #${x}`))}</p>}
+          <div className="mt-3 divide-y border rounded-lg">
+            {t.casos_semelhantes.map((c: any) => (
+              <div key={c.id} className="p-3 text-sm flex gap-3 items-start">
+                <span className="text-xs font-semibold w-44 shrink-0">{c.decisao.rotulo}</span>
+                <div className="flex-1 text-slate-700">{c.decisao.resumo}{c.pontos_de_atencao?.length > 0 && <div className="text-xs text-slate-500 mt-1">Atenção: {c.pontos_de_atencao.join("; ")}</div>}</div>
+                <FonteChip id={c.fonte} />
+              </div>
+            ))}
+          </div>
+        </div>
+      )}
+
       <div className="mt-7 card p-5">
         <div className="text-xs font-semibold text-brand-600 uppercase tracking-wide">Análise do assistente (Claude via Amazon Bedrock)</div>
         <p className="mt-2 text-[15px] leading-relaxed">{t.redacao.recomendacao}</p>
@@ -94,12 +118,25 @@ export default function Orientacao() {
         </ul>
       </div>
 
+      {t.aprovacao ? (
+        <div className="mt-5 rounded-xl border border-emerald-200 bg-emerald-50 p-4 text-sm flex gap-3"><BadgeCheck className="w-5 h-5 text-emerald-600" />
+          <div>Aprovado por <b>{t.aprovacao.por}</b> ({t.aprovacao.perfil}) em {fmtData(t.aprovacao.em)} {t.aprovacao.em.slice(11, 16)}{t.aprovacao.comentario && <> — “{t.aprovacao.comentario}”</>}</div></div>
+      ) : t.revisao_humana && (
+        <div className="mt-5 no-print card p-5 border-rose-200">
+          <div className="font-semibold text-sm flex items-center gap-2"><BadgeCheck className="w-4 h-4 text-rose-600" /> Revisão humana</div>
+          {pode("aprovar_revisao") ? (
+            <div className="flex gap-3 mt-3"><input value={coment} onChange={(e) => setComent(e.target.value)} placeholder="Comentário do supervisor (opcional)" className="flex-1 rounded-lg border border-slate-200 px-3 py-2 text-sm" />
+              <button onClick={aprovar} className="btn">Aprovar triagem</button></div>
+          ) : <div className="text-xs text-slate-500 mt-2">Aguardando um Supervisor (juiz/orientador). Seu perfil não pode aprovar.</div>}
+        </div>
+      )}
+
       <div className="mt-5 no-print card p-5">
         <div className="font-semibold text-sm flex items-center gap-2"><Plus className="w-4 h-4" /> Adicionar informação ao caso</div>
         <div className="flex gap-3 mt-3">
           <input value={info} onChange={(e) => setInfo(e.target.value)} placeholder="Ex.: Ontem um oficial de justiça entregou a citação de uma ação de despejo."
             className="flex-1 rounded-lg border border-slate-200 px-3 py-2 text-sm outline-none focus:border-brand-500" />
-          <button disabled={!info.trim() || loading} onClick={atualizar} className="btn">{loading && <Loader2 className="w-4 h-4 animate-spin" />}Atualizar orientação</button>
+          <button disabled={!info.trim() || loading || !pode("criar_triagem")} onClick={atualizar} className="btn">{loading && <Loader2 className="w-4 h-4 animate-spin" />}Atualizar orientação</button>
         </div>
       </div>
 

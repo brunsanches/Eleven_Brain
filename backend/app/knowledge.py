@@ -13,7 +13,11 @@ def _load(name):
         return json.load(f)
 
 
-CASOS = _load("casos.json")
+CASOS = [dict(c, origem="ficticio") for c in _load("casos.json")]
+try:
+    CASOS += _load("casos_publicos.json")
+except FileNotFoundError:
+    pass
 ORIENTACOES_BASE = _load("orientacoes.json")
 PARTES = _load("partes.json")
 DOCUMENTOS = _load("documentos.json")
@@ -54,7 +58,7 @@ def resetar():
 
 def orientacao_vigente(area, tipo, polo, na_data):
     cands = [o for o in orientacoes()
-             if o["tipo_demanda"] == tipo and o["polo"] == polo and o["status"] == "publicada"
+             if o["tipo_demanda"] == tipo and (o["polo"] == polo or o["polo"] is None) and o["status"] == "publicada"
              and o["vigente_desde"] and o["vigente_desde"] <= na_data
              and (not o.get("revogada_em") or o["revogada_em"] > na_data)]
     cands.sort(key=lambda o: o["vigente_desde"], reverse=True)

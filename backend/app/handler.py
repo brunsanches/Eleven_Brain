@@ -2,7 +2,7 @@ import base64
 import json
 import traceback
 
-from . import knowledge, pipeline
+from . import gestao, knowledge, pipeline
 
 
 def _resp(status, body):
@@ -10,14 +10,40 @@ def _resp(status, body):
             "body": json.dumps(body, ensure_ascii=False, default=str)}
 
 
-def route(method, path, body, query):
+def route(method, path, body, query, usuario=None):
     path = "/" + path.strip("/")
     if path.startswith("/api"):
         path = path[4:] or "/"
+    usuario = usuario or "u-lucas"
     if path == "/health":
         return 200, {"ok": True}
+    if path == "/gestao/eu":
+        return 200, {"usuario": gestao.usuario(usuario), "permissoes": sorted(gestao.permissoes_de(usuario)),
+                     "usuarios": [{"id": u["id"], "nome": u["nome"], "perfil": u["perfil"]} for u in gestao.config()["usuarios"] if u.get("ativo", True)]}
+    if path.startswith("/gestao"):
+        if method == "GET":
+            gestao.exigir(usuario, "visualizar")
+            return 200, dict(gestao.config(), catalogo_permissoes=gestao.PERMISSOES)
+        gestao.exigir(usuario, "gerir_usuarios")
+        acoes = {"/gestao/usuarios": lambda: gestao.salvar_usuario(body),
+                 "/gestao/usuarios/remover": lambda: gestao.remover_usuario(body["id"]),
+                 "/gestao/perfis": lambda: gestao.salvar_perfil(body),
+                 "/gestao/perfis/remover": lambda: gestao.remover_perfil(body["nome"]),
+                 "/gestao/elegibilidade": lambda: gestao.salvar_elegibilidade(body)}
+        if path not in acoes:
+            return 404, {"erro": "rota não encontrada"}
+        return 200, dict(acoes[path](), catalogo_permissoes=gestao.PERMISSOES)
+    if method == "POST":
+        perm = {"/triagem": "criar_triagem", "/orientacoes/publicar": "publicar_orientacao",
+                "/orientacoes/resetar": "publicar_orientacao"}.get(path, "aprovar_revisao" if path.endswith("/aprovar") else "visualizar")
+    else:
+        perm = "visualizar"
+    gestao.exigir(usuario, perm)
     if path == "/triagem" and method == "POST":
-        return 200, pipeline.triagem(body)
+        return 200, pipeline.triagem(body, usuario)
+    if path.startswith("/triagens/") and path.endswith("/aprovar") and method == "POST":
+        t = pipeline.aprovar(path.split("/")[2], usuario, body.get("comentario", ""))
+        return (200, t) if t else (404, {"erro": "não encontrada"})
     if path == "/triagens":
         return 200, pipeline.historico()
     if path.startswith("/triagens/"):
@@ -47,8 +73,11 @@ def lambda_handler(event, context):
         raw = base64.b64decode(raw).decode()
     try:
         body = json.loads(raw) if raw else {}
-        status, out = route(method, event.get("rawPath", "/"), body, event.get("queryStringParameters") or {})
+        headers = {k.lower(): v for k, v in (event.get("headers") or {}).items()}
+        status, out = route(method, event.get("rawPath", "/"), body, event.get("queryStringParameters") or {}, headers.get("x-usuario"))
         return _resp(status, out)
+    except PermissionError as e:
+        return _resp(403, {"erro": str(e)})
     except ValueError as e:
         return _resp(400, {"erro": str(e)})
     except Exception as e:
