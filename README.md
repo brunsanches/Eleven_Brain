@@ -2,7 +2,7 @@
 
 Cérebro de conhecimento para apoiar a triagem de novos casos do Departamento Jurídico XI de Agosto (BLIS II).
 
-Liga **atendimentos anteriores** e **orientações internas versionadas** do DJ a uma IA (Claude via Amazon Bedrock). Para cada nova demanda mostra casos semelhantes, a orientação vigente, documentos e perguntas que faltam, próximos passos e **quando é obrigatória a revisão humana** — sempre com a fonte de cada sugestão. Todos os dados são fictícios.
+Liga **atendimentos anteriores** e **orientações internas versionadas** do DJ a uma IA (Claude via Amazon Bedrock). Para cada nova demanda mostra casos semelhantes, a orientação vigente, documentos e perguntas que faltam, próximos passos e **quando é obrigatória a revisão humana** — sempre com a fonte de cada sugestão. Base: 58 sentenças públicas do TJSP em que o DJ atuou (resumidas por IA, partes anonimizadas) + 15 casos fictícios de demonstração. As orientações internas são fictícias.
 
 - Estrutura da ideia: [docs/IDEIA.md](docs/IDEIA.md)
 - Plano de estruturação: [docs/PLANO.md](docs/PLANO.md)
@@ -17,6 +17,18 @@ Dados: backend/app/data/ (casos.json, orientacoes.json, partes.json, documentos.
 ```
 
 Fluxo: relato → extração de campos (IA) → **camada de regras** (orientação vigente na data, checklist, lacunas, gatilhos de revisão, conflito de interesses) + busca de casos (filtros + embeddings) → IA redige usando só o pacote de contexto, citando fontes (fontes não permitidas são descartadas).
+
+## Gestão e permissões
+
+Aba **Gestão**: colaboradores, perfis (Administrador, Supervisor (juiz/orientador), Analista de processos, Estagiário, Visualizador ou novos) e permissões: visualizar, criar triagem, aprovar revisão, publicar orientação, gerir usuários. A API aplica as permissões pelo cabeçalho `x-usuario` (login simulado pelo seletor no rodapé do menu).
+
+## Atualizar a base pública
+
+```bash
+python -m backend.scripts.coletar_tjsp 2      # amostra da consulta pública de sentenças do TJSP (texto bruto fica fora do git)
+python -m backend.scripts.estruturar_tjsp     # Claude estrutura e anonimiza -> backend/app/data/casos_publicos.json
+python -m backend.scripts.build_embeddings
+```
 
 ## Rodar localmente
 
