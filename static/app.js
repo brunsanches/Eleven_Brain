@@ -43,7 +43,10 @@ function resultadoTag(r) {
 function srcChip(f) {
   const tipo = f.tipo || (String(f.id).startsWith("ORI") ? "orientacao" : "caso");
   const label = f.rotulo || (tipo === "orientacao" ? "Orientação " : "Caso ") + f.id;
-  return `<button class="src ${tipo === "caso" ? "caso" : ""}" data-src-tipo="${esc(tipo)}" data-src-id="${esc(f.id)}" title="Abrir fonte">${tipo === "caso" ? "◉" : "✎"} ${esc(label)}</button>`;
+  const icon = tipo === "caso"
+    ? `<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="2.5"/></svg>`
+    : `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 16-.8 4.8L8 20l11-11-4-4zM13.5 6.5l4 4"/></svg>`;
+  return `<button class="src ${tipo === "caso" ? "caso" : ""}" data-src-tipo="${esc(tipo)}" data-src-id="${esc(f.id)}" title="Abrir fonte">${icon} ${esc(label)}</button>`;
 }
 function respTags(list) { return (list || []).length ? list.map((u) => `<span class="tag">${esc(u.nome)}</span>`).join(" ") : `<span class="meta">Sem responsável</span>`; }
 function selectOpts(list, sel, empty) { return (empty !== undefined ? `<option value="">${esc(empty)}</option>` : "") + list.map((o) => `<option ${o === sel ? "selected" : ""}>${esc(o)}</option>`).join(""); }
@@ -87,9 +90,9 @@ async function viewInicio() {
   const areas = Object.entries(p.por_area || {});
   const max = Math.max(1, ...areas.map(([, n]) => n));
   view().innerHTML = `
-    <div class="row"><div><h1>Central de conhecimento do DJ</h1><p class="sub">Casos anteriores, orientações internas e triagem de novas demandas em um só lugar. Dados atualizados em ${fmtDate(p.data_dos_dados)} (sintéticos).</p></div>
-    <span class="spacer"></span><a class="btn" href="#/nova">＋ Nova demanda</a></div>
-    <div class="grid g4">
+    <div class="page-header"><div class="page-heading"><h1>Central de conhecimento do DJ</h1><p class="sub">Casos anteriores, orientações internas e triagem de novas demandas em um só lugar. Dados atualizados em ${fmtDate(p.data_dos_dados)} (sintéticos).</p></div>
+    <a class="btn" href="#/nova"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Nova demanda</a></div>
+    <div class="grid g4 stats-grid">
       <div class="card stat p"><div class="n">${p.total_casos}</div><div class="l">Casos cadastrados</div></div>
       <div class="card stat a"><div class="n">${p.em_analise}</div><div class="l">Em triagem / análise</div></div>
       <div class="card stat k"><div class="n">${p.em_andamento}</div><div class="l">Em andamento</div></div>
@@ -166,7 +169,7 @@ function renderForm() {
     <label>Estagiários(as) responsáveis</label>
     <div class="checks">${S.usuarios.map((u) => `<label class="check"><input type="checkbox" data-resp="${esc(u.id)}" ${(d.responsaveis || []).includes(u.id) ? "checked" : ""}> <span>${esc(u.nome)}</span></label>`).join("")}</div>
     <div class="row" style="margin-top:18px">
-      <button class="btn" id="btn-analisar">🔎 Buscar contexto e orientação</button>
+      <button class="btn" id="btn-analisar"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg>${S.status?.modo === "ia" ? "Consultar a base e a IA" : "Buscar contexto e orientação"}</button>
       <button class="btn green" id="btn-salvar">${S.editId ? "Salvar alterações" : "Salvar caso"}</button>
     </div>
     <p class="hint">A busca não salva o caso. Salvar inclui o registro no histórico (fonte: cadastro no ELEVEN BRAIN, sintético).</p>`;
@@ -204,14 +207,21 @@ async function saveCase() {
 async function runAnalysis() {
   const d = S.draft;
   if (!d.resumo_fatos.trim() && !d.fatos.length) return toast("Informe ao menos o resumo ou fatos");
-  const btn = $("#btn-analisar"); if (btn) { btn.disabled = true; btn.innerHTML = `<span class="spinner"></span> Consultando a base…`; }
+  const btn = $("#btn-analisar");
+  const label = S.status?.modo === "ia" ? "Consultando a base e a IA… (pode levar até 30 s)" : "Consultando a base…";
+  if (btn) { btn.disabled = true; btn.innerHTML = `<span class="spinner"></span> ${label}`; }
   try {
     const r = await api("/api/orientacao", { method: "POST", body: { demanda: draftToDemanda(d), excluir_caso_id: S.editId } });
     S.prev = S.result; S.result = r; S.diff = S.prev ? computeDiff(S.prev, r) : null; S.review = null;
     renderResults();
     if (window.innerWidth < 1100) $("#result-col").scrollIntoView({ behavior: "smooth" });
   } catch (e) { toast("Erro na busca: " + e.message); }
-  finally { if (btn) { btn.disabled = false; btn.innerHTML = "🔎 Buscar contexto e orientação"; } }
+  finally {
+    if (btn) {
+      btn.disabled = false;
+      btn.innerHTML = `<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg>${S.status?.modo === "ia" ? "Consultar a base e a IA" : "Buscar contexto e orientação"}`;
+    }
+  }
 }
 
 function computeDiff(a, b) {
@@ -250,7 +260,7 @@ function renderResults() {
       ${df.itensMais.length ? `<div class="plus">+ ${df.itensMais.length} sugestão(ões) nova(s)</div>` : ""}
       ${df.itensMenos.length ? `<div class="minus">− ${df.itensMenos.length} sugestão(ões) removida(s): ${df.itensMenos.slice(0, 3).map(esc).join(" · ")}${df.itensMenos.length > 3 ? "…" : ""}</div>` : ""}
     </div>` : "";
-  const demoBtns = S.isDemo && S.demo?.alteracoes?.length ? `<div class="card" style="border-color:var(--purple)"><h3>Demonstração: altere um dado e refaça a busca</h3><div class="row">${S.demo.alteracoes.map((a, i) => `<button class="btn ghost small" data-alt="${i}">↻ ${esc(a.rotulo)}</button>`).join("")}</div></div>` : "";
+  const demoBtns = S.isDemo && S.demo?.alteracoes?.length ? `<div class="card" style="border-color:var(--purple)"><h3>Demonstração: altere um dado e refaça a busca</h3><div class="row">${S.demo.alteracoes.map((a, i) => `<button class="btn ghost small" data-alt="${i}">${esc(a.rotulo)}</button>`).join("")}</div></div>` : "";
   const itemList = (arr) => arr.length ? `<ul class="items">${arr.map((i) => `<li>${esc(i.texto)} ${i.confianca === "parcial" ? `<span class="tag amber">conferir</span>` : ""}<div>${(i.fontes || []).map(srcChip).join("")}</div></li>`).join("")}</ul>` : `<p class="empty">Nenhum item sustentado pelas fontes recuperadas.</p>`;
   const caseCard = (c) => `<div class="case ${c.grupo === "concluido" ? "concl" : "and"}">
       <div class="case-head"><span class="case-id" data-src-tipo="caso" data-src-id="${esc(c.caso.id)}">${esc(c.caso.id)}</span>${situacaoTag(c.caso.situacao)}${c.grupo === "concluido" ? resultadoTag(c.caso.resultado) : ""}<span class="spacer"></span><span class="meta">${esc(c.caso.tipo_demanda)} · ${fmtDate(c.caso.data_registro)}</span></div>
@@ -267,7 +277,7 @@ function renderResults() {
       <div class="row"><h2 style="margin:0">Contexto recuperado</h2><span class="spacer"></span>${modo}</div>
       <p class="meta">Consulta em ${fmtDateTime(ctx.consulta_em)} · ${ctx.casos_semelhantes.length} caso(s) semelhante(s) · ${ctx.orientacoes.length} orientação(ões) vigente(s)${r.falha_ia ? ` · <span style="color:var(--red)">IA indisponível, usando regras: ${esc(r.falha_ia)}</span>` : ""}</p>
       ${diffHtml}
-      ${ctx.alertas.length ? ctx.alertas.map((a) => `<div class="alert ${a.tipo === "conflito_resultados" || a.tipo === "registro_inconsistente" ? "danger" : "warn"}"><strong>⚠ ${esc(ALERT_TITLES[a.tipo] || a.tipo)}</strong>${esc(a.mensagem)}${(a.casos || []).length ? `<div>${a.casos.map((id) => srcChip({ tipo: "caso", id })).join("")}</div>` : ""}</div>`).join("") : `<div class="alert ok"><strong>Sem alertas</strong>Os registros recuperados não apresentam conflito ou lacuna relevante. A revisão da equipe continua necessária.</div>`}
+      ${ctx.alertas.length ? ctx.alertas.map((a) => `<div class="alert ${a.tipo === "conflito_resultados" || a.tipo === "registro_inconsistente" ? "danger" : "warn"}"><strong>${esc(ALERT_TITLES[a.tipo] || a.tipo)}</strong>${esc(a.mensagem)}${(a.casos || []).length ? `<div>${a.casos.map((id) => srcChip({ tipo: "caso", id })).join("")}</div>` : ""}</div>`).join("") : `<div class="alert ok"><strong>Sem alertas</strong>Os registros recuperados não apresentam conflito ou lacuna relevante. A revisão da equipe continua necessária.</div>`}
       ${ctx.requer_revisao_humana ? `<div class="alert danger"><strong>Revisão humana recomendada</strong>Os dados recuperados não permitem uma conclusão segura. Encaminhe para análise de advogado(a) supervisor(a).</div>` : ""}
       <div class="meta">Casos diretamente comparáveis com resultado: <strong>${est.concluidos_com_resultado ?? 0}</strong> (favorável ${est.favoravel ?? 0} · parcial ${est.parcialmente_favoravel ?? 0} · desfavorável ${est.desfavoravel ?? 0} · acordo ${est.acordo ?? 0}). ${est.amostra_suficiente ? "" : "Amostra insuficiente para qualquer percentual."} Isto é descritivo e não indica chance de êxito.</div>
     </div>
@@ -312,7 +322,9 @@ function applyAlteration(a) {
 
 async function runReview() {
   if (!S.minuta.trim()) return toast("Cole uma minuta fictícia");
-  const btn = $("#btn-minuta"); btn.disabled = true; btn.innerHTML = `<span class="spinner"></span> Revisando…`;
+  const btn = $("#btn-minuta");
+  const label = S.status?.modo === "ia" ? "Revisando com IA… (pode levar até 20 s)" : "Revisando…";
+  btn.disabled = true; btn.innerHTML = `<span class="spinner"></span> ${label}`;
   try { S.review = await api("/api/revisar-minuta", { method: "POST", body: { demanda: draftToDemanda(S.draft), minuta: S.minuta, excluir_caso_id: S.editId } }); renderReview(); }
   catch (e) { toast("Erro na revisão: " + e.message); } finally { btn.disabled = false; btn.textContent = "Revisar minuta"; }
 }
@@ -320,6 +332,7 @@ function renderReview() {
   const box = $("#review"); if (!box || !S.review) return;
   const r = S.review, cat = { lacuna: ["Lacuna", "amber"], inconsistencia: ["Inconsistência", "red"], conferir: ["Conferir", "purple"] };
   box.innerHTML = `<div class="row" style="margin-top:14px"><h3 style="margin:0">Apontamentos (${r.apontamentos.length})</h3><span class="spacer"></span>${r.modo === "ia" ? `<span class="tag green">IA ao vivo · ${esc(r.modelo || "")}</span>` : `<span class="tag amber">Modo demonstração — regras</span>`}</div>
+    ${r.falha_ia ? `<p class="meta" style="color:var(--red)">IA indisponível, usando regras: ${esc(r.falha_ia)}</p>` : ""}
     <ul class="items">${r.apontamentos.map((a) => { const [l, c] = cat[a.categoria] || [a.categoria, ""]; return `<li><span class="tag ${c}">${esc(l)}</span> ${esc(a.texto)}${a.trecho ? `<div class="meta" style="margin-top:4px">Trecho: “${esc(a.trecho)}”</div>` : ""}<div>${(a.fontes || []).map(srcChip).join("")}</div></li>`; }).join("") || `<li class="empty">Nenhum apontamento.</li>`}</ul>
     <p class="hint">${esc(r.aviso)}</p>`;
 }
@@ -372,7 +385,7 @@ function casoHtml(c, full) {
     <div><h3>Documentos pendentes</h3><ul>${pe.map((d) => `<li>${esc(d.nome)}</li>`).join("") || "<li class='empty'>—</li>"}</ul></div></div>
     <h3>Orientações aplicáveis</h3><div>${(c.orientacoes_aplicaveis || []).map((o) => srcChip({ tipo: "orientacao", id: o.id, rotulo: o.id + " — " + o.titulo })).join("") || "<span class='empty'>—</span>"}</div>
     ${(c.minutas || []).length ? `<h3 style="margin-top:14px">Minutas</h3>${c.minutas.map((m) => `<div class="pre">${esc(m.texto)}</div><div class="meta">${fmtDate(m.criado_em)}</div>`).join("")}` : ""}
-    ${full ? `<h3 style="margin-top:14px">Relações no grafo de conhecimento</h3><table><thead><tr><th>Origem</th><th>Relação</th><th>Destino</th></tr></thead><tbody>${(c.relacoes || []).map((r) => `<tr><td>${esc(r.origem_tipo)} ${esc(r.origem_id)}</td><td>${esc(r.relacao)}</td><td>${r.destino_tipo === "caso" ? srcChip({ tipo: "caso", id: r.destino_id }) : esc(r.destino_tipo + " " + r.destino_id)}</td></tr>`).join("")}</tbody></table>` : `<p style="margin-top:14px"><a href="#/caso/${esc(c.id)}">Abrir página completa do caso, com relações →</a></p>`}`;
+    ${full ? `<details class="relations-details"><summary>Relações no grafo de conhecimento (${(c.relacoes || []).length})</summary><table><thead><tr><th>Origem</th><th>Relação</th><th>Destino</th></tr></thead><tbody>${(c.relacoes || []).map((r) => `<tr><td>${esc(r.origem_tipo)} ${esc(r.origem_id)}</td><td>${esc(r.relacao)}</td><td>${r.destino_tipo === "caso" ? srcChip({ tipo: "caso", id: r.destino_id }) : esc(r.destino_tipo + " " + r.destino_id)}</td></tr>`).join("")}</tbody></table></details>` : `<p style="margin-top:14px"><a href="#/caso/${esc(c.id)}">Abrir página completa do caso, com relações</a></p>`}`;
 }
 async function viewCaso(id) {
   const c = await api(`/api/casos/${encodeURIComponent(id)}`);
@@ -411,8 +424,8 @@ function renderJuiz() {
   const started = J.msgs.length > 0;
   el.innerHTML = `<div class="row"><h2>Simulador de Juiz</h2><span class="spacer"></span>${started ? `<span class="tag purple">Pergunta ${Math.min(J.feitas, J.max)} de ${J.max}</span>` : ""}${J.modo ? `<span class="tag">${J.modo === "ia" ? "IA ao vivo" : "Modo demonstração"}</span>` : ""}</div>
     <div class="alert warn"><strong>Treino</strong>${esc(J.aviso || "Simulação educacional: o Simulador de Juiz não é juiz, não prevê decisões e não substitui a avaliação de advogado(a) ou supervisor(a).")} A conversa não é salva.</div>
-    ${J.falha ? `<div class="alert warn"><strong>IA indisponível</strong>Resposta gerada por regras determinísticas.</div>` : ""}
-    <div class="chat">${J.msgs.map(juizMsgHtml).join("")}</div>
+    ${J.falha ? `<p class="meta ai-warning">IA indisponível, usando regras: ${esc(J.falha)}</p>` : ""}
+    <div class="chat">${J.msgs.map(juizMsgHtml).join("")}${J.busy ? `<div class="msg juiz loading"><div class="who">Juiz(a) simulado(a)</div><span class="spinner dark" aria-hidden="true"></span> Está formulando a pergunta…</div>` : ""}</div>
     ${!started ? `<button class="btn" id="j-iniciar" ${J.busy ? "disabled" : ""}>Iniciar simulação</button>`
       : J.encerrada ? `<button class="btn ghost" id="j-nova">Nova rodada</button>`
       : `<label for="j-resp">Sua resposta</label><textarea id="j-resp" placeholder="Responda com base nos fatos e documentos do caso" ${J.busy ? "disabled" : ""}></textarea>

@@ -302,7 +302,7 @@ def _history(body):
     return cleaned
 
 
-def simulate(case, body):
+def simulate(case, body, allow_ai=True, quota_failure=None):
     history = _history(body)
     previous_questions = sum(item["papel"] == "juiz" for item in history)
     last_answer = next((item["texto"] for item in reversed(history) if item["papel"] == "estagiario"), "")
@@ -314,7 +314,7 @@ def simulate(case, body):
     }
     should_end = bool(body.get("encerrar")) or previous_questions >= MAX_PERGUNTAS
 
-    if ai_provider.ai_enabled():
+    if ai_provider.ai_enabled() and allow_ai:
         try:
             from app.ai_provider import (
                 INSTRUCAO_ENCERRAR, INSTRUCAO_INICIAR, INSTRUCAO_RESPONDER,
@@ -387,7 +387,10 @@ def simulate(case, body):
             failure = (str(exc).strip() or exc.__class__.__name__)[:180]
             return _simulate_rules(case, body, history, previous_questions, elements, fact_codes, document_codes, minute_codes, orientation_codes, failure)
 
-    return _simulate_rules(case, body, history, previous_questions, elements, fact_codes, document_codes, minute_codes, orientation_codes, None)
+    return _simulate_rules(
+        case, body, history, previous_questions, elements, fact_codes, document_codes,
+        minute_codes, orientation_codes, quota_failure,
+    )
 
 
 def _simulate_rules(case, body, history, previous_questions, elements, fact_codes, document_codes, minute_codes, orientation_codes, failure):

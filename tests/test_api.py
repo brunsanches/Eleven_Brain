@@ -4,8 +4,17 @@ import pytest
 from fastapi.testclient import TestClient
 
 from app import ai_provider
-from app.main import app
+from app.main import app, reset_login_throttling
 from app.seed_data import DEMO_DEMANDA, DEMO_MINUTA
+
+
+@pytest.fixture(autouse=True)
+def reset_limiters():
+    ai_provider.reset_ai_quota()
+    reset_login_throttling()
+    yield
+    ai_provider.reset_ai_quota()
+    reset_login_throttling()
 
 
 @pytest.fixture
@@ -20,6 +29,15 @@ def client(tmp_path, monkeypatch):
 
 def _demo(client):
     return client.get("/api/demo").json()
+
+
+def test_ai_quota_sliding_window_is_scoped_by_key(monkeypatch):
+    monkeypatch.setenv("AI_RATE_LIMIT", "2")
+    monkeypatch.setenv("AI_RATE_WINDOW_S", "600")
+    assert ai_provider.consume_ai_quota("session-a") is True
+    assert ai_provider.consume_ai_quota("session-a") is True
+    assert ai_provider.consume_ai_quota("session-a") is False
+    assert ai_provider.consume_ai_quota("session-b") is True
 
 
 def test_demo_retrieval_freshness_and_exclusion(client):
@@ -161,6 +179,41 @@ def test_ai_validation_drops_unknown_sources_and_fallbacks_on_exception(client, 
     assert fallback["falha_ia"] == "Bedrock indisponível"
 
 
+def test_orientation_quota_falls_back_without_calling_bedrock(client, monkeypatch):
+    monkeypatch.setenv("AI_PROVIDER", "bedrock")
+    monkeypatch.setenv("AI_RATE_LIMIT", "30")
+    calls = []
+
+    def offline(system, user):
+        calls.append((system, user))
+        raise RuntimeError("offline")
+
+    monkeypatch.setattr(ai_provider, "converse", offline)
+    demand = _demo(client)["demanda"]
+    fallback = client.post("/api/orientacao", json={"demanda": demand}).json()
+    assert fallback["modo"] == "demonstracao"
+    assert "offline" in fallback["falha_ia"]
+
+    monkeypatch.setenv("AI_RATE_LIMIT", "0")
+    calls_before_quota = len(calls)
+    limited = client.post("/api/orientacao", json={"demanda": demand}).json()
+    assert limited["modo"] == "demonstracao"
+    assert limited["falha_ia"] == ai_provider.AI_QUOTA_MESSAGE
+    assert len(calls) == calls_before_quota
+
+
+def test_simulation_quota_falls_back_without_calling_bedrock(client, monkeypatch):
+    monkeypatch.setenv("AI_PROVIDER", "bedrock")
+    monkeypatch.setenv("AI_RATE_LIMIT", "0")
+    calls = []
+    monkeypatch.setattr(ai_provider, "converse", lambda *args, **kwargs: calls.append(True))
+
+    response = client.post("/api/casos/DJ-SINT-0001/simulacao", json={"historico": []}).json()
+    assert response["modo"] == "demonstracao"
+    assert response["falha_ia"] == ai_provider.AI_QUOTA_MESSAGE
+    assert calls == []
+
+
 def test_ai_retries_truncated_max_tokens_response_once(client, monkeypatch):
     monkeypatch.setenv("AI_PROVIDER", "bedrock")
     calls = []
@@ -216,6 +269,20 @@ def test_login_is_required_and_logout_ends_session(tmp_path, monkeypatch):
         assert anonymous.get("/api/casos").status_code == 200
         assert anonymous.post("/api/logout").status_code == 200
         assert anonymous.get("/api/casos").status_code == 401
+
+
+def test_login_throttles_after_ten_failed_attempts(tmp_path, monkeypatch):
+    monkeypatch.setenv("DB_PATH", str(tmp_path / "eleven_brain.db"))
+    with TestClient(app) as anonymous:
+        for _ in range(10):
+            assert anonymous.post(
+                "/api/login", json={"usuario": "ESTAGIARIO1", "senha": "incorreta"},
+            ).status_code == 401
+        response = anonymous.post(
+            "/api/login", json={"usuario": "ESTAGIARIO1", "senha": "DJXI"},
+        )
+        assert response.status_code == 429
+        assert response.json()["detail"] == "Muitas tentativas de login. Aguarde alguns minutos."
 
 
 def test_case_responsaveis_are_listed_filtered_and_updated(client):

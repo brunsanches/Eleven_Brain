@@ -92,7 +92,7 @@ Environment=AI_PROVIDER=bedrock
 Environment=BEDROCK_MODEL_ID={MODEL}
 Environment=AWS_DEFAULT_REGION={REGION}
 Environment=AWS_REGION={REGION}
-ExecStart=/opt/eleven-brain/.venv/bin/uvicorn app.main:app --host 0.0.0.0 --port 80 --workers 2
+ExecStart=/opt/eleven-brain/.venv/bin/uvicorn app.main:app --host 0.0.0.0 --port 80 --workers 1
 Restart=always
 [Install]
 WantedBy=multi-user.target

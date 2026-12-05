@@ -1,10 +1,13 @@
 import re
 import secrets
 import unicodedata
+from collections import deque
 from contextlib import asynccontextmanager
 from copy import deepcopy
 from datetime import date
 from pathlib import Path
+from threading import Lock
+from time import monotonic
 
 from fastapi import FastAPI, HTTPException, Request, Response
 from fastapi.responses import FileResponse, JSONResponse
@@ -39,6 +42,38 @@ app = FastAPI(
 )
 STATIC_DIR = Path(__file__).resolve().parent.parent / "static"
 PUBLIC_API_PATHS = {"/api/login", "/api/logout", "/api/me", "/api/status"}
+LOGIN_RATE_LIMIT = 10
+LOGIN_RATE_WINDOW_S = 600
+_login_attempts: dict[str, deque] = {}
+_login_attempts_lock = Lock()
+
+
+@app.get("/favicon.ico", include_in_schema=False)
+def favicon():
+    return FileResponse(STATIC_DIR / "favicon.svg", media_type="image/svg+xml")
+
+
+def _login_throttled(client_ip):
+    now = monotonic()
+    with _login_attempts_lock:
+        attempts = _login_attempts.setdefault(client_ip, deque())
+        while attempts and attempts[0] <= now - LOGIN_RATE_WINDOW_S:
+            attempts.popleft()
+        return len(attempts) >= LOGIN_RATE_LIMIT
+
+
+def _record_login_failure(client_ip):
+    now = monotonic()
+    with _login_attempts_lock:
+        attempts = _login_attempts.setdefault(client_ip, deque())
+        while attempts and attempts[0] <= now - LOGIN_RATE_WINDOW_S:
+            attempts.popleft()
+        attempts.append(now)
+
+
+def reset_login_throttling():
+    with _login_attempts_lock:
+        _login_attempts.clear()
 
 
 @app.middleware("http")
@@ -253,10 +288,14 @@ def api_status():
 
 
 @app.post("/api/login")
-def api_login(body: dict, response: Response):
+def api_login(body: dict, request: Request, response: Response):
+    client_ip = request.client.host if request.client else "unknown"
+    if _login_throttled(client_ip):
+        raise HTTPException(429, "Muitas tentativas de login. Aguarde alguns minutos.")
     username = body.get("usuario")
     password = body.get("senha")
     if not isinstance(username, str) or not isinstance(password, str):
+        _record_login_failure(client_ip)
         raise HTTPException(401, "Usuário ou senha inválidos")
     conn = get_connection()
     try:
@@ -265,7 +304,10 @@ def api_login(body: dict, response: Response):
             (username,),
         ).fetchone()
         if not row or not senha_valida(password, row["senha_hash"]):
+            _record_login_failure(client_ip)
             raise HTTPException(401, "Usuário ou senha inválidos")
+        with _login_attempts_lock:
+            _login_attempts.pop(client_ip, None)
         token = secrets.token_urlsafe(32)
         from datetime import datetime, timezone
         conn.execute(
@@ -418,7 +460,7 @@ def api_case(case_id: str):
 
 
 @app.post("/api/casos/{case_id}/simulacao")
-def api_simulation(case_id: str, body: dict):
+def api_simulation(case_id: str, body: dict, request: Request):
     if "encerrar" in body and not isinstance(body["encerrar"], bool):
         raise HTTPException(422, "encerrar deve ser booleano")
     conn = connect_readonly()
@@ -429,7 +471,9 @@ def api_simulation(case_id: str, body: dict):
     if not case:
         raise HTTPException(404, "Caso não encontrado")
     try:
-        return simulate_judge(case, body)
+        allow_ai = not ai_provider.ai_enabled() or ai_provider.consume_ai_quota(request.cookies.get("eb_sessao", ""))
+        failure = None if allow_ai or not ai_provider.ai_enabled() else ai_provider.AI_QUOTA_MESSAGE
+        return simulate_judge(case, body, allow_ai=allow_ai, quota_failure=failure)
     except ValueError as exc:
         raise HTTPException(422, str(exc)) from exc
 
@@ -514,7 +558,7 @@ def api_context(body: dict):
 
 
 @app.post("/api/orientacao")
-def api_orientation_suggestions(body: dict):
+def api_orientation_suggestions(body: dict, request: Request):
     demand = body.get("demanda")
     if not isinstance(demand, dict):
         raise HTTPException(422, "Informe a demanda")
@@ -525,13 +569,16 @@ def api_orientation_suggestions(body: dict):
     failure = None
     suggestions = deterministic
     if ai_provider.ai_enabled():
-        try:
-            generated = ai_provider.request_suggestions("orientacao", demand, context, deterministic)
-            suggestions = ai_provider.validate_ai_result("orientacao", generated, context, deterministic)
-            mode = "ia"
-            model = ai_provider.model_id()
-        except Exception as exc:
-            failure = (str(exc).strip() or exc.__class__.__name__)[:200]
+        if not ai_provider.consume_ai_quota(request.cookies.get("eb_sessao", "")):
+            failure = ai_provider.AI_QUOTA_MESSAGE
+        else:
+            try:
+                generated = ai_provider.request_suggestions("orientacao", demand, context, deterministic)
+                suggestions = ai_provider.validate_ai_result("orientacao", generated, context, deterministic)
+                mode = "ia"
+                model = ai_provider.model_id()
+            except Exception as exc:
+                failure = (str(exc).strip() or exc.__class__.__name__)[:200]
     response = {
         "modo": mode, "modelo": model, "contexto": context, **suggestions,
         "aviso": "Sugestões para revisão da equipe; não substituem análise de advogado(a).",
@@ -542,7 +589,7 @@ def api_orientation_suggestions(body: dict):
 
 
 @app.post("/api/revisar-minuta")
-def api_review_minute(body: dict):
+def api_review_minute(body: dict, request: Request):
     demand = body.get("demanda")
     minute = body.get("minuta")
     if not isinstance(demand, dict) or not isinstance(minute, str):
@@ -554,13 +601,16 @@ def api_review_minute(body: dict):
     failure = None
     observations = deterministic
     if ai_provider.ai_enabled():
-        try:
-            generated = ai_provider.request_suggestions("minuta", demand, context, deterministic, minute)
-            observations = ai_provider.validate_ai_result("minuta", generated, context, deterministic)
-            mode = "ia"
-            model = ai_provider.model_id()
-        except Exception as exc:
-            failure = (str(exc).strip() or exc.__class__.__name__)[:200]
+        if not ai_provider.consume_ai_quota(request.cookies.get("eb_sessao", "")):
+            failure = ai_provider.AI_QUOTA_MESSAGE
+        else:
+            try:
+                generated = ai_provider.request_suggestions("minuta", demand, context, deterministic, minute)
+                observations = ai_provider.validate_ai_result("minuta", generated, context, deterministic)
+                mode = "ia"
+                model = ai_provider.model_id()
+            except Exception as exc:
+                failure = (str(exc).strip() or exc.__class__.__name__)[:200]
     response = {
         "modo": mode, "modelo": model, "contexto": context,
         "apontamentos": observations,

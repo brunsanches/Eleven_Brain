@@ -1,6 +1,41 @@
 import json
 import os
 import re
+from collections import deque
+from threading import Lock
+from time import monotonic
+
+AI_QUOTA_MESSAGE = "Limite de uso da IA atingido nesta sessão; usando regras. Tente novamente em alguns minutos."
+_ai_quota: dict[str, deque] = {}
+_ai_quota_lock = Lock()
+
+
+def consume_ai_quota(key) -> bool:
+    try:
+        limit = int(os.environ.get("AI_RATE_LIMIT", "30"))
+    except ValueError:
+        limit = 30
+    try:
+        window = max(0.0, float(os.environ.get("AI_RATE_WINDOW_S", "600")))
+    except ValueError:
+        window = 600.0
+    if limit <= 0:
+        return False
+    now = monotonic()
+    with _ai_quota_lock:
+        calls = _ai_quota.setdefault(str(key), deque())
+        cutoff = now - window
+        while calls and calls[0] <= cutoff:
+            calls.popleft()
+        if len(calls) >= limit:
+            return False
+        calls.append(now)
+        return True
+
+
+def reset_ai_quota():
+    with _ai_quota_lock:
+        _ai_quota.clear()
 
 SYSTEM_ORIENTACAO = """Você é um assistente de apoio à triagem do Departamento Jurídico XI de Agosto, em um protótipo acadêmico com dados 100% sintéticos. Use EXCLUSIVAMENTE o CONTEXTO RECUPERADO (casos anteriores e orientações internas simuladas). Não invente fatos, documentos, fundamentos jurídicos, leis, jurisprudência ou fontes. Não preveja resultado nem probabilidade de êxito e não trate correlação como causa. Toda sugestão deve citar ao menos um id de fonte que esteja no contexto. Se o contexto não sustentar uma sugestão, não a inclua. Se houver poucos casos, conflito entre registros ou informação insuficiente, registre isso em "observacoes" e recomende revisão humana. Escreva em português do Brasil, como itens para revisão da equipe. Responda apenas com JSON válido no formato: {"informacoes_a_confirmar":[{"texto":"...","fontes":["ID"],"confianca":"sustentado|parcial"}],"documentos_a_solicitar":[...],"proximos_passos":[...],"observacoes":[...]}"""
 

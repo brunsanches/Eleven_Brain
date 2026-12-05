@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ELEVEN BRAIN — Cérebro DJ XI de Agosto</title>
+<link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/static/styles.css">
 </head>
 <body>
@@ -17,11 +18,11 @@
       </div>
     </div>
     <nav class="nav" id="nav">
-      <a href="#/inicio" data-route="inicio"><span class="ico">⌂</span>Início</a>
-      <a href="#/nova" data-route="nova"><span class="ico">＋</span>Nova demanda</a>
-      <a href="#/historico" data-route="historico"><span class="ico">☰</span>Histórico</a>
-      <a href="#/indicadores" data-route="indicadores"><span class="ico">▤</span>Indicadores</a>
-      <a href="#/orientacoes" data-route="orientacoes"><span class="ico">✎</span>Orientações</a>
+      <a href="#/inicio" data-route="inicio"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-6v-7h-4v7H4a1 1 0 0 1-1-1z"/></svg></span>Início</a>
+      <a href="#/nova" data-route="nova"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>Nova demanda</a>
+      <a href="#/historico" data-route="historico"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></span>Histórico</a>
+      <a href="#/indicadores" data-route="indicadores"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V5M4 19h16M8 15v-4m4 4V7m4 8v-6"/></svg></span>Indicadores</a>
+      <a href="#/orientacoes" data-route="orientacoes"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 16-.8 4.8L8 20l11-11-4-4zM13.5 6.5l4 4"/></svg></span>Orientações</a>
     </nav>
     <div class="sidebar-foot">
       <div class="user-box hidden" id="user-box"><span id="user-nome"></span><button class="btn ghost small" id="btn-sair">Sair</button></div>
@@ -31,7 +32,7 @@
   </aside>
   <div class="main">
     <header class="topbar">
-      <button class="menu-btn" id="menu-btn" aria-label="Abrir menu">☰</button>
+      <button class="menu-btn" id="menu-btn" aria-label="Abrir menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
       <div class="banner">Protótipo acadêmico — dados fictícios</div>
     </header>
     <main id="view" class="view"></main>
@@ -39,7 +40,7 @@
 </div>
 <div id="drawer-backdrop" class="drawer-backdrop hidden"></div>
 <aside id="drawer" class="drawer hidden" aria-live="polite">
-  <div class="drawer-head"><strong id="drawer-title">Fonte</strong><button class="btn ghost" id="drawer-close">Fechar ✕</button></div>
+  <div class="drawer-head"><strong id="drawer-title">Fonte</strong><button class="btn ghost" id="drawer-close">Fechar</button></div>
   <div id="drawer-body" class="drawer-body"></div>
 </aside>
 <div id="login" class="login hidden">

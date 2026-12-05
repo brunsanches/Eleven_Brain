@@ -52,12 +52,13 @@ tests/               pytest
 - `PUT /api/casos/{id}` mesmo body → caso completo; se `responsaveis` estiver ausente, mantém as atribuições atuais; lista vazia remove todas.
 - `PUT /api/casos/{id}/responsaveis` body `{"responsaveis":["ESTAGIARIO1"]}` → caso completo; lista vazia remove todas.
 - `POST /api/casos/{id}/simulacao` body `{"historico":[{"papel":"juiz"|"estagiario","texto":"..."}],"encerrar":false}`. Mantém apenas as últimas 20 entradas e limita cada texto a 2.000 caracteres. A conversa nunca é persistida e não altera o caso. Retorna modo, falha de IA opcional, aviso educacional, contador (máximo seis perguntas) e mensagem do juiz com pergunta, motivação, referências `{codigo,rotulo}`, fontes e indicador de informação insuficiente/encerramento.
-- `POST /api/login` body `{"usuario":"ESTAGIARIO1","senha":"DJXI"}` → `{"usuario":{"id","nome"}}` e cookie `eb_sessao` `HttpOnly`, `SameSite=Lax`, `path=/`.
+- `POST /api/login` body `{"usuario":"ESTAGIARIO1","senha":"DJXI"}` → `{"usuario":{"id","nome"}}` e cookie `eb_sessao` `HttpOnly`, `SameSite=Lax`, `path=/`; após 10 falhas do mesmo IP em 10 minutos, retorna 429 `Muitas tentativas de login. Aguarde alguns minutos.` até que a janela passe.
 - `POST /api/logout` apaga a sessão e limpa o cookie.
 - `GET /api/me` → `{"usuario":{"id","nome"}}` ou 401.
 - `GET /api/usuarios` → `{"usuarios":[{"id","nome","pode_entrar"}]}`.
 - Autenticação de demonstração é exigida para as demais rotas `/api/*`; `/api/login`, `/api/logout`, `/api/me`, `/api/status`, `/` e `/static/*` permanecem públicos. A conta `ESTAGIARIO1` / `DJXI` não é autenticação segura para produção.
-- O cookie de sessão não usa `Secure` no MVP HTTP; há somente uma senha de demonstração e não há limitação de tentativas. Não usar este mecanismo em produção.
+- O cookie de sessão não usa `Secure` no MVP HTTP; há somente uma senha de demonstração. A limitação de login é em memória por IP (10 falhas por 10 minutos) e não substitui autenticação ou proteção de produção.
+- Com `AI_PROVIDER=bedrock`, cada sessão pode fazer `AI_RATE_LIMIT` chamadas de IA por janela de `AI_RATE_WINDOW_S` segundos (padrões 30 e 600). Ao esgotar a cota, `/api/orientacao`, `/api/revisar-minuta` e `/api/casos/{id}/simulacao` usam as regras determinísticas, retornam `modo="demonstracao"` e informam a mensagem em `falha_ia`; o provedor não é chamado e a resposta não é 429.
 - Em `/api/contexto`, `/api/orientacao` e `/api/revisar-minuta`, cada caso semelhante contém `caso.responsaveis:[{id,nome}]`. Responsáveis nunca fazem parte do contexto compacto enviado ao Bedrock.
 - `POST /api/casos/{id}/simulacao` usa somente o caso aberto e suas orientações vigentes aplicáveis (sem casos semelhantes). As perguntas e respostas são exclusivamente recebidas no corpo de cada chamada e nunca persistidas.
   - Resposta:
@@ -95,9 +96,9 @@ tests/               pytest
  "requer_revisao_humana":true,
  "estatistica_comparavel":{"concluidos_com_resultado":n,"favoravel":n,"parcialmente_favoravel":n,"desfavoravel":n,"acordo":n,"amostra_suficiente":false}}
 ```
-- `POST /api/orientacao` body `{"demanda":{...},"excluir_caso_id":null}` → `{"modo","modelo","contexto":<resposta de /api/contexto>, "informacoes_a_confirmar":[item],"documentos_a_solicitar":[item],"proximos_passos":[item],"observacoes":[item],"aviso":"Sugestões para revisão da equipe; não substituem análise de advogado(a)."}`
+- `POST /api/orientacao` body `{"demanda":{...},"excluir_caso_id":null}` → `{"modo","modelo","contexto":<resposta de /api/contexto>, "informacoes_a_confirmar":[item],"documentos_a_solicitar":[item],"proximos_passos":[item],"observacoes":[item],"aviso":"Sugestões para revisão da equipe; não substituem análise de advogado(a).", "falha_ia":null|"mensagem"}`
   - `item` = `{"texto":"...","fontes":[{"tipo":"orientacao"|"caso","id":"ORI-SINT-LOC-02","rotulo":"Orientação: Caução..."}],"confianca":"sustentado"|"parcial"}` — item sem fonte NÃO é retornado.
-- `POST /api/revisar-minuta` body `{"demanda":{...},"minuta":"texto","excluir_caso_id":null}` → `{"modo","modelo","contexto","apontamentos":[{"categoria":"lacuna"|"inconsistencia"|"conferir","texto","trecho":null|"...","fontes":[...]}],"aviso":"Itens para revisão da equipe — não é instrução para protocolar a peça."}`
+- `POST /api/revisar-minuta` body `{"demanda":{...},"minuta":"texto","excluir_caso_id":null}` → `{"modo","modelo","contexto","apontamentos":[{"categoria":"lacuna"|"inconsistencia"|"conferir","texto","trecho":null|"...","fontes":[...]}],"aviso":"Itens para revisão da equipe — não é instrução para protocolar a peça.", "falha_ia":null|"mensagem"}`
 - `GET /api/indicadores?area=&tipo=` → 
 ```json
 {"data_dos_dados":"2026-11-28","filtros":{"area":null,"tipo":null},"total_filtrado":n,
