@@ -1,34 +1,74 @@
 import re
+import secrets
 import unicodedata
+from contextlib import asynccontextmanager
 from copy import deepcopy
 from datetime import date
 from pathlib import Path
 
-from fastapi import FastAPI, HTTPException
-from fastapi.responses import FileResponse
+from fastapi import FastAPI, HTTPException, Request, Response
+from fastapi.responses import FileResponse, JSONResponse
 from fastapi.staticfiles import StaticFiles
 
 from app import ai_provider
-from app.db import get_connection, rebuild_case_relations, serialize_orientation
+from app.db import (
+    case_responsaveis, connect, connect_readonly, get_connection, init_db, rebuild_case_relations,
+    rebuild_case_responsible_relations,
+    replace_case_responsaveis, senha_valida, serialize_orientation,
+)
 from app.generation import gerar_orientacao, revisar_minuta
 from app.indicators import calcular_indicadores
 from app.retrieval import recuperar_contexto
 from app.seed_data import DEMO_ALTERACOES, DEMO_DEMANDA, DEMO_MINUTA
+from app.simulador import simulate as simulate_judge
 from app.vocabulario import (
     AREAS, RESULTADOS, SITUACOES, TIPOS, documento_por_chave, documentos_catalogo,
     fato_por_chave, fatos_catalogo, vocabulario_publico,
 )
 
 
-app = FastAPI(title="ELEVEN BRAIN", description="Hub de conhecimento sintético do DJ XI de Agosto")
+@asynccontextmanager
+async def lifespan(_app):
+    init_db()
+    yield
+
+
+app = FastAPI(
+    title="ELEVEN BRAIN", description="Hub de conhecimento sintético do DJ XI de Agosto",
+    lifespan=lifespan,
+)
 STATIC_DIR = Path(__file__).resolve().parent.parent / "static"
+PUBLIC_API_PATHS = {"/api/login", "/api/logout", "/api/me", "/api/status"}
 
 
-def _case_summary(row):
-    return {key: row[key] for key in (
+@app.middleware("http")
+async def require_demo_login(request: Request, call_next):
+    path = request.url.path
+    if path.startswith("/api/") and path not in PUBLIC_API_PATHS:
+        token = request.cookies.get("eb_sessao")
+        user = None
+        if token:
+            conn = connect()
+            try:
+                row = conn.execute(
+                    """SELECT u.id,u.nome FROM sessoes s JOIN usuarios u ON u.id=s.usuario_id
+                       WHERE s.token=? AND u.ativo=1""",
+                    (token,),
+                ).fetchone()
+                user = dict(row) if row else None
+            finally:
+                conn.close()
+        if not user:
+            return JSONResponse(status_code=401, content={"detail": "Faça login para continuar"})
+        request.state.user = user
+    return await call_next(request)
+
+
+def _case_summary(row, conn):
+    return {**{key: row[key] for key in (
         "id", "area", "tipo_demanda", "resumo_fatos", "situacao", "resultado",
         "encaminhamento", "data_registro", "fonte",
-    )}
+    )}, "responsaveis": case_responsaveis(conn, row["id"])}
 
 
 def _case_full(conn, case_id):
@@ -65,6 +105,7 @@ def _case_full(conn, case_id):
     case.update({
         "fatos": facts, "documentos": docs, "minutas": minutes,
         "relacoes": relations, "orientacoes_aplicaveis": applicable,
+        "responsaveis": case_responsaveis(conn, case_id),
     })
     return case
 
@@ -96,6 +137,25 @@ def _valid_case_body(body):
         raise HTTPException(422, "Documento inválido para a área")
     if not isinstance(body.get("fatos_livres") or [], list):
         raise HTTPException(422, "fatos_livres deve ser uma lista")
+    responsaveis = None
+    if "responsaveis" in body:
+        responsaveis = body["responsaveis"]
+        if not isinstance(responsaveis, list) or any(not isinstance(value, str) for value in responsaveis):
+            raise HTTPException(422, "Responsável inválido")
+        responsaveis = list(dict.fromkeys(responsaveis))
+        if responsaveis:
+            conn = get_connection()
+            try:
+                found = {
+                    row["id"] for row in conn.execute(
+                        f"SELECT id FROM usuarios WHERE id IN ({','.join('?' for _ in responsaveis)})",
+                        responsaveis,
+                    )
+                }
+            finally:
+                conn.close()
+            if found != set(responsaveis):
+                raise HTTPException(422, "Responsável inválido")
     return {
         "area": area, "tipo_demanda": tipo, "resumo_fatos": body["resumo_fatos"].strip(),
         "questao_juridica": body["questao_juridica"].strip(),
@@ -105,6 +165,7 @@ def _valid_case_body(body):
         "fatos_livres": [str(item).strip() for item in (body.get("fatos_livres") or []) if str(item).strip()],
         "documentos_apresentados": list(dict.fromkeys(documents_presented)),
         "documentos_pendentes": list(dict.fromkeys(documents_pending)),
+        "responsaveis": responsaveis,
     }
 
 
@@ -169,6 +230,8 @@ def _save_case(body, case_id=None):
                 "INSERT INTO documentos(caso_id,chave,nome,status) VALUES (?,?,?,?)",
                 (identifier, key, entry["nome"], status),
             )
+        if payload["responsaveis"] is not None:
+            replace_case_responsaveis(conn, identifier, payload["responsaveis"])
         rebuild_case_relations(conn)
         conn.commit()
         return _case_full(conn, identifier)
@@ -189,6 +252,87 @@ def api_status():
     return ai_provider.status()
 
 
+@app.post("/api/login")
+def api_login(body: dict, response: Response):
+    username = body.get("usuario")
+    password = body.get("senha")
+    if not isinstance(username, str) or not isinstance(password, str):
+        raise HTTPException(401, "Usuário ou senha inválidos")
+    conn = get_connection()
+    try:
+        row = conn.execute(
+            "SELECT id,nome,senha_hash FROM usuarios WHERE id=? COLLATE NOCASE AND ativo=1",
+            (username,),
+        ).fetchone()
+        if not row or not senha_valida(password, row["senha_hash"]):
+            raise HTTPException(401, "Usuário ou senha inválidos")
+        token = secrets.token_urlsafe(32)
+        from datetime import datetime, timezone
+        conn.execute(
+            "INSERT INTO sessoes(token,usuario_id,criado_em) VALUES (?,?,?)",
+            (token, row["id"], datetime.now(timezone.utc).isoformat()),
+        )
+        conn.commit()
+        response.set_cookie(
+            "eb_sessao", token, httponly=True, samesite="lax", path="/", secure=False,
+        )
+        return {"usuario": {"id": row["id"], "nome": row["nome"]}}
+    finally:
+        conn.close()
+
+
+def _cookie_user(token):
+    if not token:
+        return None
+    conn = connect()
+    try:
+        row = conn.execute(
+            """SELECT u.id,u.nome FROM sessoes s JOIN usuarios u ON u.id=s.usuario_id
+               WHERE s.token=? AND u.ativo=1""",
+            (token,),
+        ).fetchone()
+        return dict(row) if row else None
+    finally:
+        conn.close()
+
+
+@app.get("/api/me")
+def api_me(request: Request):
+    user = _cookie_user(request.cookies.get("eb_sessao"))
+    if not user:
+        raise HTTPException(401, "Faça login para continuar")
+    return {"usuario": user}
+
+
+@app.post("/api/logout")
+def api_logout(request: Request, response: Response):
+    token = request.cookies.get("eb_sessao")
+    if token:
+        conn = get_connection()
+        try:
+            conn.execute("DELETE FROM sessoes WHERE token=?", (token,))
+            conn.commit()
+        finally:
+            conn.close()
+    response.delete_cookie("eb_sessao", path="/", httponly=True, samesite="lax", secure=False)
+    return {"ok": True}
+
+
+@app.get("/api/usuarios")
+def api_users():
+    conn = get_connection()
+    try:
+        return {"usuarios": [
+            {
+                "id": row["id"], "nome": row["nome"],
+                "pode_entrar": bool(row["ativo"] and row["senha_hash"]),
+            }
+            for row in conn.execute("SELECT id,nome,senha_hash,ativo FROM usuarios ORDER BY id")
+        ]}
+    finally:
+        conn.close()
+
+
 @app.get("/api/vocabulario")
 def api_vocabulary():
     return vocabulario_publico()
@@ -206,7 +350,7 @@ def api_dashboard():
             "em_analise": sum(1 for case in rows if case["situacao"] in ("Em triagem", "Em análise")),
             "em_andamento": sum(1 for case in rows if case["situacao"] == "Em andamento"),
             "concluidos": sum(1 for case in rows if case["situacao"] in ("Concluído", "Arquivado")),
-            "recentes": [_case_summary(case) for case in recent],
+            "recentes": [_case_summary(case, conn) for case in recent],
             "por_area": counts,
             "data_dos_dados": max(case["data_registro"] for case in rows) if rows else None,
         }
@@ -218,6 +362,7 @@ def api_dashboard():
 def api_cases(
     q: str = "", area: str | None = None, tipo: str | None = None,
     situacao: str | None = None, resultado: str | None = None,
+    responsavel: str | None = None,
 ):
     conn = get_connection()
     try:
@@ -230,6 +375,16 @@ def api_cases(
             if tipo and case["tipo_demanda"] != tipo:
                 continue
             if situacao and case["situacao"] != situacao:
+                continue
+            if responsavel == "sem_responsavel":
+                if conn.execute(
+                    "SELECT 1 FROM caso_responsaveis WHERE caso_id=? LIMIT 1", (case["id"],)
+                ).fetchone():
+                    continue
+            elif responsavel and not conn.execute(
+                "SELECT 1 FROM caso_responsaveis WHERE caso_id=? AND usuario_id=?",
+                (case["id"], responsavel),
+            ).fetchone():
                 continue
             if resultado == "sem_resultado" and case["resultado"] is not None:
                 continue
@@ -244,7 +399,7 @@ def api_cases(
                 ]
                 if not any(query in _normalize_search(value) for value in contents):
                     continue
-            matching.append(_case_summary(case))
+            matching.append(_case_summary(case, conn))
         return {"casos": matching, "total": len(matching)}
     finally:
         conn.close()
@@ -262,6 +417,23 @@ def api_case(case_id: str):
         conn.close()
 
 
+@app.post("/api/casos/{case_id}/simulacao")
+def api_simulation(case_id: str, body: dict):
+    if "encerrar" in body and not isinstance(body["encerrar"], bool):
+        raise HTTPException(422, "encerrar deve ser booleano")
+    conn = connect_readonly()
+    try:
+        case = _case_full(conn, case_id)
+    finally:
+        conn.close()
+    if not case:
+        raise HTTPException(404, "Caso não encontrado")
+    try:
+        return simulate_judge(case, body)
+    except ValueError as exc:
+        raise HTTPException(422, str(exc)) from exc
+
+
 @app.post("/api/casos")
 def api_create_case(body: dict):
     return _save_case(body)
@@ -270,6 +442,36 @@ def api_create_case(body: dict):
 @app.put("/api/casos/{case_id}")
 def api_update_case(case_id: str, body: dict):
     return _save_case(body, case_id)
+
+
+@app.put("/api/casos/{case_id}/responsaveis")
+def api_set_case_responsaveis(case_id: str, body: dict):
+    responsaveis = body.get("responsaveis")
+    if not isinstance(responsaveis, list) or any(not isinstance(value, str) for value in responsaveis):
+        raise HTTPException(422, "Responsável inválido")
+    responsaveis = list(dict.fromkeys(responsaveis))
+    conn = get_connection()
+    try:
+        if not conn.execute("SELECT 1 FROM casos WHERE id=?", (case_id,)).fetchone():
+            raise HTTPException(404, "Caso não encontrado")
+        if responsaveis:
+            found = {
+                row["id"] for row in conn.execute(
+                    f"SELECT id FROM usuarios WHERE id IN ({','.join('?' for _ in responsaveis)})",
+                    responsaveis,
+                )
+            }
+            if found != set(responsaveis):
+                raise HTTPException(422, "Responsável inválido")
+        replace_case_responsaveis(conn, case_id, responsaveis)
+        rebuild_case_responsible_relations(conn, case_id)
+        conn.commit()
+        return _case_full(conn, case_id)
+    except Exception:
+        conn.rollback()
+        raise
+    finally:
+        conn.close()
 
 
 @app.get("/api/orientacoes")

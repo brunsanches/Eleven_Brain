@@ -1,5 +1,8 @@
+import hashlib
+import hmac
 import json
 import os
+import secrets
 import sqlite3
 from pathlib import Path
 
@@ -38,10 +41,25 @@ CREATE TABLE IF NOT EXISTS relacoes (
     id INTEGER PRIMARY KEY AUTOINCREMENT, origem_tipo TEXT NOT NULL, origem_id TEXT NOT NULL,
     relacao TEXT NOT NULL, destino_tipo TEXT NOT NULL, destino_id TEXT NOT NULL, criado_em TEXT NOT NULL
 );
+CREATE TABLE IF NOT EXISTS usuarios (
+    id TEXT PRIMARY KEY, nome TEXT NOT NULL, senha_hash TEXT, ativo INTEGER NOT NULL DEFAULT 1
+);
+CREATE TABLE IF NOT EXISTS sessoes (
+    token TEXT PRIMARY KEY,
+    usuario_id TEXT NOT NULL REFERENCES usuarios(id) ON DELETE CASCADE,
+    criado_em TEXT NOT NULL
+);
+CREATE TABLE IF NOT EXISTS caso_responsaveis (
+    caso_id TEXT NOT NULL REFERENCES casos(id) ON DELETE CASCADE,
+    usuario_id TEXT NOT NULL REFERENCES usuarios(id),
+    PRIMARY KEY(caso_id, usuario_id)
+);
 CREATE INDEX IF NOT EXISTS idx_casos_categoria ON casos(area, tipo_demanda);
 CREATE INDEX IF NOT EXISTS idx_fatos_caso ON fatos(caso_id);
 CREATE INDEX IF NOT EXISTS idx_documentos_caso ON documentos(caso_id);
 CREATE INDEX IF NOT EXISTS idx_relacoes_origem ON relacoes(origem_tipo, origem_id);
+CREATE INDEX IF NOT EXISTS idx_sessoes_usuario ON sessoes(usuario_id);
+CREATE INDEX IF NOT EXISTS idx_caso_responsaveis_usuario ON caso_responsaveis(usuario_id, caso_id);
 """
 
 
@@ -58,8 +76,87 @@ def connect():
     return conn
 
 
+def connect_readonly():
+    uri = f"{db_path().resolve().as_uri()}?mode=ro"
+    conn = sqlite3.connect(uri, uri=True)
+    conn.row_factory = sqlite3.Row
+    conn.execute("PRAGMA foreign_keys = ON")
+    conn.execute("PRAGMA query_only = ON")
+    return conn
+
+
 def _json(value):
     return json.dumps(value, ensure_ascii=False)
+
+
+def _password_hash(password):
+    salt = secrets.token_bytes(16)
+    digest = hashlib.pbkdf2_hmac("sha256", password.encode("utf-8"), salt, 310_000)
+    return f"{salt.hex()}${digest.hex()}"
+
+
+def senha_valida(password, stored):
+    if not stored:
+        return False
+    try:
+        salt_hex, digest_hex = stored.split("$", 1)
+        salt = bytes.fromhex(salt_hex)
+        expected = bytes.fromhex(digest_hex)
+    except (ValueError, TypeError):
+        return False
+    actual = hashlib.pbkdf2_hmac("sha256", password.encode("utf-8"), salt, 310_000)
+    return hmac.compare_digest(actual, expected)
+
+
+def _seed_users(conn):
+    if conn.execute("SELECT COUNT(*) FROM usuarios").fetchone()[0]:
+        return False
+    users = [
+        ("ESTAGIARIO1", "Estagiário 1", _password_hash("DJXI")),
+        ("ESTAGIARIO2", "Estagiária 2", None),
+        ("ESTAGIARIO3", "Estagiário 3", None),
+        ("ESTAGIARIO4", "Estagiária 4", None),
+    ]
+    conn.executemany(
+        "INSERT INTO usuarios(id,nome,senha_hash,ativo) VALUES (?,?,?,1)", users,
+    )
+    return True
+
+
+def _seed_case_responsaveis(conn):
+    if conn.execute("SELECT COUNT(*) FROM caso_responsaveis").fetchone()[0]:
+        return False
+    assignment = {
+        "DJ-SINT-0001": ["ESTAGIARIO1"],
+        "DJ-SINT-0002": ["ESTAGIARIO2"],
+        "DJ-SINT-0003": ["ESTAGIARIO3"],
+        "DJ-SINT-0004": ["ESTAGIARIO4"],
+        "DJ-SINT-0005": ["ESTAGIARIO1", "ESTAGIARIO2"],
+        "DJ-SINT-0006": ["ESTAGIARIO2"],
+        "DJ-SINT-0007": ["ESTAGIARIO3"],
+        "DJ-SINT-0008": ["ESTAGIARIO1"],
+        "DJ-SINT-0009": ["ESTAGIARIO4"],
+        "DJ-SINT-0010": ["ESTAGIARIO2", "ESTAGIARIO3"],
+        "DJ-SINT-0011": ["ESTAGIARIO1"],
+        "DJ-SINT-0012": ["ESTAGIARIO4"],
+        "DJ-SINT-0013": ["ESTAGIARIO3"],
+        "DJ-SINT-0014": ["ESTAGIARIO2"],
+        "DJ-SINT-0015": ["ESTAGIARIO1", "ESTAGIARIO4"],
+        "DJ-SINT-0016": ["ESTAGIARIO4"],
+        "DJ-SINT-0017": ["ESTAGIARIO3"],
+        "DJ-SINT-0018": ["ESTAGIARIO2"],
+        "DJ-SINT-0019": ["ESTAGIARIO1"],
+        "DJ-SINT-0020": ["ESTAGIARIO4"],
+        "DJ-SINT-0021": ["ESTAGIARIO2"],
+        "DJ-SINT-0022": ["ESTAGIARIO3"],
+    }
+    for case_id, user_ids in assignment.items():
+        if conn.execute("SELECT 1 FROM casos WHERE id=?", (case_id,)).fetchone():
+            conn.executemany(
+                "INSERT INTO caso_responsaveis(caso_id,usuario_id) VALUES (?,?)",
+                [(case_id, user_id) for user_id in user_ids],
+            )
+    return True
 
 
 def _insert_case(conn, case):
@@ -132,6 +229,7 @@ def _add_case_relations(conn, case_id):
                    VALUES ('caso',?,'fato é semelhante a outro caso','caso',?,?)""",
                 (case_id, other["caso_id"], stamp),
             )
+    rebuild_case_responsible_relations(conn, case_id)
 
 
 def _seed(conn):
@@ -183,8 +281,14 @@ def init_db():
     conn = connect()
     try:
         conn.executescript(SCHEMA)
+        relations_changed = False
         if conn.execute("SELECT COUNT(*) FROM casos").fetchone()[0] == 0:
             _seed(conn)
+        _seed_users(conn)
+        if _seed_case_responsaveis(conn):
+            relations_changed = True
+        if relations_changed:
+            rebuild_case_relations(conn)
         conn.commit()
     finally:
         conn.close()
@@ -207,6 +311,42 @@ def rebuild_case_relations(conn):
             """INSERT INTO relacoes(origem_tipo,origem_id,relacao,destino_tipo,destino_id,criado_em)
                VALUES ('minuta',?,'minuta pertence ao caso','caso',?,?)""",
             (minute["id"], minute["caso_id"], stamp),
+        )
+
+
+def case_responsaveis(conn, case_id):
+    return [dict(row) for row in conn.execute(
+        """SELECT u.id,u.nome FROM caso_responsaveis cr
+           JOIN usuarios u ON u.id=cr.usuario_id
+           WHERE cr.caso_id=? ORDER BY u.id""",
+        (case_id,),
+    ).fetchall()]
+
+
+def replace_case_responsaveis(conn, case_id, user_ids):
+    conn.execute("DELETE FROM caso_responsaveis WHERE caso_id=?", (case_id,))
+    conn.executemany(
+        "INSERT INTO caso_responsaveis(caso_id,usuario_id) VALUES (?,?)",
+        [(case_id, user_id) for user_id in user_ids],
+    )
+
+
+def rebuild_case_responsible_relations(conn, case_id):
+    from datetime import datetime, timezone
+
+    conn.execute(
+        "DELETE FROM relacoes WHERE origem_tipo='caso' AND origem_id=? AND relacao='tem_responsavel'",
+        (case_id,),
+    )
+    stamp = datetime.now(timezone.utc).isoformat()
+    for responsible in conn.execute(
+        "SELECT usuario_id FROM caso_responsaveis WHERE caso_id=? ORDER BY usuario_id",
+        (case_id,),
+    ):
+        conn.execute(
+            """INSERT INTO relacoes(origem_tipo,origem_id,relacao,destino_tipo,destino_id,criado_em)
+               VALUES ('caso',?,'tem_responsavel','usuario',?,?)""",
+            (case_id, responsible["usuario_id"], stamp),
         )
 
 

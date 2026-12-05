@@ -14,7 +14,14 @@ def _source(kind, identifier, title=None):
 
 
 def _orientation_rows(contexto):
-    ids = [item["id"] for item in contexto.get("orientacoes", [])]
+    orientations = contexto.get("orientacoes", [])
+    required_fields = {
+        "documentos_exigidos", "informacoes_confirmar", "proximos_passos",
+        "checklist_peticao",
+    }
+    if all(required_fields.issubset(item) for item in orientations):
+        return sorted(orientations, key=lambda item: item["id"])
+    ids = [item["id"] for item in orientations]
     if not ids:
         return []
     conn = get_connection()

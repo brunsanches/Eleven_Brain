@@ -1,7 +1,7 @@
 import re
 import unicodedata
 
-from app.db import get_connection, serialize_orientation
+from app.db import case_responsaveis, get_connection, serialize_orientation
 from app.vocabulario import documento_por_chave, fato_por_chave
 
 
@@ -39,6 +39,7 @@ def _case_data(conn, case):
         "id", "area", "tipo_demanda", "resumo_fatos", "situacao", "resultado",
         "encaminhamento", "data_registro", "fonte",
     )}
+    summary["responsaveis"] = case_responsaveis(conn, case["id"])
     return summary, facts, docs
 
 

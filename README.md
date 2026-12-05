@@ -27,7 +27,19 @@ O banco é criado e preenchido com dados de demonstração na primeira solicita�
 | `AWS_REGION` ou `AWS_DEFAULT_REGION` | Região do Bedrock; padrão `us-east-1`. |
 | Credenciais AWS padrão | Variáveis `AWS_ACCESS_KEY_ID`/`AWS_SECRET_ACCESS_KEY`/`AWS_SESSION_TOKEN` ou role/perfil reconhecidos pelo SDK. |
 
-O SDK usa `bedrock-runtime.converse`, limite de 2.000 tokens, temperatura zero e timeout de leitura de 45 segundos. A integração é isolada em `app/ai_provider.py`. Para adicionar outro provedor, mantenha essa fronteira: implemente cliente, configuração e parsing ali, preservando a assinatura de `request_suggestions` e a validação de fontes no servidor. Não coloque chaves no código ou no repositório.
+O SDK usa `bedrock-runtime.converse`, limite de 4.096 tokens, temperatura zero e timeout de leitura de 45 segundos. A integração é isolada em `app/ai_provider.py`. Para adicionar outro provedor, mantenha essa fronteira: implemente cliente, configuração e parsing ali, preservando a assinatura de `request_suggestions` e a validação de fontes no servidor. Credenciais AWS e configuração Bedrock ficam somente no backend; nunca coloque chaves na SPA ou no repositório.
+
+## Login, responsáveis e Simulador de Juiz
+
+O login é somente para demonstração. A conta disponível é `ESTAGIARIO1` / `DJXI`; `ESTAGIARIO2`, `ESTAGIARIO3` e `ESTAGIARIO4` podem ser atribuídos a casos, mas não entram no sistema. As senhas são armazenadas com PBKDF2 e as sessões usam cookie `HttpOnly` e `SameSite=Lax`.
+
+**Essa autenticação não é segura para produção:** há uma única senha de demonstração, não há limitação de tentativas e o cookie não usa `Secure` porque o MVP roda por HTTP. Substitua o fluxo por SSO USP ou por um provedor como Amazon Cognito antes de qualquer uso real, além de configurar HTTPS e controles de acesso apropriados.
+
+Casos podem ter um ou mais responsáveis selecionados entre os quatro usuários fictícios. O histórico pode ser filtrado por responsável ou por casos sem responsável; a atribuição também aparece na página do caso e no grafo.
+
+O Simulador de Juiz é treinamento educacional, não é juiz, não prevê decisões e não substitui advogado(a) ou supervisor(a). Faz até seis perguntas, usa apenas o caso aberto e orientações internas aplicáveis, é somente leitura e mantém a conversa apenas na memória da SPA. O modo padrão gera perguntas por regras; com Bedrock habilitado, a IA recebe as fontes vinculadas, mas as referências retornadas são filtradas pelo servidor.
+
+Para habilitar IA, configure `AI_PROVIDER=bedrock`, `BEDROCK_MODEL_ID` e credenciais AWS por variáveis de ambiente ou role no backend. Não envie credenciais ou tokens do provedor ao navegador.
 
 ## Dados e relações
 
