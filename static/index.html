@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ELEVEN BRAIN — Cérebro DJ XI de Agosto</title>
+<link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+<div class="layout">
+  <aside class="sidebar" id="sidebar">
+    <div class="brand">
+      <div class="brand-mark">XI</div>
+      <div>
+        <div class="brand-name">ELEVEN BRAIN</div>
+        <div class="brand-sub">Cérebro DJ · XI de Agosto</div>
+      </div>
+    </div>
+    <nav class="nav" id="nav">
+      <a href="#/inicio" data-route="inicio"><span class="ico">⌂</span>Início</a>
+      <a href="#/nova" data-route="nova"><span class="ico">＋</span>Nova demanda</a>
+      <a href="#/historico" data-route="historico"><span class="ico">☰</span>Histórico</a>
+      <a href="#/indicadores" data-route="indicadores"><span class="ico">▤</span>Indicadores</a>
+      <a href="#/orientacoes" data-route="orientacoes"><span class="ico">✎</span>Orientações</a>
+    </nav>
+    <div class="sidebar-foot">
+      <div class="user-box hidden" id="user-box"><span id="user-nome"></span><button class="btn ghost small" id="btn-sair">Sair</button></div>
+      <div id="modo-ia" class="modo-ia">Verificando modo…</div>
+      <div class="sidebar-note">Ferramenta de apoio. Não substitui a análise de advogados(as).</div>
+    </div>
+  </aside>
+  <div class="main">
+    <header class="topbar">
+      <button class="menu-btn" id="menu-btn" aria-label="Abrir menu">☰</button>
+      <div class="banner">Protótipo acadêmico — dados fictícios</div>
+    </header>
+    <main id="view" class="view"></main>
+  </div>
+</div>
+<div id="drawer-backdrop" class="drawer-backdrop hidden"></div>
+<aside id="drawer" class="drawer hidden" aria-live="polite">
+  <div class="drawer-head"><strong id="drawer-title">Fonte</strong><button class="btn ghost" id="drawer-close">Fechar ✕</button></div>
+  <div id="drawer-body" class="drawer-body"></div>
+</aside>
+<div id="login" class="login hidden">
+  <form class="login-card" id="login-form">
+    <div class="brand">
+      <div class="brand-mark">XI</div>
+      <div>
+        <div class="brand-name">ELEVEN BRAIN</div>
+        <div class="brand-sub">Cérebro DJ · XI de Agosto</div>
+      </div>
+    </div>
+    <h1>Entrar</h1>
+    <p class="sub">Acesso de demonstração para estagiários(as).</p>
+    <label for="l-user">Usuário</label>
+    <input type="text" id="l-user" autocomplete="username" required>
+    <label for="l-pass">Senha</label>
+    <input type="password" id="l-pass" autocomplete="current-password" required>
+    <div id="login-erro" class="alert danger hidden"></div>
+    <button class="btn" type="submit">Entrar</button>
+    <p class="hint">Protótipo acadêmico — dados fictícios</p>
+  </form>
+</div>
+<script src="/static/app.js"></script>
+</body>
+</html>
