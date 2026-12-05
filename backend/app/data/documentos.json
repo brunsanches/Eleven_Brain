@@ -1,0 +1,21 @@
+{
+  "rg_cpf": "RG e CPF do assistido",
+  "comprovante_residencia": "Comprovante de residência",
+  "comprovante_renda": "Comprovante de renda familiar",
+  "declaracao_hipossuficiencia": "Declaração de hipossuficiência (justiça gratuita)",
+  "contrato_locacao": "Contrato de locação",
+  "notificacao_recebida": "Notificação recebida do locador",
+  "comprovantes_pagamento": "Comprovantes de pagamento de aluguéis",
+  "mandado_citacao": "Mandado de citação / cópia da petição do processo",
+  "conversas_acordo": "Registros de conversas sobre acordo de pagamento (WhatsApp, e-mail)",
+  "demonstrativo_debito": "Demonstrativo atualizado do débito",
+  "comprovante_propriedade": "Comprovante de propriedade do imóvel (matrícula ou IPTU)",
+  "dados_locatario": "Nome, CPF e endereço do locatário",
+  "documentos_garantia": "Documentos da garantia (fiador, caução ou seguro-fiança)",
+  "certidao_nascimento": "Certidão de nascimento dos filhos",
+  "comprovante_despesas_filhos": "Comprovantes de despesas dos filhos",
+  "dados_alimentante": "Dados do alimentante (endereço e local de trabalho)",
+  "carteira_trabalho": "Carteira de trabalho (CTPS digital)",
+  "termo_rescisao": "Termo de rescisão do contrato de trabalho",
+  "holerites": "Holerites dos últimos meses"
+}

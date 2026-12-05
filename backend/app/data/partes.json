@@ -1,0 +1,9 @@
+[
+  {"id": "PA-001", "nome": "Carlos Menezes", "casos": [{"caso": "4512", "papel": "assistido"}]},
+  {"id": "PA-002", "nome": "Imobiliária Horizonte", "casos": [{"caso": "4821", "papel": "parte_contraria"}, {"caso": "4390", "papel": "parte_contraria"}]},
+  {"id": "PA-003", "nome": "Marta Ribeiro", "casos": [{"caso": "4678", "papel": "parte_contraria"}]},
+  {"id": "PA-004", "nome": "José Antunes", "casos": [{"caso": "4512", "papel": "parte_contraria"}]},
+  {"id": "PA-005", "nome": "Roberto Lima", "casos": [{"caso": "4733", "papel": "parte_contraria"}]},
+  {"id": "PA-006", "nome": "Sandra Okada", "casos": [{"caso": "4601", "papel": "assistido"}]},
+  {"id": "PA-007", "nome": "Paulo Nogueira", "casos": [{"caso": "4805", "papel": "parte_contraria"}]}
+]

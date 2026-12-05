@@ -1,0 +1,7 @@
+.env
+.local_store.json
+__pycache__/
+node_modules/
+frontend/dist/
+infra/build/
+infra/outputs.json

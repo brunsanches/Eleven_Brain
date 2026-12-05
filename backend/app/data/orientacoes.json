@@ -1,0 +1,140 @@
+[
+  {
+    "id": "OI-LOC-INQ", "versao": "v1", "titulo": "Locação – Assistido locatário em atraso ou ameaçado de despejo",
+    "area": "Cível", "tipo_demanda": "locacao_inadimplencia", "polo": "locatario",
+    "vigente_desde": "2024-03-01", "revogada_em": "2025-08-01", "status": "publicada",
+    "documentos_obrigatorios": ["rg_cpf", "comprovante_residencia", "contrato_locacao", "notificacao_recebida", "comprovantes_pagamento"],
+    "perguntas_obrigatorias": [
+      {"campo": "citacao_judicial", "pergunta": "O assistido já foi citado em ação judicial (recebeu oficial de justiça ou carta do fórum)?"},
+      {"campo": "meses_atraso", "pergunta": "Quantos meses de aluguel estão em atraso?"}
+    ],
+    "proximos_passos": [
+      {"id": "P1", "quando": {}, "texto": "Calcular o débito em aberto com o assistido (meses, multa e encargos previstos no contrato)."},
+      {"id": "P2", "quando": {"citacao_judicial": false}, "texto": "Avaliar tentativa de acordo extrajudicial com o locador."},
+      {"id": "P3", "quando": {"citacao_judicial": true}, "texto": "Encaminhar ao orientador para avaliar contestação ou purgação da mora."}
+    ],
+    "gatilhos_revisao": [],
+    "trecho": "Orientação Interna DJ OI-LOC-INQ v1 (fictícia). Para assistidos locatários com aluguel em atraso, solicitar documentos pessoais, contrato, notificação e comprovantes de pagamento. Priorizar acordo quando não houver processo."
+  },
+  {
+    "id": "OI-LOC-INQ", "versao": "v2", "titulo": "Locação – Assistido locatário em atraso ou ameaçado de despejo",
+    "area": "Cível", "tipo_demanda": "locacao_inadimplencia", "polo": "locatario",
+    "vigente_desde": "2025-08-01", "revogada_em": null, "status": "publicada",
+    "documentos_obrigatorios": ["rg_cpf", "comprovante_residencia", "comprovante_renda", "declaracao_hipossuficiencia", "contrato_locacao", "notificacao_recebida", "comprovantes_pagamento"],
+    "documentos_condicionais": [
+      {"quando": {"citacao_judicial": true}, "documento": "mandado_citacao"},
+      {"quando": {"garantia": ["fiador", "caucao", "seguro"]}, "documento": "documentos_garantia"}
+    ],
+    "perguntas_obrigatorias": [
+      {"campo": "citacao_judicial", "pergunta": "O assistido já foi citado em ação judicial (recebeu oficial de justiça ou carta do fórum)?"},
+      {"campo": "contrato", "pergunta": "O contrato de locação é escrito ou verbal?"},
+      {"campo": "garantia", "pergunta": "Há garantia no contrato (fiador, caução ou seguro-fiança)?"},
+      {"campo": "meses_atraso", "pergunta": "Quantos meses de aluguel estão em atraso?"},
+      {"campo": "purgou_mora_24m", "pergunta": "O assistido já quitou atraso em juízo (purgação da mora) nos últimos 24 meses?"}
+    ],
+    "proximos_passos": [
+      {"id": "P1", "quando": {}, "texto": "Confirmar elegibilidade ao atendimento do DJ (renda familiar) e colher declaração de hipossuficiência."},
+      {"id": "P2", "quando": {}, "texto": "Calcular o débito em aberto com o assistido (meses, multa e encargos previstos no contrato)."},
+      {"id": "P3", "quando": {"citacao_judicial": false}, "texto": "Sem processo: avaliar resposta à notificação e proposta de acordo de pagamento com o locador."},
+      {"id": "P4", "quando": {"citacao_judicial": true}, "texto": "Com citação: encaminhar no mesmo dia ao orientador para avaliar contestação ou purgação da mora (art. 62, II, Lei 8.245/91)."},
+      {"id": "P5", "quando": {"contrato": "verbal"}, "texto": "Contrato verbal: reunir provas da relação locatícia (recibos, transferências, testemunhas)."}
+    ],
+    "gatilhos_revisao": [
+      {"id": "G1", "quando": {"citacao_judicial": true}, "nivel": "urgente", "mensagem": "Assistido já citado em ação judicial: há prazo processual correndo. Revisão do orientador no mesmo dia."},
+      {"id": "G2", "quando": {"purgou_mora_24m": true}, "nivel": "revisao", "mensagem": "Purgação da mora já usada nos últimos 24 meses: a emenda pode não ser admitida (art. 62, parágrafo único, Lei 8.245/91)."},
+      {"id": "G3", "quando": {"contrato": "verbal"}, "nivel": "revisao", "mensagem": "Contrato verbal: estratégia de prova precisa ser definida pelo orientador."}
+    ],
+    "trecho": "Orientação Interna DJ OI-LOC-INQ v2 (fictícia), vigente desde 01/08/2025, substitui a v1. Inclui comprovação de renda e declaração de hipossuficiência. Se o assistido já foi citado, o caso é urgente e deve ir ao orientador no mesmo dia para avaliar contestação ou purgação da mora (art. 62, II, Lei 8.245/91)."
+  },
+  {
+    "id": "OI-LOC-INQ", "versao": "v3", "titulo": "Locação – Assistido locatário em atraso ou ameaçado de despejo",
+    "area": "Cível", "tipo_demanda": "locacao_inadimplencia", "polo": "locatario",
+    "vigente_desde": null, "revogada_em": null, "status": "rascunho",
+    "base": "v2",
+    "documentos_obrigatorios": ["rg_cpf", "comprovante_residencia", "comprovante_renda", "declaracao_hipossuficiencia", "contrato_locacao", "notificacao_recebida", "comprovantes_pagamento", "conversas_acordo"],
+    "documentos_condicionais": [
+      {"quando": {"citacao_judicial": true}, "documento": "mandado_citacao"},
+      {"quando": {"garantia": ["fiador", "caucao", "seguro"]}, "documento": "documentos_garantia"}
+    ],
+    "perguntas_obrigatorias": [
+      {"campo": "citacao_judicial", "pergunta": "O assistido já foi citado em ação judicial (recebeu oficial de justiça ou carta do fórum)?"},
+      {"campo": "contrato", "pergunta": "O contrato de locação é escrito ou verbal?"},
+      {"campo": "garantia", "pergunta": "Há garantia no contrato (fiador, caução ou seguro-fiança)?"},
+      {"campo": "meses_atraso", "pergunta": "Quantos meses de aluguel estão em atraso?"},
+      {"campo": "purgou_mora_24m", "pergunta": "O assistido já quitou atraso em juízo (purgação da mora) nos últimos 24 meses?"},
+      {"campo": "acordo_informal", "pergunta": "Houve algum acordo informal de pagamento com o locador?"}
+    ],
+    "proximos_passos": [
+      {"id": "P1", "quando": {}, "texto": "Confirmar elegibilidade ao atendimento do DJ (renda familiar) e colher declaração de hipossuficiência."},
+      {"id": "P2", "quando": {}, "texto": "Calcular o débito em aberto com o assistido (meses, multa e encargos previstos no contrato)."},
+      {"id": "P3", "quando": {"citacao_judicial": false}, "texto": "Sem processo: avaliar resposta à notificação e proposta de acordo de pagamento com o locador."},
+      {"id": "P4", "quando": {"citacao_judicial": true}, "texto": "Com citação: encaminhar no mesmo dia ao orientador para avaliar contestação ou purgação da mora (art. 62, II, Lei 8.245/91)."},
+      {"id": "P5", "quando": {"contrato": "verbal"}, "texto": "Contrato verbal: reunir provas da relação locatícia (recibos, transferências, testemunhas)."}
+    ],
+    "gatilhos_revisao": [
+      {"id": "G1", "quando": {"citacao_judicial": true}, "nivel": "urgente", "mensagem": "Assistido já citado em ação judicial: há prazo processual correndo. Revisão do orientador no mesmo dia."},
+      {"id": "G2", "quando": {"purgou_mora_24m": true}, "nivel": "revisao", "mensagem": "Purgação da mora já usada nos últimos 24 meses: a emenda pode não ser admitida (art. 62, parágrafo único, Lei 8.245/91)."},
+      {"id": "G3", "quando": {"contrato": "verbal"}, "nivel": "revisao", "mensagem": "Contrato verbal: estratégia de prova precisa ser definida pelo orientador."}
+    ],
+    "trecho": "Orientação Interna DJ OI-LOC-INQ v3 (fictícia), substitui a v2. Acrescenta: solicitar registros de conversas sobre acordos de pagamento com o locador (WhatsApp, e-mail), que em casos anteriores foram decisivos para negociar ou contestar."
+  },
+  {
+    "id": "OI-LOC-LOC", "versao": "v1", "titulo": "Locação – Assistido locador com aluguéis em atraso",
+    "area": "Cível", "tipo_demanda": "locacao_inadimplencia", "polo": "locador",
+    "vigente_desde": "2025-02-01", "revogada_em": null, "status": "publicada",
+    "documentos_obrigatorios": ["rg_cpf", "comprovante_residencia", "comprovante_renda", "declaracao_hipossuficiencia", "contrato_locacao", "comprovante_propriedade", "demonstrativo_debito", "dados_locatario"],
+    "documentos_condicionais": [
+      {"quando": {"garantia": ["fiador", "caucao", "seguro"]}, "documento": "documentos_garantia"}
+    ],
+    "perguntas_obrigatorias": [
+      {"campo": "contrato", "pergunta": "O contrato de locação é escrito ou verbal?"},
+      {"campo": "garantia", "pergunta": "Há garantia no contrato (fiador, caução ou seguro-fiança)?"},
+      {"campo": "meses_atraso", "pergunta": "Quantos meses de aluguel estão em atraso?"}
+    ],
+    "proximos_passos": [
+      {"id": "P1", "quando": {}, "texto": "Confirmar elegibilidade ao atendimento do DJ (renda familiar) e colher declaração de hipossuficiência."},
+      {"id": "P2", "quando": {}, "texto": "Montar demonstrativo atualizado do débito."},
+      {"id": "P3", "quando": {}, "texto": "Preparar minuta de petição inicial de despejo por falta de pagamento cumulada com cobrança (art. 62, I, Lei 8.245/91), conferindo os requisitos do art. 319 do CPC."},
+      {"id": "P4", "quando": {"garantia": "nenhuma"}, "texto": "Sem garantia: avaliar pedido de liminar de desocupação (art. 59, §1º, IX, Lei 8.245/91)."},
+      {"id": "P5", "quando": {"garantia": "fiador"}, "texto": "Com fiador: avaliar inclusão do fiador no polo passivo da cobrança."}
+    ],
+    "gatilhos_revisao": [
+      {"id": "G1", "quando": {"contrato": "verbal"}, "nivel": "revisao", "mensagem": "Contrato verbal: estratégia de prova precisa ser definida pelo orientador."}
+    ],
+    "trecho": "Orientação Interna DJ OI-LOC-LOC v1 (fictícia). Para assistido locador (pequeno proprietário de baixa renda), preparar ação de despejo por falta de pagamento cumulada com cobrança. Sem garantia contratual, avaliar liminar de desocupação (art. 59, §1º, IX, Lei 8.245/91)."
+  },
+  {
+    "id": "OI-FAM-ALI", "versao": "v1", "titulo": "Família – Alimentos para filhos",
+    "area": "Família", "tipo_demanda": "alimentos", "polo": "alimentando",
+    "vigente_desde": "2024-06-01", "revogada_em": null, "status": "publicada",
+    "documentos_obrigatorios": ["rg_cpf", "comprovante_residencia", "comprovante_renda", "declaracao_hipossuficiencia", "certidao_nascimento", "comprovante_despesas_filhos", "dados_alimentante"],
+    "perguntas_obrigatorias": [],
+    "proximos_passos": [
+      {"id": "P1", "quando": {}, "texto": "Levantar despesas mensais dos filhos e renda estimada do alimentante."},
+      {"id": "P2", "quando": {}, "texto": "Preparar minuta de ação de alimentos."}
+    ],
+    "gatilhos_revisao": [],
+    "trecho": "Orientação Interna DJ OI-FAM-ALI v1 (fictícia). Ação de alimentos: certidões de nascimento, despesas dos filhos e dados do alimentante."
+  },
+  {
+    "id": "OI-TRAB-VERB", "versao": "v1", "titulo": "Trabalhista – Verbas rescisórias não pagas",
+    "area": "Trabalhista", "tipo_demanda": "verbas_rescisorias", "polo": "trabalhador",
+    "vigente_desde": "2024-06-01", "revogada_em": null, "status": "publicada",
+    "documentos_obrigatorios": ["rg_cpf", "comprovante_residencia", "carteira_trabalho", "termo_rescisao", "holerites"],
+    "perguntas_obrigatorias": [],
+    "proximos_passos": [
+      {"id": "P1", "quando": {}, "texto": "Conferir verbas pagas no termo de rescisão."},
+      {"id": "P2", "quando": {}, "texto": "Encaminhar ao orientador da área trabalhista."}
+    ],
+    "gatilhos_revisao": [],
+    "trecho": "Orientação Interna DJ OI-TRAB-VERB v1 (fictícia). Verbas rescisórias: CTPS, termo de rescisão e holerites."
+  },
+  {
+    "id": "OI-GERAL", "versao": "v1", "titulo": "Regras gerais de triagem do DJ",
+    "area": "Geral", "tipo_demanda": "geral", "polo": null,
+    "vigente_desde": "2024-01-01", "revogada_em": null, "status": "publicada",
+    "documentos_obrigatorios": [], "perguntas_obrigatorias": [], "proximos_passos": [],
+    "gatilhos_revisao": [],
+    "trecho": "Orientação Interna DJ OI-GERAL v1 (fictícia). (1) O DJ não pode atender as duas partes de um mesmo conflito: se a parte contrária já é ou foi assistida, o caso vai à coordenação antes de qualquer orientação. (2) Se não for possível identificar quem é o assistido no conflito (polo), a triagem fica pendente de revisão. (3) Toda orientação é apoio à triagem e não substitui a análise do orientador."
+  }
+]

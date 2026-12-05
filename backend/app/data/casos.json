@@ -1,0 +1,487 @@
+[
+ {
+  "id": "4821",
+  "data": "2025-12-03",
+  "area": "Cível",
+  "tipo_demanda": "locacao_inadimplencia",
+  "polo_assistido": "locatario",
+  "titulo": "Inadimplência em contrato de locação residencial",
+  "fatos": "Assistida, locatária, com 3 meses de aluguel em atraso após perda de emprego. Recebeu notificação extrajudicial da imobiliária para pagar em 30 dias sob pena de ação de despejo. Contrato escrito com fiador. Ainda não havia processo.",
+  "campos": {
+   "citacao_judicial": false,
+   "notificacao_extrajudicial": true,
+   "contrato": "escrito",
+   "garantia": "fiador",
+   "meses_atraso": 3,
+   "purgou_mora_24m": false
+  },
+  "documentos_apresentados": [
+   "rg_cpf",
+   "comprovante_residencia",
+   "contrato_locacao",
+   "notificacao_recebida"
+  ],
+  "documentos_solicitados_depois": [
+   "comprovantes_pagamento",
+   "comprovante_renda",
+   "documentos_garantia"
+  ],
+  "orientacao_aplicada": {
+   "id": "OI-LOC-INQ",
+   "versao": "v2"
+  },
+  "desfecho": "Acordo extrajudicial de parcelamento em 6 vezes, com anuência do fiador.",
+  "status": "Triado e encerrado",
+  "retornos": 2,
+  "parte_contraria": "Imobiliária Horizonte"
+ },
+ {
+  "id": "4678",
+  "data": "2025-11-28",
+  "area": "Cível",
+  "tipo_demanda": "locacao_inadimplencia",
+  "polo_assistido": "locatario",
+  "titulo": "Ação de despejo por inadimplência já ajuizada",
+  "fatos": "Assistido locatário com 4 meses em atraso. Foi citado em ação de despejo por falta de pagamento movida pela locadora. Contrato escrito sem garantia. Chegou ao DJ com a carta de citação.",
+  "campos": {
+   "citacao_judicial": true,
+   "notificacao_extrajudicial": false,
+   "contrato": "escrito",
+   "garantia": "nenhuma",
+   "meses_atraso": 4,
+   "purgou_mora_24m": false
+  },
+  "documentos_apresentados": [
+   "rg_cpf",
+   "contrato_locacao",
+   "mandado_citacao"
+  ],
+  "documentos_solicitados_depois": [
+   "comprovante_residencia",
+   "comprovantes_pagamento",
+   "declaracao_hipossuficiencia"
+  ],
+  "orientacao_aplicada": {
+   "id": "OI-LOC-INQ",
+   "versao": "v2"
+  },
+  "desfecho": "Encaminhado ao orientador no mesmo dia; purgação da mora requerida dentro do prazo.",
+  "status": "Triado e encerrado",
+  "retornos": 1,
+  "parte_contraria": "Marta Ribeiro"
+ },
+ {
+  "id": "4390",
+  "data": "2025-10-15",
+  "area": "Cível",
+  "tipo_demanda": "locacao_inadimplencia",
+  "polo_assistido": "locatario",
+  "titulo": "Rescisão contratual e despejo",
+  "fatos": "Locatária com 2 meses de atraso recebeu notificação para desocupar o imóvel. Contrato escrito com caução de 3 aluguéis. Dúvida se a caução pode ser usada para abater a dívida.",
+  "campos": {
+   "citacao_judicial": false,
+   "notificacao_extrajudicial": true,
+   "contrato": "escrito",
+   "garantia": "caucao",
+   "meses_atraso": 2,
+   "purgou_mora_24m": false
+  },
+  "documentos_apresentados": [
+   "rg_cpf",
+   "comprovante_residencia",
+   "contrato_locacao",
+   "notificacao_recebida",
+   "comprovantes_pagamento"
+  ],
+  "documentos_solicitados_depois": [
+   "documentos_garantia"
+  ],
+  "orientacao_aplicada": {
+   "id": "OI-LOC-INQ",
+   "versao": "v2"
+  },
+  "desfecho": "Negociação: caução abatida da dívida e entrega das chaves em 60 dias.",
+  "status": "Triado e encerrado",
+  "retornos": 1,
+  "parte_contraria": "Imobiliária Horizonte"
+ },
+ {
+  "id": "4211",
+  "data": "2025-06-10",
+  "area": "Cível",
+  "tipo_demanda": "locacao_inadimplencia",
+  "polo_assistido": "locatario",
+  "titulo": "Atraso de aluguel com contrato verbal",
+  "fatos": "Assistido aluga cômodo nos fundos de casa por acordo verbal. Está 2 meses atrasado e o locador ameaçou trocar a fechadura. Paga por transferência via Pix.",
+  "campos": {
+   "citacao_judicial": false,
+   "notificacao_extrajudicial": false,
+   "contrato": "verbal",
+   "garantia": "nenhuma",
+   "meses_atraso": 2,
+   "purgou_mora_24m": false
+  },
+  "documentos_apresentados": [
+   "rg_cpf",
+   "comprovante_residencia"
+  ],
+  "documentos_solicitados_depois": [
+   "comprovantes_pagamento",
+   "conversas_acordo"
+  ],
+  "orientacao_aplicada": {
+   "id": "OI-LOC-INQ",
+   "versao": "v1"
+  },
+  "desfecho": "Orientação sobre ilegalidade da troca de fechadura; acordo verbal de pagamento.",
+  "status": "Triado e encerrado",
+  "retornos": 3,
+  "parte_contraria": null
+ },
+ {
+  "id": "4733",
+  "data": "2025-09-02",
+  "area": "Cível",
+  "tipo_demanda": "locacao_inadimplencia",
+  "polo_assistido": "locatario",
+  "titulo": "Despejo com purgação anterior",
+  "fatos": "Locatária citada pela segunda vez em ação de despejo por falta de pagamento. Já havia purgado a mora em processo anterior há cerca de um ano. Contrato escrito com seguro-fiança.",
+  "campos": {
+   "citacao_judicial": true,
+   "notificacao_extrajudicial": false,
+   "contrato": "escrito",
+   "garantia": "seguro",
+   "meses_atraso": 3,
+   "purgou_mora_24m": true
+  },
+  "documentos_apresentados": [
+   "rg_cpf",
+   "contrato_locacao",
+   "mandado_citacao",
+   "comprovantes_pagamento"
+  ],
+  "documentos_solicitados_depois": [
+   "documentos_garantia",
+   "comprovante_renda"
+  ],
+  "orientacao_aplicada": {
+   "id": "OI-LOC-INQ",
+   "versao": "v2"
+  },
+  "desfecho": "Orientador avaliou que a emenda da mora não seria admitida; foco em acordo para desocupação com prazo.",
+  "status": "Triado e encerrado",
+  "retornos": 2,
+  "parte_contraria": "Roberto Lima"
+ },
+ {
+  "id": "4805",
+  "data": "2025-11-12",
+  "area": "Cível",
+  "tipo_demanda": "locacao_inadimplencia",
+  "polo_assistido": "locatario",
+  "titulo": "Acordo informal de pagamento descumprido pelo locador",
+  "fatos": "Locatário combinou por WhatsApp pagar o atraso em parcelas, mas o locador enviou notificação de despejo mesmo assim. As conversas foram decisivas para a negociação.",
+  "campos": {
+   "citacao_judicial": false,
+   "notificacao_extrajudicial": true,
+   "contrato": "escrito",
+   "garantia": "nenhuma",
+   "meses_atraso": 2,
+   "purgou_mora_24m": false,
+   "acordo_informal": true
+  },
+  "documentos_apresentados": [
+   "rg_cpf",
+   "comprovante_residencia",
+   "contrato_locacao",
+   "notificacao_recebida"
+  ],
+  "documentos_solicitados_depois": [
+   "conversas_acordo",
+   "comprovantes_pagamento"
+  ],
+  "orientacao_aplicada": {
+   "id": "OI-LOC-INQ",
+   "versao": "v2"
+  },
+  "desfecho": "Prints do WhatsApp comprovaram o acordo; locador retirou a notificação.",
+  "status": "Triado e encerrado",
+  "retornos": 2,
+  "parte_contraria": "Paulo Nogueira"
+ },
+ {
+  "id": "4550",
+  "data": "2025-07-21",
+  "area": "Cível",
+  "tipo_demanda": "locacao_inadimplencia",
+  "polo_assistido": "locatario",
+  "titulo": "Aluguel atrasado durante tratamento de saúde",
+  "fatos": "Assistida idosa com 1 mês de atraso por despesas médicas. Recebeu notificação da imobiliária. Contrato escrito com fiador (filho).",
+  "campos": {
+   "citacao_judicial": false,
+   "notificacao_extrajudicial": true,
+   "contrato": "escrito",
+   "garantia": "fiador",
+   "meses_atraso": 1,
+   "purgou_mora_24m": false
+  },
+  "documentos_apresentados": [
+   "rg_cpf",
+   "comprovante_residencia",
+   "contrato_locacao",
+   "notificacao_recebida",
+   "comprovantes_pagamento"
+  ],
+  "documentos_solicitados_depois": [
+   "comprovante_renda"
+  ],
+  "orientacao_aplicada": {
+   "id": "OI-LOC-INQ",
+   "versao": "v1"
+  },
+  "desfecho": "Acordo de pagamento em 2 parcelas.",
+  "status": "Triado e encerrado",
+  "retornos": 1,
+  "parte_contraria": null
+ },
+ {
+  "id": "4870",
+  "data": "2025-12-01",
+  "area": "Cível",
+  "tipo_demanda": "locacao_inadimplencia",
+  "polo_assistido": "locatario",
+  "titulo": "Citação em despejo com contrato verbal",
+  "fatos": "Assistido citado em ação de despejo; alega que o aluguel era combinado verbalmente e que pagava em dinheiro sem recibo.",
+  "campos": {
+   "citacao_judicial": true,
+   "notificacao_extrajudicial": false,
+   "contrato": "verbal",
+   "garantia": "nenhuma",
+   "meses_atraso": 5,
+   "purgou_mora_24m": false
+  },
+  "documentos_apresentados": [
+   "rg_cpf",
+   "mandado_citacao"
+  ],
+  "documentos_solicitados_depois": [
+   "comprovante_residencia",
+   "comprovantes_pagamento",
+   "declaracao_hipossuficiencia"
+  ],
+  "orientacao_aplicada": {
+   "id": "OI-LOC-INQ",
+   "versao": "v2"
+  },
+  "desfecho": "Em análise pelo orientador; levantamento de testemunhas.",
+  "status": "Em revisão",
+  "retornos": 1,
+  "parte_contraria": null
+ },
+ {
+  "id": "4512",
+  "data": "2025-05-08",
+  "area": "Cível",
+  "tipo_demanda": "locacao_inadimplencia",
+  "polo_assistido": "locador",
+  "titulo": "Pequeno locador com inquilino inadimplente",
+  "fatos": "Assistido, aposentado, aluga a única casa dos fundos como complemento de renda. Inquilino não paga há 4 meses. Contrato escrito sem garantia.",
+  "campos": {
+   "citacao_judicial": false,
+   "notificacao_extrajudicial": true,
+   "contrato": "escrito",
+   "garantia": "nenhuma",
+   "meses_atraso": 4,
+   "purgou_mora_24m": null
+  },
+  "documentos_apresentados": [
+   "rg_cpf",
+   "contrato_locacao",
+   "comprovante_propriedade"
+  ],
+  "documentos_solicitados_depois": [
+   "demonstrativo_debito",
+   "dados_locatario",
+   "comprovante_renda"
+  ],
+  "orientacao_aplicada": {
+   "id": "OI-LOC-LOC",
+   "versao": "v1"
+  },
+  "desfecho": "Ação de despejo com pedido de liminar ajuizada; liminar deferida.",
+  "status": "Triado e encerrado",
+  "retornos": 2,
+  "parte_contraria": "José Antunes"
+ },
+ {
+  "id": "4601",
+  "data": "2025-08-19",
+  "area": "Cível",
+  "tipo_demanda": "locacao_inadimplencia",
+  "polo_assistido": "locador",
+  "titulo": "Locadora com fiador e inquilino em atraso",
+  "fatos": "Assistida aluga apartamento herdado; inquilino com 3 meses de atraso; contrato com fiador.",
+  "campos": {
+   "citacao_judicial": false,
+   "notificacao_extrajudicial": true,
+   "contrato": "escrito",
+   "garantia": "fiador",
+   "meses_atraso": 3,
+   "purgou_mora_24m": null
+  },
+  "documentos_apresentados": [
+   "rg_cpf",
+   "contrato_locacao",
+   "comprovante_propriedade",
+   "demonstrativo_debito",
+   "documentos_garantia"
+  ],
+  "documentos_solicitados_depois": [
+   "dados_locatario"
+  ],
+  "orientacao_aplicada": {
+   "id": "OI-LOC-LOC",
+   "versao": "v1"
+  },
+  "desfecho": "Ação de despejo cumulada com cobrança contra locatário e fiador.",
+  "status": "Triado e encerrado",
+  "retornos": 1,
+  "parte_contraria": null
+ },
+ {
+  "id": "4702",
+  "data": "2025-10-01",
+  "area": "Cível",
+  "tipo_demanda": "locacao_inadimplencia",
+  "polo_assistido": "locador",
+  "titulo": "Locador com contrato verbal",
+  "fatos": "Assistido aluga quarto por acordo verbal e o inquilino parou de pagar há 3 meses.",
+  "campos": {
+   "citacao_judicial": false,
+   "notificacao_extrajudicial": false,
+   "contrato": "verbal",
+   "garantia": "nenhuma",
+   "meses_atraso": 3,
+   "purgou_mora_24m": null
+  },
+  "documentos_apresentados": [
+   "rg_cpf",
+   "comprovante_propriedade"
+  ],
+  "documentos_solicitados_depois": [
+   "demonstrativo_debito",
+   "dados_locatario"
+  ],
+  "orientacao_aplicada": {
+   "id": "OI-LOC-LOC",
+   "versao": "v1"
+  },
+  "desfecho": "Orientador definiu prova por recibos e testemunhas.",
+  "status": "Triado e encerrado",
+  "retornos": 2,
+  "parte_contraria": null
+ },
+ {
+  "id": "4415",
+  "data": "2025-04-14",
+  "area": "Família",
+  "tipo_demanda": "alimentos",
+  "polo_assistido": "alimentando",
+  "titulo": "Alimentos para dois filhos",
+  "fatos": "Mãe solicita pensão alimentícia para dois filhos; pai trabalha com carteira assinada.",
+  "campos": {},
+  "documentos_apresentados": [
+   "rg_cpf",
+   "certidao_nascimento"
+  ],
+  "documentos_solicitados_depois": [
+   "comprovante_despesas_filhos",
+   "dados_alimentante"
+  ],
+  "orientacao_aplicada": {
+   "id": "OI-FAM-ALI",
+   "versao": "v1"
+  },
+  "desfecho": "Ação de alimentos ajuizada.",
+  "status": "Triado e encerrado",
+  "retornos": 2,
+  "parte_contraria": null
+ },
+ {
+  "id": "4888",
+  "data": "2025-11-20",
+  "area": "Família",
+  "tipo_demanda": "alimentos",
+  "polo_assistido": "alimentando",
+  "titulo": "Família – Guarda e alimentos",
+  "fatos": "Pai pede revisão da guarda e alimentos após mudança de cidade da mãe.",
+  "campos": {},
+  "documentos_apresentados": [
+   "rg_cpf",
+   "certidao_nascimento"
+  ],
+  "documentos_solicitados_depois": [
+   "comprovante_renda"
+  ],
+  "orientacao_aplicada": {
+   "id": "OI-FAM-ALI",
+   "versao": "v1"
+  },
+  "desfecho": "Em análise.",
+  "status": "Em revisão",
+  "retornos": 1,
+  "parte_contraria": null
+ },
+ {
+  "id": "4799",
+  "data": "2025-11-28",
+  "area": "Trabalhista",
+  "tipo_demanda": "verbas_rescisorias",
+  "polo_assistido": "trabalhador",
+  "titulo": "Contrato de trabalho – verbas rescisórias",
+  "fatos": "Trabalhadora demitida sem receber verbas rescisórias; empresa alega dificuldade financeira.",
+  "campos": {},
+  "documentos_apresentados": [
+   "rg_cpf",
+   "carteira_trabalho"
+  ],
+  "documentos_solicitados_depois": [
+   "termo_rescisao",
+   "holerites"
+  ],
+  "orientacao_aplicada": {
+   "id": "OI-TRAB-VERB",
+   "versao": "v1"
+  },
+  "desfecho": "Encaminhada à área trabalhista.",
+  "status": "Triado e encerrado",
+  "retornos": 1,
+  "parte_contraria": null
+ },
+ {
+  "id": "4300",
+  "data": "2025-03-30",
+  "area": "Trabalhista",
+  "tipo_demanda": "verbas_rescisorias",
+  "polo_assistido": "trabalhador",
+  "titulo": "Horas extras e verbas rescisórias",
+  "fatos": "Trabalhador de restaurante dispensado, com horas extras não pagas.",
+  "campos": {},
+  "documentos_apresentados": [
+   "rg_cpf",
+   "carteira_trabalho",
+   "holerites"
+  ],
+  "documentos_solicitados_depois": [
+   "termo_rescisao"
+  ],
+  "orientacao_aplicada": {
+   "id": "OI-TRAB-VERB",
+   "versao": "v1"
+  },
+  "desfecho": "Reclamação trabalhista ajuizada.",
+  "status": "Triado e encerrado",
+  "retornos": 1,
+  "parte_contraria": null
+ }
+]
