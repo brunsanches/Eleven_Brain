@@ -56,7 +56,7 @@ SCHEMA_REDACAO = {
     "type": "object",
     "properties": {
         "recomendacao": {"type": "string", "description": "2 a 3 frases para o estagiário, em português, sem dar parecer jurídico definitivo."},
-        "justificativas": {"type": "array", "items": {"type": "object", "properties": {
+        "justificativas": {"type": "array", "description": "No máximo 4 itens, cada um com 1 frase curta.", "items": {"type": "object", "properties": {
             "texto": {"type": "string"}, "fontes": {"type": "array", "items": {"type": "string"}}},
             "required": ["texto", "fontes"]}},
         "por_que_mudou": {"type": ["string", "null"], "description": "Se houver 'mudancas', explique em 1 a 2 frases o motivo, citando a fonte. Caso contrário, null."},
