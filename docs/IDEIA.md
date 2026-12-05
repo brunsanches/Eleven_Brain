@@ -110,20 +110,36 @@ Selo fixo: "Dados fictícios — apoio à triagem, não é parecer".
 | IA + integração | Bedrock (Claude + embeddings), prompts, tool use/MCP, testes das rodadas |
 | Interface + pitch | Telas (Streamlit ou React do mockup), slides, vídeo de backup |
 
-## 10. Cronograma sugerido (ajustar ao horário do evento)
+## 10. Cronograma (entrega às 18h)
 
-| Bloco | Meta |
+| Horário | Meta |
 |---|---|
-| H0–H1 | Fechar decisões (seção 11), esquema de dados, primeiras orientações |
-| H1–H3 | Base fictícia pronta; camada de busca + regras rodando no terminal |
-| H3–H4 | Claude integrado; rodadas 1 e 2 funcionando de ponta a ponta |
-| H4–H5 | Interface; rodada 3; preencher tabela de evidências |
-| H5–H6 | Slides, ensaio cronometrado, gravar vídeo de backup |
+| 13:45–14:15 | Esquema de dados fechado; React do mockup no repositório; Bedrock testado pela equipe |
+| 14:15–15:15 | 3–4 orientações (com versões) + 20–30 casos fictícios; API da camada (busca + regras) rodando |
+| 15:15–16:15 | Claude integrado à API; front React chamando a API; rodadas 1 e 2 de ponta a ponta |
+| 16:15–17:00 | Rodada 3, fontes clicáveis, semáforo de revisão; preencher tabela de evidências |
+| 17:00–17:30 | Slides (4) e gravação do vídeo de backup |
+| 17:30–18:00 | Ensaio cronometrado (4 min) e envio |
 
-## 11. Decisões em aberto
+**Ponto de corte às 16:15:** se a rodada 2 não estiver funcionando de ponta a ponta, congelar novas telas e focar nela.
 
-1. Lado principal da demo: **inquilino** (mais realista para o DJ) ou locador?
-2. Interface: **Streamlit** (rápido) ou o React do mockup?
-3. Camada: código próprio (recomendado) ou Bedrock Knowledge Base gerenciada?
-4. Quem do grupo valida o conteúdo jurídico?
-5. Prazo final de entrega do evento?
+## 11. Decisões tomadas
+
+| Tema | Decisão |
+|---|---|
+| Foco | Plataforma feita especificamente para o DJ: o assistido do DJ é o centro; o polo (inquilino/locador) é campo do caso. Demo principal: assistido **inquilino** |
+| Interface | **React do mockup** |
+| Camada de contexto | **Código próprio** (API em Python/FastAPI + Bedrock) |
+| Validação do conteúdo | **Estagiário administrativo** (recomendado: um estagiário de Direito ou orientador revisar as orientações fictícias antes do pitch) |
+| Entrega | **18h** |
+
+### Arquitetura escolhida
+
+```
+frontend/ (React do mockup)  ──HTTP──▶  api/ (FastAPI)
+                                          ├─ /triagem   relato → campos → contexto → orientação
+                                          ├─ /fontes/:id abre o trecho da fonte
+                                          └─ camada: busca + regras + Bedrock (Claude, embeddings)
+data/casos.json · data/orientacoes/*.md · data/partes.json
+```
+Credenciais AWS só em variáveis de ambiente locais (`.env` no `.gitignore`), nunca no repositório.
