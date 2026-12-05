@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body { font-family: Inter, system-ui, sans-serif; color: #1c1b29; }
+.card { @apply bg-white border border-slate-200/80 rounded-xl shadow-[0_1px_3px_rgba(30,20,80,0.06)]; }
+.btn { @apply inline-flex items-center gap-2 rounded-lg bg-brand-600 hover:bg-brand-700 text-white font-medium px-4 py-2.5 text-sm transition disabled:opacity-50; }
+.btn-ghost { @apply inline-flex items-center gap-2 rounded-lg border border-slate-200 bg-white hover:bg-slate-50 text-slate-700 font-medium px-3 py-2 text-sm transition; }
+.chip { @apply inline-flex items-center rounded-md bg-slate-100 text-slate-600 text-xs px-2.5 py-1; }
+@media print { aside, .no-print { display: none !important; } main { padding: 0 !important; } }
