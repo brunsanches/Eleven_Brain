@@ -4,6 +4,12 @@ Hub de conhecimento do Departamento Jurídico XI de Agosto para apoiar a triagem
 
 **Todos os registros, pessoas, documentos, orientações e minutas deste repositório são fictícios e sintéticos.** Não há nomes reais, CPFs nem números reais de processos.
 
+## Vídeo de demonstração
+
+[![Demonstração do 11BRAIN](docs/video/11BRAIN_demo_capa.jpg)](docs/video/11BRAIN_demo.mp4)
+
+[Assista ao vídeo narrado (1min34s)](docs/video/11BRAIN_demo.mp4): login, painel, nova demanda, casos semelhantes, documentos e fontes, revisão de minuta, Juíza Têmis, chat com IA e indicadores, gravados no MVP publicado na AWS. Legendas em [`11BRAIN_demo.srt`](docs/video/11BRAIN_demo.srt).
+
 ## Stack e execução
 
 O projeto parte sem uma stack anterior. Usa Python 3.10, FastAPI e Uvicorn para uma API pequena com documentação OpenAPI, `sqlite3` da biblioteca padrão para persistência local simples e boto3 somente para a integração Bedrock opcional. O modo padrão é determinístico e não exige credenciais nem chamadas externas.
