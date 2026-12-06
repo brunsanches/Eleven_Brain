@@ -1,0 +1,39 @@
+1
+00:00:00,250 --> 00:00:11,242
+E se o conhecimento do DJ estivesse vivo? Este é o 11BRAIN: uma camada de apoio à triagem do Departamento Jurídico XI de Agosto.
+
+2
+00:00:11,942 --> 00:00:19,862
+Em uma só tela, a equipe acompanha os casos cadastrados: em análise, em andamento e concluídos.
+
+3
+00:00:20,562 --> 00:00:27,762
+Ao cadastrar uma nova demanda, o sistema organiza fatos, documentos e responsáveis.
+
+4
+00:00:28,462 --> 00:00:35,734
+Em seguida, busca casos semelhantes no acervo e explica por que cada um foi recuperado.
+
+5
+00:00:36,434 --> 00:00:46,034
+Ele mostra documentos que podem estar faltando, informações a confirmar e próximos passos. Sempre com fontes.
+
+6
+00:00:46,734 --> 00:00:54,942
+Na revisão de minuta, aponta lacunas e inconsistências para a equipe conferir, sem decidir pelo advogado.
+
+7
+00:00:55,642 --> 00:01:02,914
+A Juíza Têmis transforma o processo em um treino educacional, fazendo perguntas críticas sobre o caso.
+
+8
+00:01:03,614 --> 00:01:11,606
+No chat, a IA responde com base no acervo e cita fontes verificáveis.
+
+9
+00:01:12,306 --> 00:01:21,762
+Nos indicadores, os resultados aparecem apenas como histórico descritivo. Nunca como probabilidade de vitória.
+
+10
+00:01:22,462 --> 00:01:31,846
+11BRAIN. Memória, contexto e apoio à decisão, com a revisão humana no centro.

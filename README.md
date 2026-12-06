@@ -43,6 +43,8 @@ Ele combina o acervo de casos anteriores, orientações internas e uma busca det
   <img src="docs/assets/demo.gif" alt="Demonstração do ELEVEN BRAIN: painel, nova demanda, casos semelhantes, revisão de minuta, juiz simulado, chat e indicadores" width="92%">
   <br>
   <sub>Prévia acelerada (4×) do vídeo narrado de 1min34s gravado no MVP publicado na AWS.</sub>
+  <br><br>
+  <a href="docs/video/11BRAIN_demo.mp4"><b>▶️ Assista ao vídeo narrado completo (1min34s)</b></a> · <a href="docs/video/11BRAIN_demo.srt">legendas</a>
 </div>
 
 ## ✨ Funcionalidades
