@@ -3,7 +3,7 @@
 <img src="docs/assets/banner.svg" alt="ELEVEN BRAIN — Memória, contexto e apoio à decisão" width="100%">
 
 <a href="#-sobre-o-projeto">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&duration=3200&pause=900&color=6D4AFF&center=true&vCenter=true&width=760&lines=E+se+o+conhecimento+do+DJ+estivesse+vivo%3F;Busca+casos+semelhantes+e+explica+o+porqu%C3%AA;Aponta+documentos+pendentes+%E2%80%94+sempre+com+fontes;Revisa+minutas+sem+decidir+pelo+advogado;Treina+estagi%C3%A1rios+com+um+juiz+simulado" alt="Frases animadas sobre o ELEVEN BRAIN">
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&duration=3200&pause=900&color=6D4AFF&center=true&vCenter=true&width=760&lines=E+se+o+conhecimento+do+DJ+estivesse+vivo%3F;Nascido+em+um+hackathon+na+USP;Busca+casos+semelhantes+e+explica+o+porqu%C3%AA;Aponta+documentos+pendentes+%E2%80%94+sempre+com+fontes;Revisa+minutas+sem+decidir+pelo+advogado;Treina+estagi%C3%A1rios+com+um+juiz+simulado" alt="Frases animadas sobre o ELEVEN BRAIN">
 </a>
 
 <p>
@@ -16,6 +16,7 @@
 </p>
 
 <p>
+  <a href="#-como-tudo-começou">Origem</a> ·
   <a href="#-demonstração">Demonstração</a> ·
   <a href="#-funcionalidades">Funcionalidades</a> ·
   <a href="#-como-funciona">Como funciona</a> ·
@@ -36,6 +37,12 @@ Ele combina o acervo de casos anteriores, orientações internas e uma busca det
 
 > [!IMPORTANT]
 > **Protótipo acadêmico.** Todos os registros, pessoas, documentos, orientações e minutas deste repositório são **fictícios e sintéticos**. Não há nomes reais, CPFs nem números reais de processos. A ferramenta **não substitui** a análise de advogados(as) e supervisores(as).
+
+## 💡 Como tudo começou
+
+O ELEVEN BRAIN nasceu em um **hackathon na USP**. A ideia foi atacar um problema real do Departamento Jurídico XI de Agosto: não perder o conhecimento acumulado a cada caso atendido, já que, quando estagiários(as) se formam e saem, vão embora junto o contexto das demandas, os documentos que costumam faltar e as orientações aplicadas.
+
+A pergunta que guiou o time durante a maratona foi: ***"E se o conhecimento do DJ estivesse vivo?"*** Dela saiu o primeiro MVP, construído, publicado na AWS e apresentado no pitch final do hackathon. Este repositório guarda essa versão e a evolução do projeto depois do evento.
 
 ## 🎬 Demonstração
 
@@ -291,7 +298,7 @@ pytest
 
 ## 🤝 Equipe
 
-Projeto desenvolvido para o **Departamento Jurídico XI de Agosto**.
+Projeto criado em um **hackathon na USP** para o **Departamento Jurídico XI de Agosto**.
 
 <a href="https://github.com/brunsanches/Eleven_Brain/graphs/contributors">
   <img src="https://contrib.rocks/image?repo=brunsanches/Eleven_Brain" alt="Contribuidores do ELEVEN BRAIN">
