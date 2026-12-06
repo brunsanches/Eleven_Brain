@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="ELEVEN BRAIN — Memória, contexto e apoio à decisão">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#16132b"/>
+      <stop offset="1" stop-color="#211c3d"/>
+    </linearGradient>
+    <linearGradient id="brand" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8f74ff"/>
+      <stop offset="0.5" stop-color="#6d4aff"/>
+      <stop offset="1" stop-color="#12a47a"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-0.4 0;0.4 0;-0.4 0" dur="8s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="mark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6d4aff"/>
+      <stop offset="1" stop-color="#12a47a"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#6d4aff" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#6d4aff" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="type"><rect x="330" y="200" height="40" width="0">
+      <animate attributeName="width" values="0;840;840;0" keyTimes="0;0.45;0.9;1" dur="7s" repeatCount="indefinite"/>
+    </rect></clipPath>
+    <style>
+      .t{font-family:'Segoe UI',Inter,Arial,sans-serif}
+      .edge{fill:none;stroke:#8f74ff;stroke-opacity:.35;stroke-width:1.5;stroke-dasharray:6 8;animation:flow 3s linear infinite}
+      .node{fill:#cfcbe6;animation:pulse 2.4s ease-in-out infinite}
+      .n2{animation-delay:.4s}.n3{animation-delay:.8s}.n4{animation-delay:1.2s}.n5{animation-delay:1.6s}.n6{animation-delay:2s}
+      @keyframes flow{to{stroke-dashoffset:-56}}
+      @keyframes pulse{0%,100%{opacity:.35;r:4px}50%{opacity:1;r:7px}}
+    </style>
+  </defs>
+  <rect width="1200" height="340" rx="24" fill="url(#bg)"/>
+  <circle cx="190" cy="170" r="160" fill="url(#glow)">
+    <animate attributeName="r" values="140;175;140" dur="5s" repeatCount="indefinite"/>
+  </circle>
+  <g>
+    <path class="edge" d="M60 60 L140 110 L230 70 L300 140 M140 110 L120 230 L230 270 L300 200 M230 70 L300 140 L300 200 M60 290 L120 230 M1040 50 L1110 100 L1165 55 M1110 100 L1160 165 L1175 240 L1140 305 M1060 310 L1140 305"/>
+    <circle class="node" cx="60" cy="60" r="5"/><circle class="node n2" cx="140" cy="110" r="5"/>
+    <circle class="node n3" cx="230" cy="70" r="5"/><circle class="node n4" cx="300" cy="140" r="5"/>
+    <circle class="node n5" cx="120" cy="230" r="5"/><circle class="node n6" cx="230" cy="270" r="5"/>
+    <circle class="node n2" cx="300" cy="200" r="5"/><circle class="node n4" cx="60" cy="290" r="5"/>
+    <circle class="node n3" cx="1040" cy="50" r="5"/><circle class="node n5" cx="1110" cy="100" r="5"/>
+    <circle class="node" cx="1165" cy="55" r="5"/><circle class="node n6" cx="1160" cy="165" r="5"/><circle class="node n3" cx="1175" cy="240" r="5"/>
+    <circle class="node n2" cx="1140" cy="305" r="5"/><circle class="node n4" cx="1060" cy="310" r="5"/>
+  </g>
+  <g transform="translate(150 110)">
+    <rect width="120" height="120" rx="28" fill="url(#mark)">
+      <animateTransform attributeName="transform" type="rotate" values="0 60 60;3 60 60;0 60 60;-3 60 60;0 60 60" dur="6s" repeatCount="indefinite"/>
+    </rect>
+    <text class="t" x="60" y="80" fill="#fff" font-size="52" font-weight="800" text-anchor="middle" letter-spacing="2">XI</text>
+  </g>
+  <text class="t" x="330" y="160" font-size="76" font-weight="800" fill="url(#brand)" letter-spacing="3">ELEVEN BRAIN</text>
+  <g clip-path="url(#type)">
+    <text class="t" x="332" y="228" font-size="24" fill="#cfcbe6">Memória, contexto e apoio à decisão — com a revisão humana no centro.</text>
+  </g>
+  <rect x="332" y="204" width="3" height="30" fill="#12a47a">
+    <animate attributeName="x" values="332;1122;1122;332" keyTimes="0;0.45;0.9;1" dur="7s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="1;0;1" dur="0.9s" repeatCount="indefinite"/>
+  </rect>
+  <text class="t" x="332" y="284" font-size="16" fill="#8f8ab0" letter-spacing="1.2">CÉREBRO DJ · DEPARTAMENTO JURÍDICO XI DE AGOSTO · PROTÓTIPO ACADÊMICO</text>
+</svg>
